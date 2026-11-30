@@ -159,7 +159,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/CompressionCodecs/logos/snappier.svg" width="48" height="48" alt="Snappier logo"></td>
-<td><strong><a href="https://github.com/brantburnett/Snappier">Snappier</a></strong> 1.3.2<br>A managed implementation of Google Snappy aimed at very fast compression and decompression.</td>
+<td><strong><a href="https://github.com/brantburnett/Snappier">Snappier</a></strong> 1.3.3<br>A managed implementation of Google Snappy aimed at very fast compression and decompression.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=compression-codecs&amp;library=Snappier">Compare →</a></td>
 </tr>
 <tr>
@@ -174,7 +174,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/CompressionCodecs/logos/zstd-sharp.svg" width="48" height="48" alt="ZstdSharp.Port logo"></td>
-<td><strong><a href="https://github.com/oleg-st/ZstdSharp">ZstdSharp.Port</a></strong> 0.8.8<br>A fully managed port of the Zstandard codec with no native binary dependency.</td>
+<td><strong><a href="https://github.com/oleg-st/ZstdSharp">ZstdSharp.Port</a></strong> 0.9.1<br>A fully managed port of the Zstandard codec with no native binary dependency.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=compression-codecs&amp;library=ZstdSharp.Port">Compare →</a></td>
 </tr>
 </table>

@@ -199,7 +199,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/BinarySerialization/logos/protobuf-net.svg" width="48" height="48" alt="protobuf-net logo"></td>
-<td><strong><a href="https://protobuf-net.github.io/protobuf-net/">protobuf-net</a></strong> 3.4.40<br>A contract-first Protocol Buffers implementation for .NET driven by attributes instead of generated code.</td>
+<td><strong><a href="https://protobuf-net.github.io/protobuf-net/">protobuf-net</a></strong> 3.4.51<br>A contract-first Protocol Buffers implementation for .NET driven by attributes instead of generated code.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=binary-serialization&amp;library=protobuf-net">Compare →</a></td>
 </tr>
 </table>
