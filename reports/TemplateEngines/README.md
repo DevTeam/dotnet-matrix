@@ -21,16 +21,16 @@ See [workflows/rating.md](../../workflows/rating.md).
 
 | # | Library | Scenarios | Time | Memory | Points | Group wins |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [**Handlebars.Net**](https://matrix.dev-team.org/?category=template-engines&library=Handlebars.Net) | 3/3 | 156 | 213 | 368 | gold in Render |
+| 1 | [**Handlebars.Net**](https://matrix.dev-team.org/?category=template-engines&library=Handlebars.Net) | 3/3 | 156 | 212 | 369 | gold in Render |
 | 2 | [**Fluid.Core**](https://matrix.dev-team.org/?category=template-engines&library=Fluid.Core) | 2/3 | 162 | 134 | 296 | gold in Parse |
-| 3 | [**RazorBlade**](https://matrix.dev-team.org/?category=template-engines&library=RazorBlade) | 2/3 | 176 | 72 | 247 | silver in Render |
-| 4 | [**Cottle**](https://matrix.dev-team.org/?category=template-engines&library=Cottle) | 2/3 | 156 | 87 | 243 | bronze in Parse |
-| 5 | [**DotLiquid**](https://matrix.dev-team.org/?category=template-engines&library=DotLiquid) | 2/3 | 106 | 72 | 179 |  |
-| 6 | [**Scriban**](https://matrix.dev-team.org/?category=template-engines&library=Scriban) | 2/3 | 97 | 59 | 155 | silver in Parse |
-| 7 | [**RazorEngineCore**](https://matrix.dev-team.org/?category=template-engines&library=RazorEngineCore) | 2/3 | 101 | 45 | 146 |  |
-| 8 | [**Stubble.Core**](https://matrix.dev-team.org/?category=template-engines&library=Stubble.Core) | 2/3 | 110 | 35 | 146 | bronze in Render |
-| 9 | [**RazorLight**](https://matrix.dev-team.org/?category=template-engines&library=RazorLight) | 2/3 | 46 | 37 | 84 |  |
-| 10 | [**SmartFormat**](https://matrix.dev-team.org/?category=template-engines&library=SmartFormat) | 1/3 | 26 | 34 | 61 |  |
+| 3 | [**Cottle**](https://matrix.dev-team.org/?category=template-engines&library=Cottle) | 2/3 | 163 | 87 | 250 | bronze in Parse |
+| 4 | [**RazorBlade**](https://matrix.dev-team.org/?category=template-engines&library=RazorBlade) | 2/3 | 174 | 72 | 245 | silver in Render |
+| 5 | [**DotLiquid**](https://matrix.dev-team.org/?category=template-engines&library=DotLiquid) | 2/3 | 109 | 72 | 182 |  |
+| 6 | [**Scriban**](https://matrix.dev-team.org/?category=template-engines&library=Scriban) | 2/3 | 98 | 59 | 156 | silver in Parse |
+| 7 | [**Stubble.Core**](https://matrix.dev-team.org/?category=template-engines&library=Stubble.Core) | 2/3 | 111 | 35 | 147 | bronze in Render |
+| 8 | [**RazorEngineCore**](https://matrix.dev-team.org/?category=template-engines&library=RazorEngineCore) | 2/3 | 101 | 45 | 146 |  |
+| 9 | [**RazorLight**](https://matrix.dev-team.org/?category=template-engines&library=RazorLight) | 2/3 | 48 | 37 | 85 |  |
+| 10 | [**SmartFormat**](https://matrix.dev-team.org/?category=template-engines&library=SmartFormat) | 1/3 | 27 | 34 | 61 |  |
 | 11 | [**Razor.Templating.Core**](https://matrix.dev-team.org/?category=template-engines&library=Razor.Templating.Core) | 0/3 | 0 | 0 | 0 |  |
 
 
@@ -45,93 +45,93 @@ nothing for it. Add the two Points columns over every scenario and you get the
 rating above. The same breakdown appears as a hint on any points value in the
 [application](https://matrix.dev-team.org/?category=template-engines).
 
-#### 1. Handlebars.Net — 368 of 600
+#### 1. Handlebars.Net — 369 of 600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Parse | 403.83 μs | 819.88 ns | 4.509 | 43.89 KB | 680 B | 12.5 |
-| Render | 230.77 ns | 80.25 ns | 59.2 | 48 B | 48 B | 100 |
-| Escape | 241.06 ns | 203.84 ns | 92 | 80 B | 80 B | 100 |
+| Parse | 404.15 μs | 837.87 ns | 4.556 | 44.17 KB | 680 B | 12.5 |
+| Render | 270.06 ns | 85.82 ns | 56.6 | 48 B | 48 B | 100 |
+| Escape | 244.8 ns | 220.45 ns | 94.9 | 80 B | 80 B | 100 |
 
 #### 2. Fluid.Core — 296 of 600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Parse | 819.88 ns | 819.88 ns | 100 | 680 B | 680 B | 100 |
-| Render | 207.74 ns | 80.25 ns | 62.4 | 600 B | 48 B | 34 |
-| Escape | — | 203.84 ns | 0 | — | 80 B | 0 |
+| Parse | 837.87 ns | 837.87 ns | 100 | 680 B | 680 B | 100 |
+| Render | 228.11 ns | 85.82 ns | 61.6 | 600 B | 48 B | 34 |
+| Escape | — | 220.45 ns | 0 | — | 80 B | 0 |
 
-#### 3. RazorBlade — 247 of 600
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Parse | — | 819.88 ns | 0 | — | 680 B | 0 |
-| Render | 141.26 ns | 80.25 ns | 75.6 | 584 B | 48 B | 34.4 |
-| Escape | 203.84 ns | 203.84 ns | 100 | 720 B | 80 B | 37.4 |
-
-#### 4. Cottle — 243 of 600
+#### 3. Cottle — 250 of 600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Parse | 1.19 μs | 819.88 ns | 83 | 3.28 KB | 680 B | 45.6 |
-| Render | 149.43 ns | 80.25 ns | 73.5 | 400 B | 48 B | 41.2 |
-| Escape | — | 203.84 ns | 0 | — | 80 B | 0 |
+| Parse | 1.14 μs | 837.87 ns | 85.9 | 3.28 KB | 680 B | 45.6 |
+| Render | 144.03 ns | 85.82 ns | 77.4 | 400 B | 48 B | 41.2 |
+| Escape | — | 220.45 ns | 0 | — | 80 B | 0 |
 
-#### 5. DotLiquid — 179 of 600
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Parse | 1.69 μs | 819.88 ns | 69.6 | 2.65 KB | 680 B | 50.7 |
-| Render | 597.09 ns | 80.25 ns | 36.9 | 1.46 KB | 48 B | 21.8 |
-| Escape | — | 203.84 ns | 0 | — | 80 B | 0 |
-
-#### 6. Scriban — 155 of 600
+#### 4. RazorBlade — 245 of 600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Parse | 1.05 μs | 819.88 ns | 88.6 | 2.34 KB | 680 B | 54 |
-| Render | 11.74 μs | 80.25 ns | 8.318 | 33.21 KB | 48 B | 4.6 |
-| Escape | — | 203.84 ns | 0 | — | 80 B | 0 |
+| Parse | — | 837.87 ns | 0 | — | 680 B | 0 |
+| Render | 159.36 ns | 85.82 ns | 73.6 | 584 B | 48 B | 34.4 |
+| Escape | 220.45 ns | 220.45 ns | 100 | 720 B | 80 B | 37.4 |
 
-#### 7. RazorEngineCore — 146 of 600
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Parse | 7.3 ms | 819.88 ns | 1.06 | 2.52 MB | 680 B | 1.632 |
-| Render | 80.25 ns | 80.25 ns | 100 | 352 B | 48 B | 43.8 |
-| Escape | — | 203.84 ns | 0 | — | 80 B | 0 |
-
-#### 8. Stubble.Core — 146 of 600
+#### 5. DotLiquid — 182 of 600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Parse | — | 819.88 ns | 0 | — | 680 B | 0 |
-| Render | 422.45 ns | 80.25 ns | 43.8 | 2.59 KB | 48 B | 16.4 |
-| Escape | 463.07 ns | 203.84 ns | 66.4 | 2.8 KB | 80 B | 19 |
+| Parse | 1.63 μs | 837.87 ns | 71.7 | 2.65 KB | 680 B | 50.7 |
+| Render | 610.92 ns | 85.82 ns | 37.7 | 1.46 KB | 48 B | 21.8 |
+| Escape | — | 220.45 ns | 0 | — | 80 B | 0 |
 
-#### 9. RazorLight — 84 of 600
+#### 6. Scriban — 156 of 600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Parse | — | 819.88 ns | 0 | — | 680 B | 0 |
-| Render | 2.58 μs | 80.25 ns | 17.7 | 2.29 KB | 48 B | 17.4 |
-| Escape | 2.53 μs | 203.84 ns | 28.4 | 2.5 KB | 80 B | 20.1 |
+| Parse | 1.05 μs | 837.87 ns | 89.3 | 2.34 KB | 680 B | 54 |
+| Render | 11.97 μs | 85.82 ns | 8.515 | 33.21 KB | 48 B | 4.6 |
+| Escape | — | 220.45 ns | 0 | — | 80 B | 0 |
+
+#### 7. Stubble.Core — 147 of 600
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Parse | — | 837.87 ns | 0 | — | 680 B | 0 |
+| Render | 460.85 ns | 85.82 ns | 43.4 | 2.59 KB | 48 B | 16.4 |
+| Escape | 480.42 ns | 220.45 ns | 67.8 | 2.8 KB | 80 B | 19 |
+
+#### 8. RazorEngineCore — 146 of 600
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Parse | 6.92 ms | 837.87 ns | 1.101 | 2.52 MB | 680 B | 1.632 |
+| Render | 85.82 ns | 85.82 ns | 100 | 352 B | 48 B | 43.8 |
+| Escape | — | 220.45 ns | 0 | — | 80 B | 0 |
+
+#### 9. RazorLight — 85 of 600
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Parse | — | 837.87 ns | 0 | — | 680 B | 0 |
+| Render | 2.61 μs | 85.82 ns | 18.2 | 2.29 KB | 48 B | 17.4 |
+| Escape | 2.56 μs | 220.45 ns | 29.4 | 2.5 KB | 80 B | 20.1 |
 
 #### 10. SmartFormat — 61 of 600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Parse | — | 819.88 ns | 0 | — | 680 B | 0 |
-| Render | 1.18 μs | 80.25 ns | 26.3 | 584 B | 48 B | 34.4 |
-| Escape | — | 203.84 ns | 0 | — | 80 B | 0 |
+| Parse | — | 837.87 ns | 0 | — | 680 B | 0 |
+| Render | 1.2 μs | 85.82 ns | 26.9 | 584 B | 48 B | 34.4 |
+| Escape | — | 220.45 ns | 0 | — | 80 B | 0 |
 
 #### 11. Razor.Templating.Core — 0 of 600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Parse | — | 819.88 ns | 0 | — | 680 B | 0 |
-| Render | — | 80.25 ns | 0 | — | 48 B | 0 |
-| Escape | — | 203.84 ns | 0 | — | 80 B | 0 |
+| Parse | — | 837.87 ns | 0 | — | 680 B | 0 |
+| Render | — | 85.82 ns | 0 | — | 48 B | 0 |
+| Escape | — | 220.45 ns | 0 | — | 80 B | 0 |
 
 </details>
 

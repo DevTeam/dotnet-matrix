@@ -21,12 +21,12 @@ See [workflows/rating.md](../../workflows/rating.md).
 
 | # | Library | Scenarios | Time | Memory | Points | Group wins |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [**ValidationModules**](https://matrix.dev-team.org/?category=validation&library=ValidationModules) | 9/9 | 840 | 871 | 1711 | gold in Basic, gold in Object Graph, gold in Rules |
-| 2 | [**DataAnnotations**](https://matrix.dev-team.org/?category=validation&library=DataAnnotations) | 9/9 | 324 | 430 | 754 | gold in Prepare, silver in Rules |
-| 3 | [**MiniValidation**](https://matrix.dev-team.org/?category=validation&library=MiniValidation) | 8/9 | 318 | 400 | 718 | gold in Prepare, silver in Basic, silver in Object Graph |
-| 4 | [**Microsoft.Extensions.Validation**](https://matrix.dev-team.org/?category=validation&library=Microsoft.Extensions.Validation) | 8/9 | 304 | 396 | 699 | gold in Prepare, bronze in Basic, bronze in Object Graph |
-| 5 | [**FluentValidation**](https://matrix.dev-team.org/?category=validation&library=FluentValidation) | 9/9 | 224 | 282 | 506 | bronze in Rules |
-| 6 | [**Validot**](https://matrix.dev-team.org/?category=validation&library=Validot) | 7/9 | 185 | 184 | 369 |  |
+| 1 | [**ValidationModules**](https://matrix.dev-team.org/?category=validation&library=ValidationModules) | 9/9 | 838 | 871 | 1709 | gold in Basic, gold in Object Graph, gold in Rules |
+| 2 | [**DataAnnotations**](https://matrix.dev-team.org/?category=validation&library=DataAnnotations) | 9/9 | 326 | 430 | 756 | gold in Prepare, silver in Rules |
+| 3 | [**MiniValidation**](https://matrix.dev-team.org/?category=validation&library=MiniValidation) | 8/9 | 318 | 400 | 719 | gold in Prepare, silver in Basic, silver in Object Graph |
+| 4 | [**Microsoft.Extensions.Validation**](https://matrix.dev-team.org/?category=validation&library=Microsoft.Extensions.Validation) | 8/9 | 304 | 396 | 700 | gold in Prepare, bronze in Basic, bronze in Object Graph |
+| 5 | [**FluentValidation**](https://matrix.dev-team.org/?category=validation&library=FluentValidation) | 9/9 | 227 | 282 | 509 | bronze in Rules |
+| 6 | [**Validot**](https://matrix.dev-team.org/?category=validation&library=Validot) | 7/9 | 186 | 184 | 371 |  |
 
 
 <details>
@@ -40,89 +40,89 @@ nothing for it. Add the two Points columns over every scenario and you get the
 rating above. The same breakdown appears as a hint on any points value in the
 [application](https://matrix.dev-team.org/?category=validation).
 
-#### 1. ValidationModules — 1711 of 1800
+#### 1. ValidationModules — 1709 of 1800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Valid Object | 23.47 ns | 23.47 ns | 100 | 56 B | 56 B | 100 |
-| Single Failure | 49.43 ns | 49.43 ns | 100 | 224 B | 224 B | 100 |
-| Multiple Failures | 101.38 ns | 101.38 ns | 100 | 608 B | 608 B | 100 |
-| Nested Object | 69.89 ns | 69.89 ns | 100 | 288 B | 288 B | 100 |
-| Collection | 123.63 ns | 123.63 ns | 100 | 464 B | 464 B | 100 |
-| Conditional Rule | 41.51 ns | 41.51 ns | 100 | 224 B | 224 B | 100 |
-| Custom Rule | 41.16 ns | 41.16 ns | 100 | 224 B | 224 B | 100 |
-| Stop On First Failure | 44.98 ns | 44.98 ns | 100 | 224 B | 224 B | 100 |
-| Prepare Validator | 5.24 ns | 0 ns | 40 | 24 B | 0 B | 70.7 |
+| Valid Object | 29.71 ns | 29.71 ns | 100 | 56 B | 56 B | 100 |
+| Single Failure | 64.42 ns | 64.42 ns | 100 | 224 B | 224 B | 100 |
+| Multiple Failures | 141.12 ns | 141.12 ns | 100 | 608 B | 608 B | 100 |
+| Nested Object | 88.97 ns | 88.97 ns | 100 | 288 B | 288 B | 100 |
+| Collection | 160.39 ns | 160.39 ns | 100 | 464 B | 464 B | 100 |
+| Conditional Rule | 56.8 ns | 56.8 ns | 100 | 224 B | 224 B | 100 |
+| Custom Rule | 54.03 ns | 54.03 ns | 100 | 224 B | 224 B | 100 |
+| Stop On First Failure | 59.23 ns | 59.23 ns | 100 | 224 B | 224 B | 100 |
+| Prepare Validator | 5.89 ns | 0 ns | 38.1 | 24 B | 0 B | 70.7 |
 
-#### 2. DataAnnotations — 754 of 1800
+#### 2. DataAnnotations — 756 of 1800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Valid Object | 736.45 ns | 23.47 ns | 18.2 | 1.78 KB | 56 B | 20.8 |
-| Single Failure | 880.32 ns | 49.43 ns | 23.9 | 1.86 KB | 224 B | 35.9 |
-| Multiple Failures | 1.26 μs | 101.38 ns | 28.5 | 2.39 KB | 608 B | 50.6 |
-| Nested Object | 1.05 μs | 69.89 ns | 26 | 2.29 KB | 288 B | 36.3 |
-| Collection | 2.24 μs | 123.63 ns | 23.6 | 5.22 KB | 464 B | 30.2 |
-| Conditional Rule | 344.33 ns | 41.51 ns | 35.1 | 1.18 KB | 224 B | 44.9 |
-| Custom Rule | 505.1 ns | 41.16 ns | 28.9 | 1.07 KB | 224 B | 47.1 |
-| Stop On First Failure | 284.66 ns | 44.98 ns | 40.1 | 576 B | 224 B | 64.3 |
+| Valid Object | 979.3 ns | 29.71 ns | 17.7 | 1.78 KB | 56 B | 20.8 |
+| Single Failure | 1.12 μs | 64.42 ns | 24.1 | 1.86 KB | 224 B | 35.9 |
+| Multiple Failures | 1.63 μs | 141.12 ns | 29.5 | 2.39 KB | 608 B | 50.6 |
+| Nested Object | 1.4 μs | 88.97 ns | 25.3 | 2.29 KB | 288 B | 36.3 |
+| Collection | 2.91 μs | 160.39 ns | 23.6 | 5.22 KB | 464 B | 30.2 |
+| Conditional Rule | 457.3 ns | 56.8 ns | 35.5 | 1.18 KB | 224 B | 44.9 |
+| Custom Rule | 665.7 ns | 54.03 ns | 28.7 | 1.07 KB | 224 B | 47.1 |
+| Stop On First Failure | 346.24 ns | 59.23 ns | 41.6 | 576 B | 224 B | 64.3 |
 | Prepare Validator | 0 ns | 0 ns | 100 | 0 B | 0 B | 100 |
 
-#### 3. MiniValidation — 718 of 1800
+#### 3. MiniValidation — 719 of 1800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Valid Object | 345.12 ns | 23.47 ns | 26.6 | 760 B | 56 B | 31.9 |
-| Single Failure | 624.57 ns | 49.43 ns | 28.4 | 1.34 KB | 224 B | 42.2 |
-| Multiple Failures | 1.08 μs | 101.38 ns | 30.8 | 2.16 KB | 608 B | 53.1 |
-| Nested Object | 832.94 ns | 69.89 ns | 29.2 | 1.86 KB | 288 B | 40.2 |
-| Collection | 1.5 μs | 123.63 ns | 28.8 | 2.77 KB | 464 B | 41.3 |
-| Conditional Rule | 216.75 ns | 41.51 ns | 44.2 | 1008 B | 224 B | 49 |
-| Custom Rule | 480.63 ns | 41.16 ns | 29.6 | 1.31 KB | 224 B | 42.6 |
-| Stop On First Failure | — | 44.98 ns | 0 | — | 224 B | 0 |
+| Valid Object | 443.02 ns | 29.71 ns | 26.3 | 760 B | 56 B | 31.9 |
+| Single Failure | 853.64 ns | 64.42 ns | 27.7 | 1.34 KB | 224 B | 42.2 |
+| Multiple Failures | 1.36 μs | 141.12 ns | 32.3 | 2.16 KB | 608 B | 53.1 |
+| Nested Object | 1.09 μs | 88.97 ns | 28.7 | 1.86 KB | 288 B | 40.2 |
+| Collection | 1.95 μs | 160.39 ns | 28.8 | 2.77 KB | 464 B | 41.3 |
+| Conditional Rule | 289.89 ns | 56.8 ns | 44.6 | 1008 B | 224 B | 49 |
+| Custom Rule | 609.65 ns | 54.03 ns | 30 | 1.31 KB | 224 B | 42.6 |
+| Stop On First Failure | — | 59.23 ns | 0 | — | 224 B | 0 |
 | Prepare Validator | 0 ns | 0 ns | 100 | 0 B | 0 B | 100 |
 
-#### 4. Microsoft.Extensions.Validation — 699 of 1800
+#### 4. Microsoft.Extensions.Validation — 700 of 1800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Valid Object | 625.62 ns | 23.47 ns | 19.8 | 1.2 KB | 56 B | 25.3 |
-| Single Failure | 696.13 ns | 49.43 ns | 26.9 | 1.45 KB | 224 B | 40.5 |
-| Multiple Failures | 1.04 μs | 101.38 ns | 31.4 | 2.06 KB | 608 B | 54.4 |
-| Nested Object | 832.55 ns | 69.89 ns | 29.2 | 1.84 KB | 288 B | 40.5 |
-| Collection | 2.25 μs | 123.63 ns | 23.5 | 4.48 KB | 464 B | 32.5 |
-| Conditional Rule | 256.27 ns | 41.51 ns | 40.6 | 904 B | 224 B | 51.7 |
-| Custom Rule | 405.72 ns | 41.16 ns | 32.2 | 936 B | 224 B | 50.8 |
-| Stop On First Failure | — | 44.98 ns | 0 | — | 224 B | 0 |
+| Valid Object | 816.33 ns | 29.71 ns | 19.4 | 1.2 KB | 56 B | 25.3 |
+| Single Failure | 964.52 ns | 64.42 ns | 26 | 1.45 KB | 224 B | 40.5 |
+| Multiple Failures | 1.35 μs | 141.12 ns | 32.4 | 1.98 KB | 608 B | 55.4 |
+| Nested Object | 1.14 μs | 88.97 ns | 28.1 | 1.84 KB | 288 B | 40.5 |
+| Collection | 2.89 μs | 160.39 ns | 23.6 | 4.48 KB | 464 B | 32.5 |
+| Conditional Rule | 327.37 ns | 56.8 ns | 42 | 904 B | 224 B | 51.7 |
+| Custom Rule | 527.17 ns | 54.03 ns | 32.3 | 976 B | 224 B | 49.8 |
+| Stop On First Failure | — | 59.23 ns | 0 | — | 224 B | 0 |
 | Prepare Validator | 0 ns | 0 ns | 100 | 0 B | 0 B | 100 |
 
-#### 5. FluentValidation — 506 of 1800
+#### 5. FluentValidation — 509 of 1800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Valid Object | 172 ns | 23.47 ns | 37.6 | 632 B | 56 B | 34.9 |
-| Single Failure | 644.18 ns | 49.43 ns | 28 | 1.75 KB | 224 B | 37 |
-| Multiple Failures | 2.14 μs | 101.38 ns | 21.8 | 5.99 KB | 608 B | 32 |
-| Nested Object | 862.62 ns | 69.89 ns | 28.7 | 2.38 KB | 288 B | 35.6 |
-| Collection | 2.53 μs | 123.63 ns | 22.2 | 6.56 KB | 464 B | 26.9 |
-| Conditional Rule | 572.84 ns | 41.51 ns | 27.2 | 1.76 KB | 224 B | 36.9 |
-| Custom Rule | 568.59 ns | 41.16 ns | 27.2 | 1.84 KB | 224 B | 36 |
-| Stop On First Failure | 547.5 ns | 44.98 ns | 29 | 1.75 KB | 224 B | 37 |
-| Prepare Validator | 2.14 μs | 0 ns | 2.161 | 6.34 KB | 0 B | 6.067 |
+| Valid Object | 209.32 ns | 29.71 ns | 38.2 | 632 B | 56 B | 34.9 |
+| Single Failure | 832.62 ns | 64.42 ns | 28 | 1.75 KB | 224 B | 37 |
+| Multiple Failures | 2.76 μs | 141.12 ns | 22.7 | 5.99 KB | 608 B | 32 |
+| Nested Object | 1.06 μs | 88.97 ns | 29.1 | 2.38 KB | 288 B | 35.6 |
+| Collection | 3.36 μs | 160.39 ns | 21.9 | 6.56 KB | 464 B | 26.9 |
+| Conditional Rule | 725.19 ns | 56.8 ns | 28.2 | 1.76 KB | 224 B | 36.9 |
+| Custom Rule | 729.29 ns | 54.03 ns | 27.5 | 1.84 KB | 224 B | 36 |
+| Stop On First Failure | 701.65 ns | 59.23 ns | 29.3 | 1.75 KB | 224 B | 37 |
+| Prepare Validator | 2.71 μs | 0 ns | 1.921 | 6.34 KB | 0 B | 6.067 |
 
-#### 6. Validot — 369 of 1800
+#### 6. Validot — 371 of 1800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Valid Object | 1.17 μs | 23.47 ns | 14.5 | 3.07 KB | 56 B | 15.9 |
-| Single Failure | 1.25 μs | 49.43 ns | 20.1 | 3.41 KB | 224 B | 26.5 |
-| Multiple Failures | 991.15 ns | 101.38 ns | 32.1 | 2.85 KB | 608 B | 46.3 |
-| Nested Object | 479.32 ns | 69.89 ns | 38.4 | 2.67 KB | 288 B | 33.6 |
-| Collection | — | 123.63 ns | 0 | — | 464 B | 0 |
-| Conditional Rule | 266.72 ns | 41.51 ns | 39.8 | 2.67 KB | 224 B | 30 |
-| Custom Rule | 265.88 ns | 41.16 ns | 39.7 | 2.67 KB | 224 B | 30 |
-| Stop On First Failure | — | 44.98 ns | 0 | — | 224 B | 0 |
-| Prepare Validator | 247.48 μs | 0 ns | 0.201 | 63.93 KB | 0 B | 1.914 |
+| Valid Object | 1.56 μs | 29.71 ns | 14 | 3.07 KB | 56 B | 15.9 |
+| Single Failure | 1.67 μs | 64.42 ns | 19.8 | 3.41 KB | 224 B | 26.5 |
+| Multiple Failures | 1.34 μs | 141.12 ns | 32.5 | 2.85 KB | 608 B | 46.3 |
+| Nested Object | 566.03 ns | 88.97 ns | 39.8 | 2.67 KB | 288 B | 33.6 |
+| Collection | — | 160.39 ns | 0 | — | 464 B | 0 |
+| Conditional Rule | 356.87 ns | 56.8 ns | 40.2 | 2.67 KB | 224 B | 30 |
+| Custom Rule | 344.69 ns | 54.03 ns | 39.9 | 2.67 KB | 224 B | 30 |
+| Stop On First Failure | — | 59.23 ns | 0 | — | 224 B | 0 |
+| Prepare Validator | 327.7 μs | 0 ns | 0.175 | 63.85 KB | 0 B | 1.916 |
 
 </details>
 

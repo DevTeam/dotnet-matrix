@@ -21,27 +21,27 @@ See [workflows/rating.md](../../workflows/rating.md).
 
 | # | Library | Scenarios | Time | Memory | Points | Group wins |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [**Pure.DI**](https://matrix.dev-team.org/?category=dependency-injection&library=Pure.DI) | 13/14 | 1289 | 1288 | 2577 | gold in Basic, gold in Prepare, silver in Advanced |
-| 2 | [**Grace**](https://matrix.dev-team.org/?category=dependency-injection&library=Grace) | 13/14 | 866 | 1031 | 1896 | bronze in Basic |
-| 3 | [**Stashbox**](https://matrix.dev-team.org/?category=dependency-injection&library=Stashbox) | 14/14 | 801 | 1082 | 1884 | bronze in Advanced |
-| 4 | [**DryIoc**](https://matrix.dev-team.org/?category=dependency-injection&library=DryIoc) | 14/14 | 780 | 1098 | 1878 | gold in Advanced, bronze in Prepare |
-| 5 | [**LightInject**](https://matrix.dev-team.org/?category=dependency-injection&library=LightInject) | 12/14 | 640 | 923 | 1563 |  |
-| 6 | [**Simple Injector**](https://matrix.dev-team.org/?category=dependency-injection&library=SimpleInjector) | 11/14 | 609 | 855 | 1464 |  |
-| 7 | [**Lamar**](https://matrix.dev-team.org/?category=dependency-injection&library=Lamar) | 12/14 | 647 | 737 | 1385 |  |
-| 8 | [**Jab**](https://matrix.dev-team.org/?category=dependency-injection&library=Jab) | 7/14 | 615 | 661 | 1276 | silver in Basic, silver in Prepare |
-| 9 | [**Singularity**](https://matrix.dev-team.org/?category=dependency-injection&library=Singularity) | 9/14 | 539 | 696 | 1234 |  |
-| 10 | [**Microsoft Extensions Dependency Injection**](https://matrix.dev-team.org/?category=dependency-injection&library=Microsoft.DI) | 9/14 | 467 | 667 | 1134 |  |
+| 1 | [**Pure.DI**](https://matrix.dev-team.org/?category=dependency-injection&library=Pure.DI) | 13/14 | 1291 | 1288 | 2579 | gold in Basic, gold in Prepare, silver in Advanced |
+| 2 | [**DryIoc**](https://matrix.dev-team.org/?category=dependency-injection&library=DryIoc) | 14/14 | 813 | 1098 | 1911 | gold in Advanced, bronze in Prepare |
+| 3 | [**Stashbox**](https://matrix.dev-team.org/?category=dependency-injection&library=Stashbox) | 14/14 | 802 | 1082 | 1884 | bronze in Advanced |
+| 4 | [**Grace**](https://matrix.dev-team.org/?category=dependency-injection&library=Grace) | 13/14 | 844 | 1031 | 1875 | bronze in Basic |
+| 5 | [**LightInject**](https://matrix.dev-team.org/?category=dependency-injection&library=LightInject) | 12/14 | 647 | 923 | 1570 |  |
+| 6 | [**Simple Injector**](https://matrix.dev-team.org/?category=dependency-injection&library=SimpleInjector) | 11/14 | 604 | 855 | 1459 |  |
+| 7 | [**Lamar**](https://matrix.dev-team.org/?category=dependency-injection&library=Lamar) | 12/14 | 634 | 737 | 1371 |  |
+| 8 | [**Jab**](https://matrix.dev-team.org/?category=dependency-injection&library=Jab) | 7/14 | 607 | 661 | 1268 | silver in Basic, silver in Prepare |
+| 9 | [**Singularity**](https://matrix.dev-team.org/?category=dependency-injection&library=Singularity) | 9/14 | 531 | 696 | 1226 |  |
+| 10 | [**Microsoft Extensions Dependency Injection**](https://matrix.dev-team.org/?category=dependency-injection&library=Microsoft.DI) | 9/14 | 472 | 667 | 1139 |  |
 | 11 | [**Faster.Ioc**](https://matrix.dev-team.org/?category=dependency-injection&library=Faster.Ioc) | 8/14 | 452 | 595 | 1047 |  |
-| 12 | [**Managed Extensibility Framework 2**](https://matrix.dev-team.org/?category=dependency-injection&library=MEF2) | 10/14 | 360 | 456 | 816 |  |
-| 13 | [**Unity**](https://matrix.dev-team.org/?category=dependency-injection&library=Unity) | 13/14 | 276 | 443 | 718 |  |
-| 14 | [**Maestro**](https://matrix.dev-team.org/?category=dependency-injection&library=Maestro) | 11/14 | 268 | 349 | 617 |  |
+| 12 | [**Managed Extensibility Framework 2**](https://matrix.dev-team.org/?category=dependency-injection&library=MEF2) | 10/14 | 364 | 456 | 819 |  |
+| 13 | [**Unity**](https://matrix.dev-team.org/?category=dependency-injection&library=Unity) | 13/14 | 286 | 443 | 728 |  |
+| 14 | [**Maestro**](https://matrix.dev-team.org/?category=dependency-injection&library=Maestro) | 11/14 | 276 | 349 | 625 |  |
 | 15 | [**StructureMap**](https://matrix.dev-team.org/?category=dependency-injection&library=StructureMap) | 13/14 | 224 | 334 | 558 |  |
-| 16 | [**ZenIoc**](https://matrix.dev-team.org/?category=dependency-injection&library=ZenIoc) | 7/14 | 165 | 284 | 449 |  |
-| 17 | [**Autofac**](https://matrix.dev-team.org/?category=dependency-injection&library=Autofac) | 13/14 | 178 | 241 | 418 |  |
-| 18 | [**Castle Windsor**](https://matrix.dev-team.org/?category=dependency-injection&library=Windsor) | 13/14 | 142 | 221 | 363 |  |
-| 19 | [**Visual Studio MEF**](https://matrix.dev-team.org/?category=dependency-injection&library=VS.MEF) | 9/14 | 73 | 270 | 343 |  |
-| 20 | [**Spring.NET**](https://matrix.dev-team.org/?category=dependency-injection&library=Spring) | 10/14 | 107 | 224 | 331 |  |
-| 21 | [**Ninject**](https://matrix.dev-team.org/?category=dependency-injection&library=Ninject) | 12/14 | 55 | 135 | 190 |  |
+| 16 | [**ZenIoc**](https://matrix.dev-team.org/?category=dependency-injection&library=ZenIoc) | 7/14 | 169 | 284 | 453 |  |
+| 17 | [**Autofac**](https://matrix.dev-team.org/?category=dependency-injection&library=Autofac) | 13/14 | 180 | 241 | 421 |  |
+| 18 | [**Castle Windsor**](https://matrix.dev-team.org/?category=dependency-injection&library=Windsor) | 13/14 | 140 | 221 | 361 |  |
+| 19 | [**Visual Studio MEF**](https://matrix.dev-team.org/?category=dependency-injection&library=VS.MEF) | 9/14 | 72 | 270 | 342 |  |
+| 20 | [**Spring.NET**](https://matrix.dev-team.org/?category=dependency-injection&library=Spring) | 10/14 | 101 | 224 | 325 |  |
+| 21 | [**Ninject**](https://matrix.dev-team.org/?category=dependency-injection&library=Ninject) | 12/14 | 53 | 131 | 184 |  |
 
 
 <details>
@@ -55,404 +55,404 @@ nothing for it. Add the two Points columns over every scenario and you get the
 rating above. The same breakdown appears as a hint on any points value in the
 [application](https://matrix.dev-team.org/?category=dependency-injection).
 
-#### 1. Pure.DI — 2577 of 2800
+#### 1. Pure.DI — 2579 of 2800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Singleton | 2.46 ns | 2.46 ns | 100 | 0 B | 0 B | 100 |
-| Transient | 12.42 ns | 12.41 ns | 100 | 72 B | 72 B | 100 |
-| PerResolve | 10.74 ns | 10.74 ns | 100 | 56 B | 56 B | 100 |
-| Scoped | 32.11 ns | 27.33 ns | 92.5 | 152 B | 112 B | 87.9 |
-| Combined | 30.71 ns | 30.7 ns | 100 | 168 B | 168 B | 100 |
-| Complex | 77.93 ns | 72.07 ns | 96.2 | 360 B | 360 B | 100 |
-| Property | 55.39 ns | 55.39 ns | 100 | 336 B | 336 B | 100 |
-| Generics | 31.04 ns | 31.04 ns | 100 | 144 B | 144 B | 100 |
-| Array | 103.97 ns | 103.97 ns | 100 | 624 B | 624 B | 100 |
-| Conditional | 30.13 ns | 30.13 ns | 100 | 144 B | 144 B | 100 |
-| Child Container | — | 494.11 ns | 0 | — | 1.59 KB | 0 |
-| Interception With Proxy | 53.52 ns | 53.52 ns | 100 | 248 B | 248 B | 100 |
+| Singleton | 1.27 ns | 1.27 ns | 100 | 0 B | 0 B | 100 |
+| Transient | 8.96 ns | 8.96 ns | 100 | 72 B | 72 B | 100 |
+| PerResolve | 8.24 ns | 8.24 ns | 100 | 56 B | 56 B | 100 |
+| Scoped | 25.28 ns | 21.16 ns | 91.8 | 152 B | 112 B | 87.9 |
+| Combined | 23.3 ns | 22.97 ns | 99.3 | 168 B | 168 B | 100 |
+| Complex | 53.77 ns | 53.77 ns | 100 | 360 B | 360 B | 100 |
+| Property | 40.39 ns | 40.39 ns | 100 | 336 B | 336 B | 100 |
+| Generics | 20.18 ns | 20.18 ns | 100 | 144 B | 144 B | 100 |
+| Array | 76.36 ns | 76.36 ns | 100 | 624 B | 624 B | 100 |
+| Conditional | 19.44 ns | 19.44 ns | 100 | 144 B | 144 B | 100 |
+| Child Container | — | 384.12 ns | 0 | — | 1.59 KB | 0 |
+| Interception With Proxy | 36.77 ns | 36.77 ns | 100 | 248 B | 248 B | 100 |
 | Prepare And Register | 0 ns | 0 ns | 100 | 0 B | 0 B | 100 |
-| Prepare And Register And Simple Resolve | 4.61 ns | 4.61 ns | 100 | 24 B | 24 B | 100 |
+| Prepare And Register And Simple Resolve | 3.54 ns | 3.54 ns | 100 | 24 B | 24 B | 100 |
 
-#### 2. Grace — 1896 of 2800
+#### 2. DryIoc — 1911 of 2800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Singleton | 14.63 ns | 2.46 ns | 47 | 0 B | 0 B | 100 |
-| Transient | 25.06 ns | 12.41 ns | 71.7 | 72 B | 72 B | 100 |
-| PerResolve | 79.6 ns | 10.74 ns | 38.2 | 288 B | 56 B | 50.6 |
-| Scoped | 87.35 ns | 27.33 ns | 56.6 | 232 B | 112 B | 72.9 |
-| Combined | 40.75 ns | 30.7 ns | 87.1 | 168 B | 168 B | 100 |
-| Complex | 84.16 ns | 72.07 ns | 92.6 | 360 B | 360 B | 100 |
-| Property | 65.32 ns | 55.39 ns | 92.2 | 336 B | 336 B | 100 |
-| Generics | 35.51 ns | 31.04 ns | 93.7 | 144 B | 144 B | 100 |
-| Array | 112.26 ns | 103.97 ns | 96.3 | 624 B | 624 B | 100 |
-| Conditional | 35.47 ns | 30.13 ns | 92.4 | 144 B | 144 B | 100 |
-| Child Container | — | 494.11 ns | 0 | — | 1.59 KB | 0 |
-| Interception With Proxy | 58.05 ns | 53.52 ns | 96.1 | 248 B | 248 B | 100 |
-| Prepare And Register | 7.33 μs | 0 ns | 1.168 | 21.3 KB | 0 B | 3.316 |
-| Prepare And Register And Simple Resolve | 172.27 μs | 4.61 ns | 0.571 | 32.39 KB | 24 B | 3.803 |
+| Singleton | 21.33 ns | 1.27 ns | 31.9 | 0 B | 0 B | 100 |
+| Transient | 31.28 ns | 8.96 ns | 55.6 | 72 B | 72 B | 100 |
+| PerResolve | 607.12 μs | 8.24 ns | 0.39 | 1.65 KB | 56 B | 21.6 |
+| Scoped | 103.68 ns | 21.16 ns | 46 | 448 B | 112 B | 53.7 |
+| Combined | 41.52 ns | 22.97 ns | 75.1 | 168 B | 168 B | 100 |
+| Complex | 72.57 ns | 53.77 ns | 86.3 | 360 B | 360 B | 100 |
+| Property | 59.03 ns | 40.39 ns | 83 | 336 B | 336 B | 100 |
+| Generics | 36.94 ns | 20.18 ns | 74.7 | 144 B | 144 B | 100 |
+| Array | 92.41 ns | 76.36 ns | 91 | 624 B | 624 B | 100 |
+| Conditional | 39.85 ns | 19.44 ns | 70.7 | 144 B | 144 B | 100 |
+| Child Container | 384.12 ns | 384.12 ns | 100 | 1.59 KB | 1.59 KB | 100 |
+| Interception With Proxy | 47.96 ns | 36.77 ns | 87.8 | 248 B | 248 B | 100 |
+| Prepare And Register | 756.72 ns | 0 ns | 3.633 | 2.38 KB | 0 B | 9.885 |
+| Prepare And Register And Simple Resolve | 1.01 μs | 3.54 ns | 6.702 | 2.98 KB | 24 B | 12.5 |
 
 #### 3. Stashbox — 1884 of 2800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Singleton | 39.07 ns | 2.46 ns | 29.4 | 0 B | 0 B | 100 |
-| Transient | 33.32 ns | 12.41 ns | 62.5 | 72 B | 72 B | 100 |
-| PerResolve | 47.38 ns | 10.74 ns | 49.3 | 192 B | 56 B | 60.9 |
-| Scoped | 84.56 ns | 27.33 ns | 57.5 | 304 B | 112 B | 64.4 |
-| Combined | 56.61 ns | 30.7 ns | 74.2 | 168 B | 168 B | 100 |
-| Complex | 140.75 ns | 72.07 ns | 71.8 | 360 B | 360 B | 100 |
-| Property | 72.56 ns | 55.39 ns | 87.6 | 336 B | 336 B | 100 |
-| Generics | 42.81 ns | 31.04 ns | 85.5 | 144 B | 144 B | 100 |
-| Array | 117.79 ns | 103.97 ns | 94 | 624 B | 624 B | 100 |
-| Conditional | 45.52 ns | 30.13 ns | 81.8 | 144 B | 144 B | 100 |
-| Child Container | 80.29 μs | 494.11 ns | 7.853 | 7.53 KB | 1.59 KB | 46.2 |
-| Interception With Proxy | 56.03 ns | 53.52 ns | 97.8 | 248 B | 248 B | 100 |
-| Prepare And Register | 3.67 μs | 0 ns | 1.651 | 8.8 KB | 0 B | 5.153 |
-| Prepare And Register And Simple Resolve | 175.93 μs | 4.61 ns | 0.565 | 15 KB | 24 B | 5.586 |
+| Singleton | 28.24 ns | 1.27 ns | 27.8 | 0 B | 0 B | 100 |
+| Transient | 23.45 ns | 8.96 ns | 63.8 | 72 B | 72 B | 100 |
+| PerResolve | 34.96 ns | 8.24 ns | 50.7 | 192 B | 56 B | 60.9 |
+| Scoped | 64.11 ns | 21.16 ns | 58.3 | 304 B | 112 B | 64.4 |
+| Combined | 40.74 ns | 22.97 ns | 75.8 | 168 B | 168 B | 100 |
+| Complex | 105.94 ns | 53.77 ns | 71.6 | 360 B | 360 B | 100 |
+| Property | 51.15 ns | 40.39 ns | 89.1 | 336 B | 336 B | 100 |
+| Generics | 31.43 ns | 20.18 ns | 80.8 | 144 B | 144 B | 100 |
+| Array | 84.31 ns | 76.36 ns | 95.2 | 624 B | 624 B | 100 |
+| Conditional | 31.32 ns | 19.44 ns | 79.5 | 144 B | 144 B | 100 |
+| Child Container | 26.82 μs | 384.12 ns | 12 | 7.54 KB | 1.59 KB | 46.1 |
+| Interception With Proxy | 41.65 ns | 36.77 ns | 94.1 | 248 B | 248 B | 100 |
+| Prepare And Register | 2.54 μs | 0 ns | 1.983 | 8.8 KB | 0 B | 5.153 |
+| Prepare And Register And Simple Resolve | 71.79 μs | 3.54 ns | 0.795 | 15.01 KB | 24 B | 5.585 |
 
-#### 4. DryIoc — 1878 of 2800
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Singleton | 29.03 ns | 2.46 ns | 33.9 | 0 B | 0 B | 100 |
-| Transient | 42.12 ns | 12.41 ns | 55.8 | 72 B | 72 B | 100 |
-| PerResolve | 942.73 μs | 10.74 ns | 0.353 | 1.65 KB | 56 B | 21.6 |
-| Scoped | 141.43 ns | 27.33 ns | 44.6 | 448 B | 112 B | 53.7 |
-| Combined | 81.58 ns | 30.7 ns | 62 | 168 B | 168 B | 100 |
-| Complex | 102.35 ns | 72.07 ns | 84.1 | 360 B | 360 B | 100 |
-| Property | 108.14 ns | 55.39 ns | 71.9 | 336 B | 336 B | 100 |
-| Generics | 85.6 ns | 31.04 ns | 60.8 | 144 B | 144 B | 100 |
-| Array | 133.46 ns | 103.97 ns | 88.4 | 624 B | 624 B | 100 |
-| Conditional | 55.21 ns | 30.13 ns | 74.4 | 144 B | 144 B | 100 |
-| Child Container | 494.11 ns | 494.11 ns | 100 | 1.59 KB | 1.59 KB | 100 |
-| Interception With Proxy | 60.61 ns | 53.52 ns | 94.1 | 248 B | 248 B | 100 |
-| Prepare And Register | 954.82 ns | 0 ns | 3.235 | 2.38 KB | 0 B | 9.885 |
-| Prepare And Register And Simple Resolve | 1.19 μs | 4.61 ns | 6.863 | 2.98 KB | 24 B | 12.5 |
-
-#### 5. LightInject — 1563 of 2800
+#### 4. Grace — 1875 of 2800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Singleton | 43.21 ns | 2.46 ns | 28 | 0 B | 0 B | 100 |
-| Transient | 31.21 ns | 12.41 ns | 64.5 | 72 B | 72 B | 100 |
-| PerResolve | — | 10.74 ns | 0 | — | 56 B | 0 |
-| Scoped | 182.17 ns | 27.33 ns | 39.3 | 568 B | 112 B | 47.9 |
-| Combined | 74.93 ns | 30.7 ns | 64.6 | 168 B | 168 B | 100 |
-| Complex | 205.16 ns | 72.07 ns | 59.5 | 360 B | 360 B | 100 |
-| Property | 71.35 ns | 55.39 ns | 88.3 | 336 B | 336 B | 100 |
-| Generics | 41.89 ns | 31.04 ns | 86.4 | 144 B | 144 B | 100 |
-| Array | 117.81 ns | 103.97 ns | 94 | 624 B | 624 B | 100 |
-| Conditional | 115.74 ns | 30.13 ns | 51.6 | 144 B | 144 B | 100 |
-| Child Container | — | 494.11 ns | 0 | — | 1.59 KB | 0 |
-| Interception With Proxy | 140.02 ns | 53.52 ns | 62.2 | 552 B | 248 B | 68.7 |
-| Prepare And Register | 7.71 μs | 0 ns | 1.139 | 33.52 KB | 0 B | 2.643 |
-| Prepare And Register And Simple Resolve | 500.59 μs | 4.61 ns | 0.335 | 43.67 KB | 24 B | 3.275 |
+| Singleton | 11.14 ns | 1.27 ns | 43.2 | 0 B | 0 B | 100 |
+| Transient | 19.69 ns | 8.96 ns | 69.4 | 72 B | 72 B | 100 |
+| PerResolve | 61.04 ns | 8.24 ns | 38.6 | 288 B | 56 B | 50.6 |
+| Scoped | 64.14 ns | 21.16 ns | 58.3 | 232 B | 112 B | 72.9 |
+| Combined | 30.65 ns | 22.97 ns | 87 | 168 B | 168 B | 100 |
+| Complex | 61.1 ns | 53.77 ns | 93.9 | 360 B | 360 B | 100 |
+| Property | 47.01 ns | 40.39 ns | 92.8 | 336 B | 336 B | 100 |
+| Generics | 27.73 ns | 20.18 ns | 85.9 | 144 B | 144 B | 100 |
+| Array | 81.28 ns | 76.36 ns | 97 | 624 B | 624 B | 100 |
+| Conditional | 27.39 ns | 19.44 ns | 84.8 | 144 B | 144 B | 100 |
+| Child Container | — | 384.12 ns | 0 | — | 1.59 KB | 0 |
+| Interception With Proxy | 44.44 ns | 36.77 ns | 91.2 | 248 B | 248 B | 100 |
+| Prepare And Register | 5.15 μs | 0 ns | 1.393 | 21.3 KB | 0 B | 3.316 |
+| Prepare And Register And Simple Resolve | 63.35 μs | 3.54 ns | 0.846 | 32.42 KB | 24 B | 3.801 |
 
-#### 6. Simple Injector — 1464 of 2800
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Singleton | 28.56 ns | 2.46 ns | 34.2 | 0 B | 0 B | 100 |
-| Transient | 42.59 ns | 12.41 ns | 55.5 | 72 B | 72 B | 100 |
-| PerResolve | — | 10.74 ns | 0 | — | 56 B | 0 |
-| Scoped | 172.76 ns | 27.33 ns | 40.4 | 504 B | 112 B | 50.8 |
-| Combined | 59.04 ns | 30.7 ns | 72.7 | 168 B | 168 B | 100 |
-| Complex | 102.32 ns | 72.07 ns | 84.1 | 360 B | 360 B | 100 |
-| Property | 88.01 ns | 55.39 ns | 79.6 | 336 B | 336 B | 100 |
-| Generics | 53.92 ns | 31.04 ns | 76.4 | 144 B | 144 B | 100 |
-| Array | — | 103.97 ns | 0 | — | 624 B | 0 |
-| Conditional | 53.96 ns | 30.13 ns | 75.3 | 144 B | 144 B | 100 |
-| Child Container | — | 494.11 ns | 0 | — | 1.59 KB | 0 |
-| Interception With Proxy | 66 ns | 53.52 ns | 90.2 | 248 B | 248 B | 100 |
-| Prepare And Register | 33.36 μs | 0 ns | 0.547 | 63.76 KB | 0 B | 1.917 |
-| Prepare And Register And Simple Resolve | 145.51 μs | 4.61 ns | 0.621 | 95.54 KB | 24 B | 2.215 |
-
-#### 7. Lamar — 1385 of 2800
+#### 5. LightInject — 1570 of 2800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Singleton | 34.78 ns | 2.46 ns | 31.1 | 120 B | 0 B | 40.8 |
-| Transient | 49.92 ns | 12.41 ns | 51.3 | 192 B | 72 B | 66.7 |
-| PerResolve | — | 10.74 ns | 0 | — | 56 B | 0 |
-| Scoped | 872.39 ns | 27.33 ns | 18 | 1.08 KB | 112 B | 34.7 |
-| Combined | 63.87 ns | 30.7 ns | 69.9 | 288 B | 168 B | 78.4 |
-| Complex | 104.64 ns | 72.07 ns | 83.2 | 480 B | 360 B | 87.3 |
-| Property | 90.85 ns | 55.39 ns | 78.4 | 456 B | 336 B | 86.6 |
-| Generics | 60.34 ns | 31.04 ns | 72.3 | 264 B | 144 B | 76.4 |
-| Array | 135.37 ns | 103.97 ns | 87.7 | 744 B | 624 B | 91.9 |
-| Conditional | 64.32 ns | 30.13 ns | 69 | 264 B | 144 B | 76.4 |
-| Child Container | — | 494.11 ns | 0 | — | 1.59 KB | 0 |
-| Interception With Proxy | 74.59 ns | 53.52 ns | 84.9 | 288 B | 248 B | 93.4 |
-| Prepare And Register | 45.3 μs | 0 ns | 0.47 | 62.51 KB | 0 B | 1.936 |
-| Prepare And Register And Simple Resolve | 46.91 μs | 4.61 ns | 1.094 | 63.16 KB | 24 B | 2.724 |
+| Singleton | 28.18 ns | 1.27 ns | 27.9 | 0 B | 0 B | 100 |
+| Transient | 22.55 ns | 8.96 ns | 65 | 72 B | 72 B | 100 |
+| PerResolve | — | 8.24 ns | 0 | — | 56 B | 0 |
+| Scoped | 127.44 ns | 21.16 ns | 41.5 | 568 B | 112 B | 47.9 |
+| Combined | 51.71 ns | 22.97 ns | 67.4 | 168 B | 168 B | 100 |
+| Complex | 134.17 ns | 53.77 ns | 63.7 | 360 B | 360 B | 100 |
+| Property | 49.76 ns | 40.39 ns | 90.3 | 336 B | 336 B | 100 |
+| Generics | 29.33 ns | 20.18 ns | 83.6 | 144 B | 144 B | 100 |
+| Array | 85.67 ns | 76.36 ns | 94.5 | 624 B | 624 B | 100 |
+| Conditional | 77.43 ns | 19.44 ns | 51.1 | 144 B | 144 B | 100 |
+| Child Container | — | 384.12 ns | 0 | — | 1.59 KB | 0 |
+| Interception With Proxy | 100.92 ns | 36.77 ns | 60.9 | 552 B | 248 B | 68.7 |
+| Prepare And Register | 5.63 μs | 0 ns | 1.332 | 33.52 KB | 0 B | 2.643 |
+| Prepare And Register And Simple Resolve | 444.44 μs | 3.54 ns | 0.32 | 43.66 KB | 24 B | 3.276 |
 
-#### 8. Jab — 1276 of 2800
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Singleton | 2.98 ns | 2.46 ns | 93.2 | 0 B | 0 B | 100 |
-| Transient | 12.41 ns | 12.41 ns | 100 | 72 B | 72 B | 100 |
-| PerResolve | — | 10.74 ns | 0 | — | 56 B | 0 |
-| Scoped | 27.33 ns | 27.33 ns | 100 | 112 B | 112 B | 100 |
-| Combined | 30.7 ns | 30.7 ns | 100 | 168 B | 168 B | 100 |
-| Complex | 72.07 ns | 72.07 ns | 100 | 360 B | 360 B | 100 |
-| Property | — | 55.39 ns | 0 | — | 336 B | 0 |
-| Generics | — | 31.04 ns | 0 | — | 144 B | 0 |
-| Array | — | 103.97 ns | 0 | — | 624 B | 0 |
-| Conditional | — | 30.13 ns | 0 | — | 144 B | 0 |
-| Child Container | — | 494.11 ns | 0 | — | 1.59 KB | 0 |
-| Interception With Proxy | — | 53.52 ns | 0 | — | 248 B | 0 |
-| Prepare And Register | 1.14 ns | 0 ns | 68.3 | 0 B | 0 B | 100 |
-| Prepare And Register And Simple Resolve | 18.92 ns | 4.61 ns | 53.1 | 104 B | 24 B | 61.2 |
-
-#### 9. Singularity — 1234 of 2800
+#### 6. Simple Injector — 1459 of 2800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Singleton | 15.37 ns | 2.46 ns | 45.9 | 0 B | 0 B | 100 |
-| Transient | 28.96 ns | 12.41 ns | 66.9 | 72 B | 72 B | 100 |
-| PerResolve | — | 10.74 ns | 0 | — | 56 B | 0 |
-| Scoped | 42.83 ns | 27.33 ns | 80.4 | 160 B | 112 B | 86 |
-| Combined | 41.19 ns | 30.7 ns | 86.7 | 168 B | 168 B | 100 |
-| Complex | 82.04 ns | 72.07 ns | 93.8 | 360 B | 360 B | 100 |
-| Property | — | 55.39 ns | 0 | — | 336 B | 0 |
-| Generics | 41.06 ns | 31.04 ns | 87.3 | 144 B | 144 B | 100 |
-| Array | 187.78 ns | 103.97 ns | 74.6 | 624 B | 624 B | 100 |
-| Conditional | — | 30.13 ns | 0 | — | 144 B | 0 |
-| Child Container | — | 494.11 ns | 0 | — | 1.59 KB | 0 |
-| Interception With Proxy | — | 53.52 ns | 0 | — | 248 B | 0 |
-| Prepare And Register | 3.7 μs | 0 ns | 1.644 | 12.35 KB | 0 B | 4.352 |
-| Prepare And Register And Simple Resolve | 32.57 μs | 4.61 ns | 1.313 | 15.53 KB | 24 B | 5.489 |
+| Singleton | 19.92 ns | 1.27 ns | 32.9 | 0 B | 0 B | 100 |
+| Transient | 31.62 ns | 8.96 ns | 55.3 | 72 B | 72 B | 100 |
+| PerResolve | — | 8.24 ns | 0 | — | 56 B | 0 |
+| Scoped | 130.18 ns | 21.16 ns | 41.1 | 504 B | 112 B | 50.8 |
+| Combined | 41.79 ns | 22.97 ns | 74.8 | 168 B | 168 B | 100 |
+| Complex | 78.96 ns | 53.77 ns | 82.8 | 360 B | 360 B | 100 |
+| Property | 60.84 ns | 40.39 ns | 81.8 | 336 B | 336 B | 100 |
+| Generics | 38.68 ns | 20.18 ns | 73.1 | 144 B | 144 B | 100 |
+| Array | — | 76.36 ns | 0 | — | 624 B | 0 |
+| Conditional | 39.07 ns | 19.44 ns | 71.4 | 144 B | 144 B | 100 |
+| Child Container | — | 384.12 ns | 0 | — | 1.59 KB | 0 |
+| Interception With Proxy | 46.09 ns | 36.77 ns | 89.6 | 248 B | 248 B | 100 |
+| Prepare And Register | 23.9 μs | 0 ns | 0.647 | 63.76 KB | 0 B | 1.917 |
+| Prepare And Register And Simple Resolve | 70.51 μs | 3.54 ns | 0.802 | 95.53 KB | 24 B | 2.215 |
 
-#### 10. Microsoft Extensions Dependency Injection — 1134 of 2800
+#### 7. Lamar — 1371 of 2800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Singleton | 22.18 ns | 2.46 ns | 38.6 | 0 B | 0 B | 100 |
-| Transient | 32.32 ns | 12.41 ns | 63.4 | 72 B | 72 B | 100 |
-| PerResolve | — | 10.74 ns | 0 | — | 56 B | 0 |
-| Scoped | 152.67 ns | 27.33 ns | 42.9 | 472 B | 112 B | 52.4 |
-| Combined | 52.68 ns | 30.7 ns | 76.8 | 168 B | 168 B | 100 |
-| Complex | 85.53 ns | 72.07 ns | 91.9 | 360 B | 360 B | 100 |
-| Property | — | 55.39 ns | 0 | — | 336 B | 0 |
-| Generics | 41.33 ns | 31.04 ns | 87 | 144 B | 144 B | 100 |
-| Array | — | 103.97 ns | 0 | — | 624 B | 0 |
-| Conditional | 91.18 ns | 30.13 ns | 58.1 | 144 B | 144 B | 100 |
-| Child Container | — | 494.11 ns | 0 | — | 1.59 KB | 0 |
-| Interception With Proxy | — | 53.52 ns | 0 | — | 248 B | 0 |
-| Prepare And Register | 1.15 μs | 0 ns | 2.951 | 6.04 KB | 0 B | 6.218 |
-| Prepare And Register And Simple Resolve | 1.84 μs | 4.61 ns | 5.523 | 6.81 KB | 24 B | 8.281 |
+| Singleton | 27.23 ns | 1.27 ns | 28.3 | 120 B | 0 B | 40.8 |
+| Transient | 38.3 ns | 8.96 ns | 50.3 | 192 B | 72 B | 66.7 |
+| PerResolve | — | 8.24 ns | 0 | — | 56 B | 0 |
+| Scoped | 767.82 ns | 21.16 ns | 17 | 1.08 KB | 112 B | 34.7 |
+| Combined | 48.62 ns | 22.97 ns | 69.5 | 288 B | 168 B | 78.4 |
+| Complex | 83.26 ns | 53.77 ns | 80.6 | 480 B | 360 B | 87.3 |
+| Property | 65.75 ns | 40.39 ns | 78.7 | 456 B | 336 B | 86.6 |
+| Generics | 44.08 ns | 20.18 ns | 68.5 | 264 B | 144 B | 76.4 |
+| Array | 97.75 ns | 76.36 ns | 88.5 | 744 B | 624 B | 91.9 |
+| Conditional | 45.96 ns | 19.44 ns | 66 | 264 B | 144 B | 76.4 |
+| Child Container | — | 384.12 ns | 0 | — | 1.59 KB | 0 |
+| Interception With Proxy | 51.7 ns | 36.77 ns | 84.7 | 288 B | 248 B | 93.4 |
+| Prepare And Register | 33.08 μs | 0 ns | 0.55 | 62.51 KB | 0 B | 1.936 |
+| Prepare And Register And Simple Resolve | 33 μs | 3.54 ns | 1.173 | 63.15 KB | 24 B | 2.724 |
+
+#### 8. Jab — 1268 of 2800
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Singleton | 1.92 ns | 1.27 ns | 88.1 | 0 B | 0 B | 100 |
+| Transient | 9.28 ns | 8.96 ns | 98.4 | 72 B | 72 B | 100 |
+| PerResolve | — | 8.24 ns | 0 | — | 56 B | 0 |
+| Scoped | 21.16 ns | 21.16 ns | 100 | 112 B | 112 B | 100 |
+| Combined | 22.97 ns | 22.97 ns | 100 | 168 B | 168 B | 100 |
+| Complex | 54.76 ns | 53.77 ns | 99.1 | 360 B | 360 B | 100 |
+| Property | — | 40.39 ns | 0 | — | 336 B | 0 |
+| Generics | — | 20.18 ns | 0 | — | 144 B | 0 |
+| Array | — | 76.36 ns | 0 | — | 624 B | 0 |
+| Conditional | — | 19.44 ns | 0 | — | 144 B | 0 |
+| Child Container | — | 384.12 ns | 0 | — | 1.59 KB | 0 |
+| Interception With Proxy | — | 36.77 ns | 0 | — | 248 B | 0 |
+| Prepare And Register | 0.93 ns | 0 ns | 71.9 | 0 B | 0 B | 100 |
+| Prepare And Register And Simple Resolve | 17.78 ns | 3.54 ns | 49.2 | 104 B | 24 B | 61.2 |
+
+#### 9. Singularity — 1226 of 2800
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Singleton | 12.3 ns | 1.27 ns | 41.3 | 0 B | 0 B | 100 |
+| Transient | 21.53 ns | 8.96 ns | 66.5 | 72 B | 72 B | 100 |
+| PerResolve | — | 8.24 ns | 0 | — | 56 B | 0 |
+| Scoped | 29.85 ns | 21.16 ns | 84.8 | 160 B | 112 B | 86 |
+| Combined | 31.3 ns | 22.97 ns | 86.1 | 168 B | 168 B | 100 |
+| Complex | 62.51 ns | 53.77 ns | 92.9 | 360 B | 360 B | 100 |
+| Property | — | 40.39 ns | 0 | — | 336 B | 0 |
+| Generics | 29.7 ns | 20.18 ns | 83.1 | 144 B | 144 B | 100 |
+| Array | 147.39 ns | 76.36 ns | 72.2 | 624 B | 624 B | 100 |
+| Conditional | — | 19.44 ns | 0 | — | 144 B | 0 |
+| Child Container | — | 384.12 ns | 0 | — | 1.59 KB | 0 |
+| Interception With Proxy | — | 36.77 ns | 0 | — | 248 B | 0 |
+| Prepare And Register | 2.67 μs | 0 ns | 1.935 | 12.35 KB | 0 B | 4.352 |
+| Prepare And Register And Simple Resolve | 13.83 μs | 3.54 ns | 1.811 | 15.53 KB | 24 B | 5.489 |
+
+#### 10. Microsoft Extensions Dependency Injection — 1139 of 2800
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Singleton | 14.05 ns | 1.27 ns | 38.8 | 0 B | 0 B | 100 |
+| Transient | 22.79 ns | 8.96 ns | 64.7 | 72 B | 72 B | 100 |
+| PerResolve | — | 8.24 ns | 0 | — | 56 B | 0 |
+| Scoped | 113.31 ns | 21.16 ns | 44 | 472 B | 112 B | 52.4 |
+| Combined | 33.45 ns | 22.97 ns | 83.4 | 168 B | 168 B | 100 |
+| Complex | 64.62 ns | 53.77 ns | 91.4 | 360 B | 360 B | 100 |
+| Property | — | 40.39 ns | 0 | — | 336 B | 0 |
+| Generics | 29.65 ns | 20.18 ns | 83.1 | 144 B | 144 B | 100 |
+| Array | — | 76.36 ns | 0 | — | 624 B | 0 |
+| Conditional | 59.73 ns | 19.44 ns | 58 | 144 B | 144 B | 100 |
+| Child Container | — | 384.12 ns | 0 | — | 1.59 KB | 0 |
+| Interception With Proxy | — | 36.77 ns | 0 | — | 248 B | 0 |
+| Prepare And Register | 858.97 ns | 0 ns | 3.41 | 6.04 KB | 0 B | 6.218 |
+| Prepare And Register And Simple Resolve | 1.45 μs | 3.54 ns | 5.595 | 6.81 KB | 24 B | 8.281 |
 
 #### 11. Faster.Ioc — 1047 of 2800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Singleton | 19.99 ns | 2.46 ns | 40.6 | 0 B | 0 B | 100 |
-| Transient | 28.58 ns | 12.41 ns | 67.3 | 72 B | 72 B | 100 |
-| PerResolve | — | 10.74 ns | 0 | — | 56 B | 0 |
-| Scoped | 47.43 ns | 27.33 ns | 76.5 | 192 B | 112 B | 79.3 |
-| Combined | 43.49 ns | 30.7 ns | 84.4 | 168 B | 168 B | 100 |
-| Complex | 89.97 ns | 72.07 ns | 89.6 | 360 B | 360 B | 100 |
-| Property | — | 55.39 ns | 0 | — | 336 B | 0 |
-| Generics | 39.13 ns | 31.04 ns | 89.4 | 144 B | 144 B | 100 |
-| Array | — | 103.97 ns | 0 | — | 624 B | 0 |
-| Conditional | — | 30.13 ns | 0 | — | 144 B | 0 |
-| Child Container | — | 494.11 ns | 0 | — | 1.59 KB | 0 |
-| Interception With Proxy | — | 53.52 ns | 0 | — | 248 B | 0 |
-| Prepare And Register | 807.5 ns | 0 ns | 3.517 | 4.36 KB | 0 B | 7.313 |
-| Prepare And Register And Simple Resolve | 95.47 μs | 4.61 ns | 0.767 | 7.47 KB | 24 B | 7.91 |
+| Singleton | 13.47 ns | 1.27 ns | 39.6 | 0 B | 0 B | 100 |
+| Transient | 20.78 ns | 8.96 ns | 67.6 | 72 B | 72 B | 100 |
+| PerResolve | — | 8.24 ns | 0 | — | 56 B | 0 |
+| Scoped | 35.45 ns | 21.16 ns | 78 | 192 B | 112 B | 79.3 |
+| Combined | 32.19 ns | 22.97 ns | 85 | 168 B | 168 B | 100 |
+| Complex | 62.63 ns | 53.77 ns | 92.8 | 360 B | 360 B | 100 |
+| Property | — | 40.39 ns | 0 | — | 336 B | 0 |
+| Generics | 29.22 ns | 20.18 ns | 83.7 | 144 B | 144 B | 100 |
+| Array | — | 76.36 ns | 0 | — | 624 B | 0 |
+| Conditional | — | 19.44 ns | 0 | — | 144 B | 0 |
+| Child Container | — | 384.12 ns | 0 | — | 1.59 KB | 0 |
+| Interception With Proxy | — | 36.77 ns | 0 | — | 248 B | 0 |
+| Prepare And Register | 506.51 ns | 0 ns | 4.439 | 4.36 KB | 0 B | 7.313 |
+| Prepare And Register And Simple Resolve | 32.91 μs | 3.54 ns | 1.174 | 7.47 KB | 24 B | 7.91 |
 
-#### 12. Managed Extensibility Framework 2 — 816 of 2800
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Singleton | 108.47 ns | 2.46 ns | 17.8 | 360 B | 0 B | 25 |
-| Transient | 87.67 ns | 12.41 ns | 38.9 | 312 B | 72 B | 53.5 |
-| PerResolve | — | 10.74 ns | 0 | — | 56 B | 0 |
-| Scoped | — | 27.33 ns | 0 | — | 112 B | 0 |
-| Combined | 145.28 ns | 30.7 ns | 46.6 | 528 B | 168 B | 59 |
-| Complex | 298.86 ns | 72.07 ns | 49.4 | 1.05 KB | 360 B | 59 |
-| Property | 274.5 ns | 55.39 ns | 45.2 | 1.13 KB | 336 B | 55.3 |
-| Generics | 106.13 ns | 31.04 ns | 54.7 | 384 B | 144 B | 64.2 |
-| Array | 381.82 ns | 103.97 ns | 52.4 | 1.24 KB | 624 B | 70.7 |
-| Conditional | 104.85 ns | 30.13 ns | 54.2 | 384 B | 144 B | 64.2 |
-| Child Container | — | 494.11 ns | 0 | — | 1.59 KB | 0 |
-| Interception With Proxy | — | 53.52 ns | 0 | — | 248 B | 0 |
-| Prepare And Register | 77.05 μs | 0 ns | 0.36 | 44.34 KB | 0 B | 2.298 |
-| Prepare And Register And Simple Resolve | 149.52 μs | 4.61 ns | 0.613 | 56.5 KB | 24 B | 2.88 |
-
-#### 13. Unity — 718 of 2800
+#### 12. Managed Extensibility Framework 2 — 819 of 2800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Singleton | 110.37 ns | 2.46 ns | 17.6 | 336 B | 0 B | 25.8 |
-| Transient | 164.66 ns | 12.41 ns | 28.5 | 408 B | 72 B | 47.1 |
-| PerResolve | 223.14 ns | 10.74 ns | 22.9 | 784 B | 56 B | 31.5 |
-| Scoped | 1.35 μs | 27.33 ns | 14.5 | 4.41 KB | 112 B | 17.3 |
-| Combined | 406.72 ns | 30.7 ns | 27.9 | 792 B | 168 B | 48.5 |
-| Complex | 1.09 μs | 72.07 ns | 25.9 | 1.66 KB | 360 B | 47.1 |
-| Property | 554.86 ns | 55.39 ns | 31.9 | 1.08 KB | 336 B | 56.5 |
-| Generics | 1.49 μs | 31.04 ns | 14.7 | 1008 B | 144 B | 40.3 |
-| Array | 1.59 μs | 103.97 ns | 25.7 | 9.59 KB | 624 B | 25.7 |
-| Conditional | 315.71 ns | 30.13 ns | 31.3 | 624 B | 144 B | 50.9 |
-| Child Container | 5.05 μs | 494.11 ns | 31.3 | 8.51 KB | 1.59 KB | 43.4 |
-| Interception With Proxy | — | 53.52 ns | 0 | — | 248 B | 0 |
-| Prepare And Register | 5.54 μs | 0 ns | 1.344 | 18.41 KB | 0 B | 3.565 |
-| Prepare And Register And Simple Resolve | 9.15 μs | 4.61 ns | 2.477 | 20.97 KB | 24 B | 4.725 |
+| Singleton | 70.4 ns | 1.27 ns | 17.8 | 360 B | 0 B | 25 |
+| Transient | 59.52 ns | 8.96 ns | 40.6 | 312 B | 72 B | 53.5 |
+| PerResolve | — | 8.24 ns | 0 | — | 56 B | 0 |
+| Scoped | — | 21.16 ns | 0 | — | 112 B | 0 |
+| Combined | 106.44 ns | 22.97 ns | 47.2 | 528 B | 168 B | 59 |
+| Complex | 215.6 ns | 53.77 ns | 50.3 | 1.05 KB | 360 B | 59 |
+| Property | 181.58 ns | 40.39 ns | 47.6 | 1.13 KB | 336 B | 55.3 |
+| Generics | 75.05 ns | 20.18 ns | 52.8 | 384 B | 144 B | 64.2 |
+| Array | 262.04 ns | 76.36 ns | 54.2 | 1.24 KB | 624 B | 70.7 |
+| Conditional | 75.15 ns | 19.44 ns | 51.8 | 384 B | 144 B | 64.2 |
+| Child Container | — | 384.12 ns | 0 | — | 1.59 KB | 0 |
+| Interception With Proxy | — | 36.77 ns | 0 | — | 248 B | 0 |
+| Prepare And Register | 57.49 μs | 0 ns | 0.417 | 44.34 KB | 0 B | 2.298 |
+| Prepare And Register And Simple Resolve | 77.23 μs | 3.54 ns | 0.767 | 56.5 KB | 24 B | 2.88 |
 
-#### 14. Maestro — 617 of 2800
+#### 13. Unity — 728 of 2800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Singleton | 160.82 ns | 2.46 ns | 14.6 | 696 B | 0 B | 18.3 |
-| Transient | 182.71 ns | 12.41 ns | 27 | 624 B | 72 B | 38.5 |
-| PerResolve | — | 10.74 ns | 0 | — | 56 B | 0 |
-| Scoped | 578.69 ns | 27.33 ns | 22.1 | 1.6 KB | 112 B | 28.6 |
-| Combined | 310.04 ns | 30.7 ns | 31.9 | 1.17 KB | 168 B | 39.6 |
-| Complex | 706.22 ns | 72.07 ns | 32.1 | 2.6 KB | 360 B | 37.8 |
-| Property | 597.05 ns | 55.39 ns | 30.7 | 1.71 KB | 336 B | 45 |
-| Generics | 220.92 ns | 31.04 ns | 38 | 864 B | 144 B | 43.5 |
-| Array | — | 103.97 ns | 0 | — | 624 B | 0 |
-| Conditional | 304.77 ns | 30.13 ns | 31.9 | 984 B | 144 B | 40.8 |
-| Child Container | — | 494.11 ns | 0 | — | 1.59 KB | 0 |
-| Interception With Proxy | 444.07 ns | 53.52 ns | 35 | 1.02 KB | 248 B | 50.4 |
-| Prepare And Register | 5.2 μs | 0 ns | 1.387 | 27.5 KB | 0 B | 2.918 |
-| Prepare And Register And Simple Resolve | 5.96 μs | 4.61 ns | 3.067 | 28.48 KB | 24 B | 4.056 |
+| Singleton | 76.58 ns | 1.27 ns | 17.1 | 336 B | 0 B | 25.8 |
+| Transient | 98.26 ns | 8.96 ns | 31.7 | 408 B | 72 B | 47.1 |
+| PerResolve | 159.92 ns | 8.24 ns | 24 | 784 B | 56 B | 31.5 |
+| Scoped | 1.1 μs | 21.16 ns | 14.2 | 4.41 KB | 112 B | 17.3 |
+| Combined | 288.57 ns | 22.97 ns | 28.8 | 792 B | 168 B | 48.5 |
+| Complex | 751.36 ns | 53.77 ns | 27 | 1.66 KB | 360 B | 47.1 |
+| Property | 355.21 ns | 40.39 ns | 34.1 | 1.08 KB | 336 B | 56.5 |
+| Generics | 1.06 μs | 20.18 ns | 14.1 | 1008 B | 144 B | 40.3 |
+| Array | 1.02 μs | 76.36 ns | 27.5 | 9.59 KB | 624 B | 25.7 |
+| Conditional | 211.06 ns | 19.44 ns | 31 | 624 B | 144 B | 50.9 |
+| Child Container | 3.69 μs | 384.12 ns | 32.3 | 8.51 KB | 1.59 KB | 43.4 |
+| Interception With Proxy | — | 36.77 ns | 0 | — | 248 B | 0 |
+| Prepare And Register | 4.26 μs | 0 ns | 1.532 | 18.41 KB | 0 B | 3.565 |
+| Prepare And Register And Simple Resolve | 6.76 μs | 3.54 ns | 2.592 | 20.97 KB | 24 B | 4.725 |
+
+#### 14. Maestro — 625 of 2800
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Singleton | 111.53 ns | 1.27 ns | 14.2 | 696 B | 0 B | 18.3 |
+| Transient | 101.78 ns | 8.96 ns | 31.1 | 624 B | 72 B | 38.5 |
+| PerResolve | — | 8.24 ns | 0 | — | 56 B | 0 |
+| Scoped | 456.39 ns | 21.16 ns | 22 | 1.6 KB | 112 B | 28.6 |
+| Combined | 226.99 ns | 22.97 ns | 32.4 | 1.17 KB | 168 B | 39.6 |
+| Complex | 495.19 ns | 53.77 ns | 33.2 | 2.6 KB | 360 B | 37.8 |
+| Property | 339.47 ns | 40.39 ns | 34.9 | 1.71 KB | 336 B | 45 |
+| Generics | 149.49 ns | 20.18 ns | 37.5 | 864 B | 144 B | 43.5 |
+| Array | — | 76.36 ns | 0 | — | 624 B | 0 |
+| Conditional | 209.1 ns | 19.44 ns | 31.2 | 984 B | 144 B | 40.8 |
+| Child Container | — | 384.12 ns | 0 | — | 1.59 KB | 0 |
+| Interception With Proxy | 313.53 ns | 36.77 ns | 34.7 | 1.02 KB | 248 B | 50.4 |
+| Prepare And Register | 4.48 μs | 0 ns | 1.494 | 27.5 KB | 0 B | 2.918 |
+| Prepare And Register And Simple Resolve | 5 μs | 3.54 ns | 3.012 | 28.48 KB | 24 B | 4.056 |
 
 #### 15. StructureMap — 558 of 2800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Singleton | 486.34 ns | 2.46 ns | 8.421 | 2.37 KB | 0 B | 9.901 |
-| Transient | 305.18 ns | 12.41 ns | 20.9 | 1.17 KB | 72 B | 28 |
-| PerResolve | — | 10.74 ns | 0 | — | 56 B | 0 |
-| Scoped | 3.21 μs | 27.33 ns | 9.388 | 9.52 KB | 112 B | 11.8 |
-| Combined | 1.01 μs | 30.7 ns | 17.7 | 2.84 KB | 168 B | 25.6 |
-| Complex | 2.47 μs | 72.07 ns | 17.2 | 4.57 KB | 360 B | 28.6 |
-| Property | 972.74 ns | 55.39 ns | 24.1 | 1.64 KB | 336 B | 46 |
-| Generics | 949.77 ns | 31.04 ns | 18.4 | 2.6 KB | 144 B | 25 |
-| Array | 2.33 μs | 103.97 ns | 21.2 | 4.01 KB | 624 B | 39.6 |
-| Conditional | 601.02 ns | 30.13 ns | 22.7 | 1.38 KB | 144 B | 34.2 |
-| Child Container | 653.66 μs | 494.11 ns | 2.752 | 57.71 KB | 1.59 KB | 16.7 |
-| Interception With Proxy | 148.78 ns | 53.52 ns | 60.3 | 624 B | 248 B | 64.8 |
-| Prepare And Register | 27.66 μs | 0 ns | 0.601 | 60.56 KB | 0 B | 1.967 |
-| Prepare And Register And Simple Resolve | 683.63 μs | 4.61 ns | 0.286 | 98.04 KB | 24 B | 2.186 |
+| Singleton | 353.24 ns | 1.27 ns | 7.999 | 2.37 KB | 0 B | 9.901 |
+| Transient | 213.23 ns | 8.96 ns | 21.6 | 1.17 KB | 72 B | 28 |
+| PerResolve | — | 8.24 ns | 0 | — | 56 B | 0 |
+| Scoped | 2.69 μs | 21.16 ns | 9.068 | 9.52 KB | 112 B | 11.8 |
+| Combined | 734.39 ns | 22.97 ns | 18.1 | 2.84 KB | 168 B | 25.6 |
+| Complex | 1.77 μs | 53.77 ns | 17.6 | 4.57 KB | 360 B | 28.6 |
+| Property | 651.16 ns | 40.39 ns | 25.2 | 1.64 KB | 336 B | 46 |
+| Generics | 679.03 ns | 20.18 ns | 17.6 | 2.6 KB | 144 B | 25 |
+| Array | 1.59 μs | 76.36 ns | 22 | 4.01 KB | 624 B | 39.6 |
+| Conditional | 442.21 ns | 19.44 ns | 21.5 | 1.38 KB | 144 B | 34.2 |
+| Child Container | 583.59 μs | 384.12 ns | 2.569 | 57.49 KB | 1.59 KB | 16.7 |
+| Interception With Proxy | 104.56 ns | 36.77 ns | 59.8 | 624 B | 248 B | 64.8 |
+| Prepare And Register | 22.1 μs | 0 ns | 0.673 | 60.56 KB | 0 B | 1.967 |
+| Prepare And Register And Simple Resolve | 609.8 μs | 3.54 ns | 0.273 | 98.03 KB | 24 B | 2.186 |
 
-#### 16. ZenIoc — 449 of 2800
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Singleton | 94.19 ns | 2.46 ns | 19.1 | 168 B | 0 B | 35.4 |
-| Transient | 106.46 ns | 12.41 ns | 35.3 | 240 B | 72 B | 60.3 |
-| PerResolve | — | 10.74 ns | 0 | — | 56 B | 0 |
-| Scoped | — | 27.33 ns | 0 | — | 112 B | 0 |
-| Combined | 258.66 ns | 30.7 ns | 34.9 | 504 B | 168 B | 60.3 |
-| Complex | 555.79 ns | 72.07 ns | 36.2 | 1.17 KB | 360 B | 56 |
-| Property | — | 55.39 ns | 0 | — | 336 B | 0 |
-| Generics | — | 31.04 ns | 0 | — | 144 B | 0 |
-| Array | — | 103.97 ns | 0 | — | 624 B | 0 |
-| Conditional | 239.36 ns | 30.13 ns | 36 | 480 B | 144 B | 57.7 |
-| Child Container | — | 494.11 ns | 0 | — | 1.59 KB | 0 |
-| Interception With Proxy | — | 53.52 ns | 0 | — | 248 B | 0 |
-| Prepare And Register | 1.81 μs | 0 ns | 2.347 | 4.39 KB | 0 B | 7.287 |
-| Prepare And Register And Simple Resolve | 37.23 μs | 4.61 ns | 1.228 | 8.84 KB | 24 B | 7.272 |
-
-#### 17. Autofac — 418 of 2800
+#### 16. ZenIoc — 453 of 2800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Singleton | 235.05 ns | 2.46 ns | 12.1 | 1.92 KB | 0 B | 11 |
-| Transient | 505.49 ns | 12.41 ns | 16.3 | 2.44 KB | 72 B | 19.5 |
-| PerResolve | — | 10.74 ns | 0 | — | 56 B | 0 |
-| Scoped | 1.15 μs | 27.33 ns | 15.7 | 4.48 KB | 112 B | 17.2 |
-| Combined | 1.45 μs | 30.7 ns | 14.8 | 4.43 KB | 168 B | 20.5 |
-| Complex | 3.58 μs | 72.07 ns | 14.3 | 8.88 KB | 360 B | 20.5 |
-| Property | 9.88 μs | 55.39 ns | 7.556 | 20.77 KB | 336 B | 13 |
-| Generics | 1.2 μs | 31.04 ns | 16.4 | 3.89 KB | 144 B | 20.5 |
-| Array | 4.64 μs | 103.97 ns | 15 | 8.58 KB | 624 B | 27.1 |
-| Conditional | 1.04 μs | 30.13 ns | 17.3 | 3.16 KB | 144 B | 22.7 |
-| Child Container | 6.18 μs | 494.11 ns | 28.3 | 16.18 KB | 1.59 KB | 31.5 |
-| Interception With Proxy | 1.78 μs | 53.52 ns | 17.5 | 2.57 KB | 248 B | 32 |
-| Prepare And Register | 18.21 μs | 0 ns | 0.741 | 47.57 KB | 0 B | 2.219 |
-| Prepare And Register And Simple Resolve | 19.1 μs | 4.61 ns | 1.714 | 49.3 KB | 24 B | 3.083 |
+| Singleton | 68.06 ns | 1.27 ns | 18.1 | 168 B | 0 B | 35.4 |
+| Transient | 77.2 ns | 8.96 ns | 35.7 | 240 B | 72 B | 60.3 |
+| PerResolve | — | 8.24 ns | 0 | — | 56 B | 0 |
+| Scoped | — | 21.16 ns | 0 | — | 112 B | 0 |
+| Combined | 161.89 ns | 22.97 ns | 38.4 | 504 B | 168 B | 60.3 |
+| Complex | 391.78 ns | 53.77 ns | 37.3 | 1.17 KB | 360 B | 56 |
+| Property | — | 40.39 ns | 0 | — | 336 B | 0 |
+| Generics | — | 20.18 ns | 0 | — | 144 B | 0 |
+| Array | — | 76.36 ns | 0 | — | 624 B | 0 |
+| Conditional | 166.71 ns | 19.44 ns | 34.9 | 480 B | 144 B | 57.7 |
+| Child Container | — | 384.12 ns | 0 | — | 1.59 KB | 0 |
+| Interception With Proxy | — | 36.77 ns | 0 | — | 248 B | 0 |
+| Prepare And Register | 1.46 μs | 0 ns | 2.617 | 4.39 KB | 0 B | 7.287 |
+| Prepare And Register And Simple Resolve | 16.22 μs | 3.54 ns | 1.673 | 8.84 KB | 24 B | 7.271 |
 
-#### 18. Castle Windsor — 363 of 2800
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Singleton | 191 ns | 2.46 ns | 13.4 | 984 B | 0 B | 15.4 |
-| Transient | 652.98 ns | 12.41 ns | 14.3 | 2.32 KB | 72 B | 20 |
-| PerResolve | 1.28 μs | 10.74 ns | 9.575 | 3.07 KB | 56 B | 15.9 |
-| Scoped | 1.74 μs | 27.33 ns | 12.8 | 3.75 KB | 112 B | 18.8 |
-| Combined | 2.29 μs | 30.7 ns | 11.8 | 5.3 KB | 168 B | 18.8 |
-| Complex | 5.92 μs | 72.07 ns | 11.1 | 12.33 KB | 360 B | 17.4 |
-| Property | 4.56 μs | 55.39 ns | 11.1 | 9 KB | 336 B | 19.7 |
-| Generics | 4.59 μs | 31.04 ns | 8.356 | 5.79 KB | 144 B | 16.8 |
-| Array | 5.41 μs | 103.97 ns | 13.9 | 12.8 KB | 624 B | 22.2 |
-| Conditional | 2.02 μs | 30.13 ns | 12.4 | 4.76 KB | 144 B | 18.5 |
-| Child Container | — | 494.11 ns | 0 | — | 1.59 KB | 0 |
-| Interception With Proxy | 1.15 μs | 53.52 ns | 21.8 | 2.35 KB | 248 B | 33.4 |
-| Prepare And Register | 63.39 μs | 0 ns | 0.397 | 75.17 KB | 0 B | 1.765 |
-| Prepare And Register And Simple Resolve | 64.03 μs | 4.61 ns | 0.936 | 76.65 KB | 24 B | 2.473 |
-
-#### 19. Visual Studio MEF — 343 of 2800
+#### 17. Autofac — 421 of 2800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Singleton | 67.97 ns | 2.46 ns | 22.4 | 0 B | 0 B | 100 |
-| Transient | 1.4 μs | 12.41 ns | 9.798 | 744 B | 72 B | 35.4 |
-| PerResolve | — | 10.74 ns | 0 | — | 56 B | 0 |
-| Scoped | — | 27.33 ns | 0 | — | 112 B | 0 |
-| Combined | 4.61 μs | 30.7 ns | 8.293 | 2.63 KB | 168 B | 26.6 |
-| Complex | 12.97 μs | 72.07 ns | 7.507 | 7.55 KB | 360 B | 22.3 |
-| Property | 11.83 μs | 55.39 ns | 6.905 | 5.72 KB | 336 B | 24.7 |
-| Generics | — | 31.04 ns | 0 | — | 144 B | 0 |
-| Array | 11.6 μs | 103.97 ns | 9.513 | 5.77 KB | 624 B | 33.1 |
-| Conditional | 4.6 μs | 30.13 ns | 8.222 | 2.58 KB | 144 B | 25.1 |
-| Child Container | — | 494.11 ns | 0 | — | 1.59 KB | 0 |
-| Interception With Proxy | — | 53.52 ns | 0 | — | 248 B | 0 |
-| Prepare And Register | 197.96 μs | 0 ns | 0.225 | 176.34 KB | 0 B | 1.153 |
-| Prepare And Register And Simple Resolve | 204.64 μs | 4.61 ns | 0.524 | 177.47 KB | 24 B | 1.625 |
+| Singleton | 169.04 ns | 1.27 ns | 11.5 | 1.92 KB | 0 B | 11 |
+| Transient | 341.61 ns | 8.96 ns | 17.1 | 2.44 KB | 72 B | 19.5 |
+| PerResolve | — | 8.24 ns | 0 | — | 56 B | 0 |
+| Scoped | 835.41 ns | 21.16 ns | 16.3 | 4.48 KB | 112 B | 17.2 |
+| Combined | 972.55 ns | 22.97 ns | 15.7 | 4.43 KB | 168 B | 20.5 |
+| Complex | 2.69 μs | 53.77 ns | 14.3 | 8.88 KB | 360 B | 20.5 |
+| Property | 7.55 μs | 40.39 ns | 7.403 | 20.77 KB | 336 B | 13 |
+| Generics | 809.05 ns | 20.18 ns | 16.2 | 3.89 KB | 144 B | 20.5 |
+| Array | 3.21 μs | 76.36 ns | 15.5 | 8.58 KB | 624 B | 27.1 |
+| Conditional | 718.88 ns | 19.44 ns | 16.9 | 3.16 KB | 144 B | 22.7 |
+| Child Container | 4.42 μs | 384.12 ns | 29.5 | 16.18 KB | 1.59 KB | 31.5 |
+| Interception With Proxy | 1.34 μs | 36.77 ns | 16.8 | 2.57 KB | 248 B | 32 |
+| Prepare And Register | 13.93 μs | 0 ns | 0.847 | 47.57 KB | 0 B | 2.219 |
+| Prepare And Register And Simple Resolve | 14.79 μs | 3.54 ns | 1.751 | 49.3 KB | 24 B | 3.083 |
 
-#### 20. Spring.NET — 331 of 2800
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Singleton | 807.76 ns | 2.46 ns | 6.537 | 432 B | 0 B | 22.9 |
-| Transient | 1.72 μs | 12.41 ns | 8.839 | 1.05 KB | 72 B | 29.5 |
-| PerResolve | — | 10.74 ns | 0 | — | 56 B | 0 |
-| Scoped | — | 27.33 ns | 0 | — | 112 B | 0 |
-| Combined | 5.41 μs | 30.7 ns | 7.652 | 4.59 KB | 168 B | 20.2 |
-| Complex | 12.67 μs | 72.07 ns | 7.594 | 13.9 KB | 360 B | 16.4 |
-| Property | 45.53 μs | 55.39 ns | 3.519 | 363.72 KB | 336 B | 3.109 |
-| Generics | — | 31.04 ns | 0 | — | 144 B | 0 |
-| Array | 14.79 μs | 103.97 ns | 8.425 | 11.41 KB | 624 B | 23.5 |
-| Conditional | 4.45 μs | 30.13 ns | 8.359 | 3.91 KB | 144 B | 20.4 |
-| Child Container | — | 494.11 ns | 0 | — | 1.59 KB | 0 |
-| Interception With Proxy | 204.56 ns | 53.52 ns | 51.5 | 392 B | 248 B | 80.9 |
-| Prepare And Register | 3.02 μs | 0 ns | 1.82 | 16.23 KB | 0 B | 3.797 |
-| Prepare And Register And Simple Resolve | 10.52 μs | 4.61 ns | 2.31 | 39.97 KB | 24 B | 3.424 |
-
-#### 21. Ninject — 190 of 2800
+#### 18. Castle Windsor — 361 of 2800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Singleton | 1.31 μs | 2.46 ns | 5.133 | 2.2 KB | 0 B | 10.3 |
-| Transient | 5.2 μs | 12.41 ns | 5.078 | 4.73 KB | 72 B | 14 |
-| PerResolve | — | 10.74 ns | 0 | — | 56 B | 0 |
-| Scoped | 943.9 μs | 27.33 ns | 0.548 | 2.04 MB | 112 B | 0.798 |
-| Combined | 13 μs | 30.7 ns | 4.938 | 13.34 KB | 168 B | 11.8 |
-| Complex | 30.08 μs | 72.07 ns | 4.928 | 33.84 KB | 360 B | 10.5 |
-| Property | 21.55 μs | 55.39 ns | 5.115 | 19.29 KB | 336 B | 13.5 |
-| Generics | 13.53 μs | 31.04 ns | 4.866 | 10.69 KB | 144 B | 12.4 |
-| Array | 36.42 μs | 103.97 ns | 5.369 | 26.53 KB | 624 B | 15.4 |
-| Conditional | 11.12 μs | 30.13 ns | 5.291 | 10.13 KB | 144 B | 12.7 |
-| Child Container | — | 494.11 ns | 0 | — | 1.59 KB | 0 |
-| Interception With Proxy | 3.23 μs | 53.52 ns | 13 | 3.48 KB | 248 B | 27.5 |
-| Prepare And Register | 153.83 μs | 0 ns | 0.255 | 32.56 KB | 0 B | 2.682 |
-| Prepare And Register And Simple Resolve | 289.08 μs | 4.61 ns | 0.441 | 45.38 KB | 24 B | 3.213 |
+| Singleton | 151.41 ns | 1.27 ns | 12.2 | 984 B | 0 B | 15.4 |
+| Transient | 467.05 ns | 8.96 ns | 14.6 | 2.32 KB | 72 B | 20 |
+| PerResolve | 905.77 ns | 8.24 ns | 10.1 | 3.07 KB | 56 B | 15.9 |
+| Scoped | 1.44 μs | 21.16 ns | 12.4 | 3.75 KB | 112 B | 18.8 |
+| Combined | 1.68 μs | 22.97 ns | 11.9 | 5.3 KB | 168 B | 18.8 |
+| Complex | 4.67 μs | 53.77 ns | 10.8 | 12.33 KB | 360 B | 17.4 |
+| Property | 3.03 μs | 40.39 ns | 11.7 | 9 KB | 336 B | 19.7 |
+| Generics | 3.54 μs | 20.18 ns | 7.739 | 5.79 KB | 144 B | 16.8 |
+| Array | 3.92 μs | 76.36 ns | 14.1 | 12.8 KB | 624 B | 22.2 |
+| Conditional | 1.53 μs | 19.44 ns | 11.6 | 4.76 KB | 144 B | 18.5 |
+| Child Container | — | 384.12 ns | 0 | — | 1.59 KB | 0 |
+| Interception With Proxy | 843.95 ns | 36.77 ns | 21.1 | 2.35 KB | 248 B | 33.4 |
+| Prepare And Register | 46.81 μs | 0 ns | 0.462 | 74.86 KB | 0 B | 1.769 |
+| Prepare And Register And Simple Resolve | 47.87 μs | 3.54 ns | 0.974 | 75.94 KB | 24 B | 2.484 |
+
+#### 19. Visual Studio MEF — 342 of 2800
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Singleton | 36.45 ns | 1.27 ns | 24.6 | 0 B | 0 B | 100 |
+| Transient | 1.18 μs | 8.96 ns | 9.174 | 744 B | 72 B | 35.4 |
+| PerResolve | — | 8.24 ns | 0 | — | 56 B | 0 |
+| Scoped | — | 21.16 ns | 0 | — | 112 B | 0 |
+| Combined | 4.19 μs | 22.97 ns | 7.566 | 2.63 KB | 168 B | 26.6 |
+| Complex | 11.38 μs | 53.77 ns | 6.936 | 7.55 KB | 360 B | 22.3 |
+| Property | 8.88 μs | 40.39 ns | 6.827 | 5.72 KB | 336 B | 24.7 |
+| Generics | — | 20.18 ns | 0 | — | 144 B | 0 |
+| Array | 9.82 μs | 76.36 ns | 8.877 | 5.77 KB | 624 B | 33.1 |
+| Conditional | 4.13 μs | 19.44 ns | 7.038 | 2.58 KB | 144 B | 25.1 |
+| Child Container | — | 384.12 ns | 0 | — | 1.59 KB | 0 |
+| Interception With Proxy | — | 36.77 ns | 0 | — | 248 B | 0 |
+| Prepare And Register | 131.59 μs | 0 ns | 0.276 | 176.48 KB | 0 B | 1.152 |
+| Prepare And Register And Simple Resolve | 128.93 μs | 3.54 ns | 0.593 | 177.91 KB | 24 B | 1.623 |
+
+#### 20. Spring.NET — 325 of 2800
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Singleton | 582.56 ns | 1.27 ns | 6.232 | 432 B | 0 B | 22.9 |
+| Transient | 1.32 μs | 8.96 ns | 8.67 | 1.05 KB | 72 B | 29.5 |
+| PerResolve | — | 8.24 ns | 0 | — | 56 B | 0 |
+| Scoped | — | 21.16 ns | 0 | — | 112 B | 0 |
+| Combined | 4.38 μs | 22.97 ns | 7.398 | 4.59 KB | 168 B | 20.2 |
+| Complex | 10.57 μs | 53.77 ns | 7.199 | 13.9 KB | 360 B | 16.4 |
+| Property | 34.57 μs | 40.39 ns | 3.46 | 363.72 KB | 336 B | 3.109 |
+| Generics | — | 20.18 ns | 0 | — | 144 B | 0 |
+| Array | 11.56 μs | 76.36 ns | 8.181 | 11.41 KB | 624 B | 23.5 |
+| Conditional | 3.6 μs | 19.44 ns | 7.531 | 3.91 KB | 144 B | 20.4 |
+| Child Container | — | 384.12 ns | 0 | — | 1.59 KB | 0 |
+| Interception With Proxy | 162.17 ns | 36.77 ns | 48.1 | 392 B | 248 B | 80.9 |
+| Prepare And Register | 2.19 μs | 0 ns | 2.134 | 16.23 KB | 0 B | 3.797 |
+| Prepare And Register And Simple Resolve | 7.81 μs | 3.54 ns | 2.411 | 39.97 KB | 24 B | 3.424 |
+
+#### 21. Ninject — 184 of 2800
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Singleton | 940.36 ns | 1.27 ns | 4.907 | 2.2 KB | 0 B | 10.3 |
+| Transient | 4.15 μs | 8.96 ns | 4.898 | 4.73 KB | 72 B | 14 |
+| PerResolve | — | 8.24 ns | 0 | — | 56 B | 0 |
+| Scoped | 887.31 μs | 21.16 ns | 0.5 | 2.54 MB | 112 B | 0.714 |
+| Combined | 10.26 μs | 22.97 ns | 4.833 | 13.34 KB | 168 B | 11.8 |
+| Complex | 25.32 μs | 53.77 ns | 4.651 | 33.84 KB | 360 B | 10.5 |
+| Property | 16.9 μs | 40.39 ns | 4.949 | 19.76 KB | 336 B | 13.3 |
+| Generics | 10.83 μs | 20.18 ns | 4.422 | 11.02 KB | 144 B | 12.2 |
+| Array | 31.37 μs | 76.36 ns | 4.966 | 41.18 KB | 624 B | 12.4 |
+| Conditional | 8.74 μs | 19.44 ns | 4.835 | 10.13 KB | 144 B | 12.7 |
+| Child Container | — | 384.12 ns | 0 | — | 1.59 KB | 0 |
+| Interception With Proxy | 2.29 μs | 36.77 ns | 12.8 | 3.48 KB | 248 B | 27.5 |
+| Prepare And Register | 125.71 μs | 0 ns | 0.282 | 32.55 KB | 0 B | 2.682 |
+| Prepare And Register And Simple Resolve | 189.31 μs | 3.54 ns | 0.49 | 45.32 KB | 24 B | 3.215 |
 
 </details>
 
