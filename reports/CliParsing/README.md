@@ -240,7 +240,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 <table>
 <tr>
 <td width="64"><img src="../../metadata/CliParsing/logos/cli-fx.svg" width="48" height="48" alt="CliFx logo"></td>
-<td><strong><a href="https://github.com/Tyrrrz/CliFx">CliFx</a></strong> 3.0.1<br>A declarative command-line framework with typed command classes, argument attributes, and generated help.</td>
+<td><strong><a href="https://github.com/Tyrrrz/CliFx">CliFx</a></strong> 3.1.0<br>A declarative command-line framework with typed command classes, argument attributes, and generated help.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=cli-parsing&amp;library=CliFx">Compare →</a></td>
 </tr>
 <tr>
@@ -285,7 +285,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/CliParsing/logos/system-command-line.svg" width="48" height="48" alt="System.CommandLine logo"></td>
-<td><strong><a href="https://learn.microsoft.com/dotnet/standard/commandline/">System.CommandLine</a></strong> 3.0.0<br>The command-line parsing library maintained by the .NET team, with commands, options, argument arity, and built-in help generation.</td>
+<td><strong><a href="https://learn.microsoft.com/dotnet/standard/commandline/">System.CommandLine</a></strong> 3.0.1<br>The command-line parsing library maintained by the .NET team, with commands, options, argument arity, and built-in help generation.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=cli-parsing&amp;library=System.CommandLine">Compare →</a></td>
 </tr>
 <tr>

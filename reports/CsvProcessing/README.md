@@ -175,7 +175,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/CsvProcessing/logos/sep.svg" width="48" height="48" alt="Sep logo"></td>
-<td><strong><a href="https://github.com/nietras/Sep">Sep</a></strong> 0.18.0<br>A modern SIMD-accelerated separated-values reader and writer with span-based conversion and async enumeration.</td>
+<td><strong><a href="https://github.com/nietras/Sep">Sep</a></strong> 0.19.0<br>A modern SIMD-accelerated separated-values reader and writer with span-based conversion and async enumeration.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=csv-processing&amp;library=Sep">Compare →</a></td>
 </tr>
 <tr>
@@ -185,7 +185,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/CsvProcessing/logos/tiny-csv-parser.svg" width="48" height="48" alt="TinyCsvParser logo"></td>
-<td><strong><a href="https://github.com/TinyCsvParser/TinyCsvParser">TinyCsvParser</a></strong> 3.0.13<br>A strongly typed CSV parser with declarative property mapping, custom converters, lazy streaming, and asynchronous readers.</td>
+<td><strong><a href="https://github.com/TinyCsvParser/TinyCsvParser">TinyCsvParser</a></strong> 3.0.14<br>A strongly typed CSV parser with declarative property mapping, custom converters, lazy streaming, and asynchronous readers.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=csv-processing&amp;library=TinyCsvParser">Compare →</a></td>
 </tr>
 </table>

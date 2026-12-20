@@ -174,7 +174,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/BinarySerialization/logos/google-protobuf.svg" width="48" height="48" alt="Google.Protobuf logo"></td>
-<td><strong><a href="https://protobuf.dev/getting-started/csharptutorial/">Google.Protobuf</a></strong> 3.36.2<br>The reference Protocol Buffers runtime for .NET, driven by C# code generated from a .proto schema.</td>
+<td><strong><a href="https://protobuf.dev/getting-started/csharptutorial/">Google.Protobuf</a></strong> 3.37.1<br>The reference Protocol Buffers runtime for .NET, driven by C# code generated from a .proto schema.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=binary-serialization&amp;library=Google.Protobuf">Compare →</a></td>
 </tr>
 <tr>
@@ -189,17 +189,17 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/BinarySerialization/logos/message-pack.svg" width="48" height="48" alt="MessagePack logo"></td>
-<td><strong><a href="https://github.com/MessagePack-CSharp/MessagePack-CSharp">MessagePack</a></strong> 3.1.12<br>A compact binary serializer with attribute-driven contracts, contractless mode, and LZ4 compression support.</td>
+<td><strong><a href="https://github.com/MessagePack-CSharp/MessagePack-CSharp">MessagePack</a></strong> 4.1.1<br>A compact binary serializer with attribute-driven contracts, contractless mode, and LZ4 compression support.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=binary-serialization&amp;library=MessagePack">Compare →</a></td>
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/BinarySerialization/logos/mongo-bson.svg" width="48" height="48" alt="MongoDB.Bson logo"></td>
-<td><strong><a href="https://www.mongodb.com/docs/drivers/csharp/">MongoDB.Bson</a></strong> 3.14.1<br>The BSON document serializer used by the MongoDB .NET driver, usable independently of a database.</td>
+<td><strong><a href="https://www.mongodb.com/docs/drivers/csharp/">MongoDB.Bson</a></strong> 3.14.2<br>The BSON document serializer used by the MongoDB .NET driver, usable independently of a database.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=binary-serialization&amp;library=MongoDB.Bson">Compare →</a></td>
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/BinarySerialization/logos/protobuf-net.svg" width="48" height="48" alt="protobuf-net logo"></td>
-<td><strong><a href="https://protobuf-net.github.io/protobuf-net/">protobuf-net</a></strong> 3.4.51<br>A contract-first Protocol Buffers implementation for .NET driven by attributes instead of generated code.</td>
+<td><strong><a href="https://protobuf-net.github.io/protobuf-net/">protobuf-net</a></strong> 3.4.68<br>A contract-first Protocol Buffers implementation for .NET driven by attributes instead of generated code.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=binary-serialization&amp;library=protobuf-net">Compare →</a></td>
 </tr>
 </table>

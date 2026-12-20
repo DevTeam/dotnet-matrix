@@ -114,7 +114,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/PdfProcessing/logos/pdfsharp.svg" width="48" height="48" alt="PDFsharp logo"></td>
-<td><strong><a href="https://docs.pdfsharp.net">PDFsharp</a></strong> 6.5.0<br>A PDF document library with drawing, page and outline support for reading and writing.</td>
+<td><strong><a href="https://docs.pdfsharp.net">PDFsharp</a></strong> 6.5.1<br>A PDF document library with drawing, page and outline support for reading and writing.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=pdf-processing&amp;library=PDFsharp">Compare →</a></td>
 </tr>
 <tr>

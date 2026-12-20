@@ -128,7 +128,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 <table>
 <tr>
 <td width="64"><img src="../../metadata/Hashing/logos/blake3.svg" width="48" height="48" alt="Blake3 logo"></td>
-<td><strong><a href="https://github.com/xoofx/Blake3.NET">Blake3</a></strong> 3.0.2<br>A managed BLAKE3 implementation offering one-shot hashing and an incremental hasher.</td>
+<td><strong><a href="https://github.com/xoofx/Blake3.NET">Blake3</a></strong> 3.0.4<br>A managed BLAKE3 implementation offering one-shot hashing and an incremental hasher.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=hashing&amp;library=Blake3">Compare →</a></td>
 </tr>
 <tr>
@@ -163,7 +163,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/Hashing/logos/system-io-hashing.svg" width="48" height="48" alt="System.IO.Hashing logo"></td>
-<td><strong><a href="https://learn.microsoft.com/dotnet/api/system.io.hashing">System.IO.Hashing</a></strong> 11.0.0<br>The non-cryptographic hash algorithms shipped with .NET: XxHash32, XxHash64, XxHash3, CRC32, and CRC64.</td>
+<td><strong><a href="https://learn.microsoft.com/dotnet/api/system.io.hashing">System.IO.Hashing</a></strong> 11.0.1<br>The non-cryptographic hash algorithms shipped with .NET: XxHash32, XxHash64, XxHash3, CRC32, and CRC64.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=hashing&amp;library=System.IO.Hashing">Compare →</a></td>
 </tr>
 </table>

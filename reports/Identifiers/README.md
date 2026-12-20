@@ -218,7 +218,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 <table>
 <tr>
 <td width="64"><img src="../../metadata/Identifiers/logos/cuid-net.svg" width="48" height="48" alt="Cuid.Net logo"></td>
-<td><strong><a href="https://github.com/MatthewKing/cuid.net">Cuid.Net</a></strong> 7.1.0<br>A CUID2 implementation that produces collision-resistant random identifiers whose length is chosen by the caller.</td>
+<td><strong><a href="https://github.com/MatthewKing/cuid.net">Cuid.Net</a></strong> 8.0.0<br>A CUID2 implementation that produces collision-resistant random identifiers whose length is chosen by the caller.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=identifiers&amp;library=Cuid.Net">Compare →</a></td>
 </tr>
 <tr>

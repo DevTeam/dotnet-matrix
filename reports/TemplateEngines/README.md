@@ -165,7 +165,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/TemplateEngines/logos/fluid.svg" width="48" height="48" alt="Fluid.Core logo"></td>
-<td><strong><a href="https://github.com/sebastienros/fluid">Fluid.Core</a></strong> 3.0.0<br>An embeddable Liquid template engine that parses once and renders many times.</td>
+<td><strong><a href="https://github.com/sebastienros/fluid">Fluid.Core</a></strong> 3.0.1<br>An embeddable Liquid template engine that parses once and renders many times.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=template-engines&amp;library=Fluid.Core">Compare →</a></td>
 </tr>
 <tr>
@@ -195,12 +195,12 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/TemplateEngines/logos/scriban.svg" width="48" height="48" alt="Scriban logo"></td>
-<td><strong><a href="https://github.com/scriban/scriban">Scriban</a></strong> 7.6.1<br>A fast Liquid and Handlebars flavoured engine with an optional scripting mode and reusable parsed templates.</td>
+<td><strong><a href="https://github.com/scriban/scriban">Scriban</a></strong> 7.6.2<br>A fast Liquid and Handlebars flavoured engine with an optional scripting mode and reusable parsed templates.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=template-engines&amp;library=Scriban">Compare →</a></td>
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/TemplateEngines/logos/smart-format.svg" width="48" height="48" alt="SmartFormat logo"></td>
-<td><strong><a href="https://github.com/axuno/SmartFormat">SmartFormat</a></strong> 3.6.2<br>A string composition engine that extends string.Format syntax with named placeholders and formatters.</td>
+<td><strong><a href="https://github.com/axuno/SmartFormat">SmartFormat</a></strong> 3.7.0<br>A string composition engine that extends string.Format syntax with named placeholders and formatters.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=template-engines&amp;library=SmartFormat">Compare →</a></td>
 </tr>
 <tr>

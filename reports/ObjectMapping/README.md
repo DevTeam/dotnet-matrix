@@ -123,7 +123,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/ObjectMapping/logos/mapster.svg" width="48" height="48" alt="Mapster logo"></td>
-<td><strong><a href="https://github.com/MapsterMapper/Mapster/wiki">Mapster</a></strong> 10.0.14<br>An object mapper with runtime configuration, expression compilation, and projection support.</td>
+<td><strong><a href="https://github.com/MapsterMapper/Mapster/wiki">Mapster</a></strong> 10.0.15<br>An object mapper with runtime configuration, expression compilation, and projection support.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=object-mapping&amp;library=Mapster">Compare →</a></td>
 </tr>
 </table>

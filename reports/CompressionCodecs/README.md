@@ -149,7 +149,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/CompressionCodecs/logos/k4os-lz4.svg" width="48" height="48" alt="K4os.Compression.LZ4 logo"></td>
-<td><strong><a href="https://github.com/MiloszKrajewski/K4os.Compression.LZ4">K4os.Compression.LZ4</a></strong> 1.3.8<br>A managed LZ4 block codec exposing fast and high-compression levels.</td>
+<td><strong><a href="https://github.com/MiloszKrajewski/K4os.Compression.LZ4">K4os.Compression.LZ4</a></strong> 1.3.10<br>A managed LZ4 block codec exposing fast and high-compression levels.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=compression-codecs&amp;library=K4os.Compression.LZ4">Compare →</a></td>
 </tr>
 <tr>
@@ -169,7 +169,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/CompressionCodecs/logos/zstd-net.svg" width="48" height="48" alt="ZstdNet logo"></td>
-<td><strong><a href="https://github.com/skbkontur/ZstdNet">ZstdNet</a></strong> 1.5.7<br>A Zstandard binding that ships the native libzstd binary for every supported runtime inside the package.</td>
+<td><strong><a href="https://github.com/skbkontur/ZstdNet">ZstdNet</a></strong> 1.6.0<br>A Zstandard binding that ships the native libzstd binary for every supported runtime inside the package.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=compression-codecs&amp;library=ZstdNet">Compare →</a></td>
 </tr>
 <tr>

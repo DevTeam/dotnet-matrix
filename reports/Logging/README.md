@@ -170,7 +170,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/Logging/logos/microsoft-extensions-logging.svg" width="48" height="48" alt="Microsoft.Extensions.Logging logo"></td>
-<td><strong><a href="https://learn.microsoft.com/dotnet/core/extensions/logging">Microsoft.Extensions.Logging</a></strong> 11.0.0<br>The standard .NET logging abstraction and logger factory with providers, filtering, structured state, and scopes.</td>
+<td><strong><a href="https://learn.microsoft.com/dotnet/core/extensions/logging">Microsoft.Extensions.Logging</a></strong> 11.0.1<br>The standard .NET logging abstraction and logger factory with providers, filtering, structured state, and scopes.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=logging&amp;library=Microsoft.Extensions.Logging">Compare →</a></td>
 </tr>
 <tr>
@@ -180,12 +180,12 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/Logging/logos/open-telemetry.svg" width="48" height="48" alt="OpenTelemetry logo"></td>
-<td><strong><a href="https://opentelemetry.io/docs/languages/dotnet/logs/">OpenTelemetry</a></strong> 1.21.0<br>The OpenTelemetry .NET logging provider and processing pipeline for collecting, enriching, batching, and exporting MEL log records.</td>
+<td><strong><a href="https://opentelemetry.io/docs/languages/dotnet/logs/">OpenTelemetry</a></strong> 1.22.0<br>The OpenTelemetry .NET logging provider and processing pipeline for collecting, enriching, batching, and exporting MEL log records.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=logging&amp;library=OpenTelemetry">Compare →</a></td>
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/Logging/logos/serilog.svg" width="48" height="48" alt="Serilog logo"></td>
-<td><strong><a href="https://serilog.net/">Serilog</a></strong> 4.4.0<br>A structured event logger with message templates, contextual enrichment, and a broad sink ecosystem.</td>
+<td><strong><a href="https://serilog.net/">Serilog</a></strong> 4.4.2<br>A structured event logger with message templates, contextual enrichment, and a broad sink ecosystem.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=logging&amp;library=Serilog">Compare →</a></td>
 </tr>
 <tr>

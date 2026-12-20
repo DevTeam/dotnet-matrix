@@ -480,7 +480,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 <table>
 <tr>
 <td width="64"><img src="../../metadata/DependencyInjection/logos/autofac.png" width="48" height="48" alt="Autofac logo"></td>
-<td><strong><a href="https://autofac.readthedocs.io/en/latest/">Autofac</a></strong> 9.3.4<br>A flexible inversion of control container for building extensible .NET applications.</td>
+<td><strong><a href="https://autofac.readthedocs.io/en/latest/">Autofac</a></strong> 9.3.5<br>A flexible inversion of control container for building extensible .NET applications.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=dependency-injection&amp;library=Autofac">Compare →</a></td>
 </tr>
 <tr>
@@ -490,7 +490,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/DependencyInjection/logos/dry-ioc.png" width="48" height="48" alt="DryIoc logo"></td>
-<td><strong><a href="https://github.com/dadhi/DryIoc/blob/master/docs/DryIoc.Docs/README.md">DryIoc</a></strong> 5.4.3<br>A fast, small and feature-rich container with expression-compiled resolution and rich reuse options.</td>
+<td><strong><a href="https://github.com/dadhi/DryIoc/blob/master/docs/DryIoc.Docs/README.md">DryIoc</a></strong> 6.0.1<br>A fast, small and feature-rich container with expression-compiled resolution and rich reuse options.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=dependency-injection&amp;library=DryIoc">Compare →</a></td>
 </tr>
 <tr>
@@ -530,12 +530,12 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/DependencyInjection/logos/mef2.svg" width="48" height="48" alt="Managed Extensibility Framework 2 logo"></td>
-<td><strong><a href="https://learn.microsoft.com/dotnet/framework/mef/">Managed Extensibility Framework 2</a></strong> 11.0.0<br>The lightweight Managed Extensibility Framework composition engine shipped as System.Composition.</td>
+<td><strong><a href="https://learn.microsoft.com/dotnet/framework/mef/">Managed Extensibility Framework 2</a></strong> 11.0.1<br>The lightweight Managed Extensibility Framework composition engine shipped as System.Composition.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=dependency-injection&amp;library=MEF2">Compare →</a></td>
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/DependencyInjection/logos/microsoft-di.png" width="48" height="48" alt="Microsoft Extensions Dependency Injection logo"></td>
-<td><strong><a href="https://learn.microsoft.com/dotnet/core/extensions/dependency-injection">Microsoft Extensions Dependency Injection</a></strong> 11.0.0<br>The built-in .NET dependency injection container and its service collection abstractions.</td>
+<td><strong><a href="https://learn.microsoft.com/dotnet/core/extensions/dependency-injection">Microsoft Extensions Dependency Injection</a></strong> 11.0.1<br>The built-in .NET dependency injection container and its service collection abstractions.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=dependency-injection&amp;library=Microsoft.DI">Compare →</a></td>
 </tr>
 <tr>
@@ -565,7 +565,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/DependencyInjection/logos/stashbox.png" width="48" height="48" alt="Stashbox logo"></td>
-<td><strong><a href="https://z4kn4fein.github.io/stashbox/">Stashbox</a></strong> 5.21.0<br>A fast container with per-request lifetimes, conditional registrations and child containers.</td>
+<td><strong><a href="https://z4kn4fein.github.io/stashbox/">Stashbox</a></strong> 5.22.0<br>A fast container with per-request lifetimes, conditional registrations and child containers.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=dependency-injection&amp;library=Stashbox">Compare →</a></td>
 </tr>
 <tr>
@@ -580,7 +580,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/DependencyInjection/logos/vs-mef.png" width="48" height="48" alt="Visual Studio MEF logo"></td>
-<td><strong><a href="https://github.com/microsoft/vs-mef/blob/main/doc/index.md">Visual Studio MEF</a></strong> 18.9.89<br>The Visual Studio composition engine, a fast attribute-driven MEF implementation.</td>
+<td><strong><a href="https://github.com/microsoft/vs-mef/blob/main/doc/index.md">Visual Studio MEF</a></strong> 18.9.99<br>The Visual Studio composition engine, a fast attribute-driven MEF implementation.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=dependency-injection&amp;library=VS.MEF">Compare →</a></td>
 </tr>
 <tr>

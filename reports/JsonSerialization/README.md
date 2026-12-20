@@ -153,7 +153,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/JsonSerialization/logos/service-stack-text.svg" width="48" height="48" alt="ServiceStack.Text logo"></td>
-<td><strong><a href="https://docs.servicestack.net/text">ServiceStack.Text</a></strong> 10.5.0<br>A high-performance text library with typed JSON, stream, collection, and type-specific serialization APIs.</td>
+<td><strong><a href="https://docs.servicestack.net/text">ServiceStack.Text</a></strong> 10.6.0<br>A high-performance text library with typed JSON, stream, collection, and type-specific serialization APIs.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=json-serialization&amp;library=ServiceStack.Text">Compare →</a></td>
 </tr>
 <tr>
