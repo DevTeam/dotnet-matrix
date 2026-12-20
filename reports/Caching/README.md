@@ -21,14 +21,14 @@ See [workflows/rating.md](../../workflows/rating.md).
 
 | # | Library | Scenarios | Time | Memory | Points | Group wins |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [**LazyCache**](https://matrix.dev-team.org/?category=caching&library=LazyCache) | 7/7 | 527 | 630 | 1157 | gold in Read Through, silver in Lifetime |
-| 2 | [**Microsoft.Extensions.Caching.Memory**](https://matrix.dev-team.org/?category=caching&library=Microsoft.Extensions.Caching.Memory) | 6/7 | 459 | 549 | 1008 | silver in Reads, bronze in Lifetime, bronze in Writes |
-| 3 | [**FusionCache**](https://matrix.dev-team.org/?category=caching&library=ZiggyCreatures.FusionCache) | 7/7 | 440 | 562 | 1002 | silver in Read Through |
-| 4 | [**BitFaster.Caching**](https://matrix.dev-team.org/?category=caching&library=BitFaster.Caching) | 4/7 | 388 | 400 | 788 | gold in Reads, gold in Writes |
-| 5 | [**EasyCaching.InMemory**](https://matrix.dev-team.org/?category=caching&library=EasyCaching.InMemory) | 5/7 | 359 | 410 | 769 | gold in Lifetime, bronze in Reads |
-| 6 | [**System.Runtime.Caching**](https://matrix.dev-team.org/?category=caching&library=System.Runtime.Caching) | 6/7 | 370 | 394 | 764 |  |
-| 7 | [**Microsoft.Extensions.Caching.Hybrid**](https://matrix.dev-team.org/?category=caching&library=Microsoft.Extensions.Caching.Hybrid) | 7/7 | 402 | 338 | 740 | bronze in Read Through |
-| 8 | [**CacheManager.Core**](https://matrix.dev-team.org/?category=caching&library=CacheManager.Core) | 4/7 | 315 | 337 | 652 | silver in Writes |
+| 1 | [**LazyCache**](https://matrix.dev-team.org/?category=caching&library=LazyCache) | 7/7 | 531 | 630 | 1161 | gold in Read Through, bronze in Lifetime |
+| 2 | [**Microsoft.Extensions.Caching.Memory**](https://matrix.dev-team.org/?category=caching&library=Microsoft.Extensions.Caching.Memory) | 6/7 | 468 | 549 | 1017 | silver in Lifetime, silver in Reads, bronze in Writes |
+| 3 | [**FusionCache**](https://matrix.dev-team.org/?category=caching&library=ZiggyCreatures.FusionCache) | 7/7 | 446 | 563 | 1009 | silver in Read Through |
+| 4 | [**System.Runtime.Caching**](https://matrix.dev-team.org/?category=caching&library=System.Runtime.Caching) | 6/7 | 378 | 448 | 825 |  |
+| 5 | [**BitFaster.Caching**](https://matrix.dev-team.org/?category=caching&library=BitFaster.Caching) | 4/7 | 382 | 400 | 782 | gold in Reads, gold in Writes |
+| 6 | [**EasyCaching.InMemory**](https://matrix.dev-team.org/?category=caching&library=EasyCaching.InMemory) | 5/7 | 367 | 410 | 776 | gold in Lifetime, bronze in Reads |
+| 7 | [**Microsoft.Extensions.Caching.Hybrid**](https://matrix.dev-team.org/?category=caching&library=Microsoft.Extensions.Caching.Hybrid) | 7/7 | 405 | 338 | 743 | bronze in Read Through |
+| 8 | [**CacheManager.Core**](https://matrix.dev-team.org/?category=caching&library=CacheManager.Core) | 4/7 | 314 | 337 | 651 | silver in Writes |
 
 
 <details>
@@ -42,101 +42,101 @@ nothing for it. Add the two Points columns over every scenario and you get the
 rating above. The same breakdown appears as a hint on any points value in the
 [application](https://matrix.dev-team.org/?category=caching).
 
-#### 1. LazyCache — 1157 of 1400
+#### 1. LazyCache — 1161 of 1400
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Get Hit | 32.75 ns | 6.91 ns | 48.4 | 0 B | 0 B | 100 |
-| Get Miss | 33.13 ns | 4.81 ns | 41.3 | 0 B | 0 B | 100 |
-| Set | 260.49 ns | 153.94 ns | 77 | 144 B | 96 B | 84.5 |
-| Get Or Create | 137.67 ns | 93.36 ns | 82.5 | 232 B | 144 B | 81 |
-| Expiration | 200.16 ms | 200.16 ms | 100 | 304 B | 240 B | 89.7 |
-| Invalidate | 141.9 ns | 88.4 ns | 79.1 | 192 B | 96 B | 74.5 |
-| Concurrent Get Or Create | 2.25 ms | 2.21 ms | 99.1 | 2.76 KB | 2.76 KB | 100 |
+| Get Hit | 48.15 ns | 8.91 ns | 44.9 | 0 B | 0 B | 100 |
+| Get Miss | 43.25 ns | 5.57 ns | 38.5 | 0 B | 0 B | 100 |
+| Set | 200.86 ns | 166.98 ns | 91.2 | 144 B | 96 B | 84.5 |
+| Get Or Create | 177.87 ns | 118.06 ns | 81.6 | 232 B | 144 B | 81 |
+| Expiration | 200.17 ms | 200.13 ms | 100 | 304 B | 240 B | 89.7 |
+| Invalidate | 194.09 ns | 111.2 ns | 75.8 | 192 B | 96 B | 74.5 |
+| Concurrent Get Or Create | 2.37 ms | 2.34 ms | 99.4 | 2.84 KB | 2.84 KB | 100 |
 
-#### 2. Microsoft.Extensions.Caching.Memory — 1008 of 1400
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Get Hit | 27.39 ns | 6.91 ns | 52.8 | 0 B | 0 B | 100 |
-| Get Miss | 26.29 ns | 4.81 ns | 46.2 | 0 B | 0 B | 100 |
-| Set | 257.18 ns | 153.94 ns | 77.5 | 144 B | 96 B | 84.5 |
-| Get Or Create | 93.36 ns | 93.36 ns | 100 | 144 B | 144 B | 100 |
-| Expiration | 200.16 ms | 200.16 ms | 100 | 304 B | 240 B | 89.7 |
-| Invalidate | 130.5 ns | 88.4 ns | 82.5 | 192 B | 96 B | 74.5 |
-| Concurrent Get Or Create | — | 2.21 ms | 0 | — | 2.76 KB | 0 |
-
-#### 3. FusionCache — 1002 of 1400
+#### 2. Microsoft.Extensions.Caching.Memory — 1017 of 1400
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Get Hit | 95.66 ns | 6.91 ns | 28.6 | 0 B | 0 B | 100 |
-| Get Miss | 34.22 ns | 4.81 ns | 40.6 | 0 B | 0 B | 100 |
-| Set | 512.79 ns | 153.94 ns | 54.9 | 224 B | 96 B | 69.6 |
-| Get Or Create | 294.69 ns | 93.36 ns | 56.5 | 392 B | 144 B | 63.5 |
-| Expiration | 200.2 ms | 200.16 ms | 100 | 488 B | 240 B | 71.8 |
-| Invalidate | 255.16 ns | 88.4 ns | 59.1 | 272 B | 96 B | 63.7 |
-| Concurrent Get Or Create | 2.21 ms | 2.21 ms | 100 | 3.16 KB | 2.76 KB | 93.5 |
+| Get Hit | 38.21 ns | 8.91 ns | 50.3 | 0 B | 0 B | 100 |
+| Get Miss | 34.1 ns | 5.57 ns | 43.3 | 0 B | 0 B | 100 |
+| Set | 188.93 ns | 166.98 ns | 94 | 144 B | 96 B | 84.5 |
+| Get Or Create | 118.06 ns | 118.06 ns | 100 | 144 B | 144 B | 100 |
+| Expiration | 200.13 ms | 200.13 ms | 100 | 304 B | 240 B | 89.7 |
+| Invalidate | 173.31 ns | 111.2 ns | 80.2 | 192 B | 96 B | 74.5 |
+| Concurrent Get Or Create | — | 2.34 ms | 0 | — | 2.84 KB | 0 |
 
-#### 4. BitFaster.Caching — 788 of 1400
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Get Hit | 6.91 ns | 6.91 ns | 100 | 0 B | 0 B | 100 |
-| Get Miss | 6.5 ns | 4.81 ns | 88 | 0 B | 0 B | 100 |
-| Set | 153.94 ns | 153.94 ns | 100 | 96 B | 96 B | 100 |
-| Get Or Create | — | 93.36 ns | 0 | — | 144 B | 0 |
-| Expiration | — | 200.16 ms | 0 | — | 240 B | 0 |
-| Invalidate | 88.42 ns | 88.4 ns | 100 | 96 B | 96 B | 100 |
-| Concurrent Get Or Create | — | 2.21 ms | 0 | — | 2.76 KB | 0 |
-
-#### 5. EasyCaching.InMemory — 769 of 1400
+#### 3. FusionCache — 1009 of 1400
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Get Hit | 62.78 ns | 6.91 ns | 35.2 | 48 B | 0 B | 57.7 |
-| Get Miss | 4.81 ns | 4.81 ns | 100 | 0 B | 0 B | 100 |
-| Set | 476.76 ns | 153.94 ns | 56.9 | 184 B | 96 B | 76 |
-| Get Or Create | — | 93.36 ns | 0 | — | 144 B | 0 |
-| Expiration | 200.16 ms | 200.16 ms | 100 | 240 B | 240 B | 100 |
-| Invalidate | 197.09 ns | 88.4 ns | 67.2 | 184 B | 96 B | 76 |
-| Concurrent Get Or Create | — | 2.21 ms | 0 | — | 2.76 KB | 0 |
+| Get Hit | 112.5 ns | 8.91 ns | 29.6 | 0 B | 0 B | 100 |
+| Get Miss | 44.82 ns | 5.57 ns | 37.9 | 0 B | 0 B | 100 |
+| Set | 427.07 ns | 166.98 ns | 62.6 | 224 B | 96 B | 69.6 |
+| Get Or Create | 356.72 ns | 118.06 ns | 57.7 | 392 B | 144 B | 63.5 |
+| Expiration | 200.17 ms | 200.13 ms | 100 | 488 B | 240 B | 71.8 |
+| Invalidate | 327.59 ns | 111.2 ns | 58.4 | 272 B | 96 B | 63.7 |
+| Concurrent Get Or Create | 2.35 ms | 2.34 ms | 99.7 | 3.19 KB | 2.84 KB | 94.4 |
 
-#### 6. System.Runtime.Caching — 764 of 1400
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Get Hit | 65.45 ns | 6.91 ns | 34.5 | 32 B | 0 B | 65.5 |
-| Get Miss | 19.53 ns | 4.81 ns | 53.2 | 32 B | 0 B | 65.5 |
-| Set | 866.19 ns | 153.94 ns | 42.3 | 208 B | 96 B | 71.9 |
-| Get Or Create | 122.99 ns | 93.36 ns | 87.2 | 176 B | 144 B | 91.7 |
-| Expiration | 200.17 ms | 200.16 ms | 100 | 2.53 KB | 240 B | 31.8 |
-| Invalidate | 315.35 ns | 88.4 ns | 53.2 | 240 B | 96 B | 67.4 |
-| Concurrent Get Or Create | — | 2.21 ms | 0 | — | 2.76 KB | 0 |
-
-#### 7. Microsoft.Extensions.Caching.Hybrid — 740 of 1400
+#### 4. System.Runtime.Caching — 825 of 1400
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Get Hit | 41.95 ns | 6.91 ns | 42.9 | 88 B | 0 B | 46.3 |
-| Get Miss | 213.66 ns | 4.81 ns | 16.5 | 440 B | 0 B | 22.7 |
-| Set | 790.29 ns | 153.94 ns | 44.3 | 584 B | 96 B | 44.4 |
-| Get Or Create | 296.29 ns | 93.36 ns | 56.3 | 584 B | 144 B | 52.6 |
-| Expiration | 200.25 ms | 200.16 ms | 100 | 1.05 KB | 240 B | 48.9 |
-| Invalidate | 503.29 ns | 88.4 ns | 42.1 | 984 B | 96 B | 34.5 |
-| Concurrent Get Or Create | 2.22 ms | 2.21 ms | 99.8 | 3.48 KB | 2.76 KB | 89.1 |
+| Get Hit | 87.64 ns | 8.91 ns | 33.4 | 32 B | 0 B | 65.5 |
+| Get Miss | 22.31 ns | 5.57 ns | 53.1 | 32 B | 0 B | 65.5 |
+| Set | 672.54 ns | 166.98 ns | 49.9 | 208 B | 96 B | 71.9 |
+| Get Or Create | 159.6 ns | 118.06 ns | 86.1 | 176 B | 144 B | 91.7 |
+| Expiration | 200.17 ms | 200.13 ms | 100 | 336 B | 240 B | 85.6 |
+| Invalidate | 366.12 ns | 111.2 ns | 55.3 | 240 B | 96 B | 67.4 |
+| Concurrent Get Or Create | — | 2.34 ms | 0 | — | 2.84 KB | 0 |
 
-#### 8. CacheManager.Core — 652 of 1400
+#### 5. BitFaster.Caching — 782 of 1400
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Get Hit | 50.15 ns | 6.91 ns | 39.3 | 0 B | 0 B | 100 |
-| Get Miss | — | 4.81 ns | 0 | — | 0 B | 0 |
-| Set | 271.67 ns | 153.94 ns | 75.4 | 192 B | 96 B | 74.5 |
-| Get Or Create | — | 93.36 ns | 0 | — | 144 B | 0 |
-| Expiration | 200.17 ms | 200.16 ms | 100 | 408 B | 240 B | 78.2 |
-| Invalidate | 88.4 ns | 88.4 ns | 100 | 144 B | 96 B | 84.5 |
-| Concurrent Get Or Create | — | 2.21 ms | 0 | — | 2.76 KB | 0 |
+| Get Hit | 8.91 ns | 8.91 ns | 100 | 0 B | 0 B | 100 |
+| Get Miss | 8.82 ns | 5.57 ns | 81.8 | 0 B | 0 B | 100 |
+| Set | 166.98 ns | 166.98 ns | 100 | 96 B | 96 B | 100 |
+| Get Or Create | — | 118.06 ns | 0 | — | 144 B | 0 |
+| Expiration | — | 200.13 ms | 0 | — | 240 B | 0 |
+| Invalidate | 111.2 ns | 111.2 ns | 100 | 96 B | 96 B | 100 |
+| Concurrent Get Or Create | — | 2.34 ms | 0 | — | 2.84 KB | 0 |
+
+#### 6. EasyCaching.InMemory — 776 of 1400
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Get Hit | 80.53 ns | 8.91 ns | 34.9 | 48 B | 0 B | 57.7 |
+| Get Miss | 5.57 ns | 5.57 ns | 100 | 0 B | 0 B | 100 |
+| Set | 391.99 ns | 166.98 ns | 65.4 | 184 B | 96 B | 76 |
+| Get Or Create | — | 118.06 ns | 0 | — | 144 B | 0 |
+| Expiration | 200.13 ms | 200.13 ms | 100 | 240 B | 240 B | 100 |
+| Invalidate | 253.23 ns | 111.2 ns | 66.4 | 184 B | 96 B | 76 |
+| Concurrent Get Or Create | — | 2.34 ms | 0 | — | 2.84 KB | 0 |
+
+#### 7. Microsoft.Extensions.Caching.Hybrid — 743 of 1400
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Get Hit | 59.97 ns | 8.91 ns | 40.3 | 88 B | 0 B | 46.3 |
+| Get Miss | 266.74 ns | 5.57 ns | 15.7 | 440 B | 0 B | 22.7 |
+| Set | 629.79 ns | 166.98 ns | 51.6 | 584 B | 96 B | 44.4 |
+| Get Or Create | 376.02 ns | 118.06 ns | 56.2 | 584 B | 144 B | 52.6 |
+| Expiration | 200.25 ms | 200.13 ms | 100 | 1.05 KB | 240 B | 48.9 |
+| Invalidate | 655.68 ns | 111.2 ns | 41.3 | 984 B | 96 B | 34.5 |
+| Concurrent Get Or Create | 2.34 ms | 2.34 ms | 100 | 3.62 KB | 2.84 KB | 88.7 |
+
+#### 8. CacheManager.Core — 651 of 1400
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Get Hit | 65.69 ns | 8.91 ns | 38.6 | 0 B | 0 B | 100 |
+| Get Miss | — | 5.57 ns | 0 | — | 0 B | 0 |
+| Set | 273.22 ns | 166.98 ns | 78.3 | 192 B | 96 B | 74.5 |
+| Get Or Create | — | 118.06 ns | 0 | — | 144 B | 0 |
+| Expiration | 200.15 ms | 200.13 ms | 100 | 408 B | 240 B | 78.2 |
+| Invalidate | 117.5 ns | 111.2 ns | 97.3 | 144 B | 96 B | 84.5 |
+| Concurrent Get Or Create | — | 2.34 ms | 0 | — | 2.84 KB | 0 |
 
 </details>
 

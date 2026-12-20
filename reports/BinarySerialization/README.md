@@ -5,7 +5,7 @@
 # Binary Serialization
 
 <blockquote>
-<strong><a href="https://matrix.dev-team.org/?category=binary-serialization&amp;library=MemoryPack">MemoryPack</a></strong> leads the current rating · 8 libraries · 7 scenarios
+<strong><a href="https://matrix.dev-team.org/?category=binary-serialization&amp;library=MessagePack">MessagePack</a></strong> leads the current rating · 8 libraries · 7 scenarios
 </blockquote>
 
 
@@ -21,14 +21,14 @@ See [workflows/rating.md](../../workflows/rating.md).
 
 | # | Library | Scenarios | Time | Memory | Points | Group wins |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [**MemoryPack**](https://matrix.dev-team.org/?category=binary-serialization&library=MemoryPack) | 7/7 | 668 | 654 | 1322 | gold in Deserialize, gold in Round Trip, silver in Serialize |
-| 2 | [**MessagePack**](https://matrix.dev-team.org/?category=binary-serialization&library=MessagePack) | 7/7 | 520 | 695 | 1215 | gold in Serialize, bronze in Deserialize, bronze in Round Trip |
-| 3 | [**FlatSharp**](https://matrix.dev-team.org/?category=binary-serialization&library=FlatSharp) | 7/7 | 529 | 501 | 1030 | silver in Deserialize |
-| 4 | [**Google.Protobuf**](https://matrix.dev-team.org/?category=binary-serialization&library=Google.Protobuf) | 7/7 | 515 | 482 | 997 | bronze in Serialize |
-| 5 | [**protobuf-net**](https://matrix.dev-team.org/?category=binary-serialization&library=protobuf-net) | 7/7 | 346 | 493 | 840 |  |
+| 1 | [**MessagePack**](https://matrix.dev-team.org/?category=binary-serialization&library=MessagePack) | 7/7 | 643 | 700 | 1343 | gold in Deserialize, gold in Serialize, bronze in Round Trip |
+| 2 | [**MemoryPack**](https://matrix.dev-team.org/?category=binary-serialization&library=MemoryPack) | 7/7 | 632 | 640 | 1271 | gold in Round Trip, silver in Deserialize, silver in Serialize |
+| 3 | [**FlatSharp**](https://matrix.dev-team.org/?category=binary-serialization&library=FlatSharp) | 7/7 | 526 | 486 | 1012 | bronze in Deserialize |
+| 4 | [**Google.Protobuf**](https://matrix.dev-team.org/?category=binary-serialization&library=Google.Protobuf) | 7/7 | 482 | 469 | 951 | bronze in Serialize |
+| 5 | [**protobuf-net**](https://matrix.dev-team.org/?category=binary-serialization&library=protobuf-net) | 7/7 | 329 | 482 | 811 |  |
 | 6 | [**HyperSerializer**](https://matrix.dev-team.org/?category=binary-serialization&library=HyperSerializer) | 3/7 | 300 | 258 | 558 | silver in Round Trip |
-| 7 | [**Apache.Avro**](https://matrix.dev-team.org/?category=binary-serialization&library=Apache.Avro) | 7/7 | 248 | 310 | 557 |  |
-| 8 | [**MongoDB.Bson**](https://matrix.dev-team.org/?category=binary-serialization&library=MongoDB.Bson) | 7/7 | 205 | 232 | 437 |  |
+| 7 | [**Apache.Avro**](https://matrix.dev-team.org/?category=binary-serialization&library=Apache.Avro) | 7/7 | 222 | 300 | 523 |  |
+| 8 | [**MongoDB.Bson**](https://matrix.dev-team.org/?category=binary-serialization&library=MongoDB.Bson) | 7/7 | 192 | 224 | 416 |  |
 
 
 <details>
@@ -42,101 +42,101 @@ nothing for it. Add the two Points columns over every scenario and you get the
 rating above. The same breakdown appears as a hint on any points value in the
 [application](https://matrix.dev-team.org/?category=binary-serialization).
 
-#### 1. MemoryPack — 1322 of 1400
+#### 1. MessagePack — 1343 of 1400
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Serialize Simple Object | 31.51 ns | 20.54 ns | 81.4 | 48 B | 32 B | 88.2 |
-| Deserialize Simple Object | 26.44 ns | 20.4 ns | 88.3 | 64 B | 64 B | 100 |
-| Serialize Nested Object | 47.34 ns | 47.34 ns | 100 | 72 B | 48 B | 86.6 |
-| Deserialize Nested Object | 90.67 ns | 90.67 ns | 100 | 296 B | 264 B | 94.9 |
-| Serialize Collection | 64.21 ns | 64.21 ns | 100 | 88 B | 56 B | 84.5 |
-| Deserialize Collection | 111.5 ns | 111.5 ns | 100 | 328 B | 328 B | 100 |
-| Enum Round Trip | 24.13 ns | 23.05 ns | 97.8 | 56 B | 56 B | 100 |
+| Serialize Simple Object | 17.16 ns | 12.03 ns | 84.7 | 32 B | 32 B | 100 |
+| Deserialize Simple Object | 21.61 ns | 13.02 ns | 78.7 | 64 B | 64 B | 100 |
+| Serialize Nested Object | 32.08 ns | 32.08 ns | 100 | 48 B | 48 B | 100 |
+| Deserialize Nested Object | 57.5 ns | 57.25 ns | 99.8 | 200 B | 200 B | 100 |
+| Serialize Collection | 40.05 ns | 40.05 ns | 100 | 56 B | 56 B | 100 |
+| Deserialize Collection | 78.11 ns | 76.61 ns | 99 | 304 B | 304 B | 100 |
+| Enum Round Trip | 21.86 ns | 13.74 ns | 80.3 | 56 B | 56 B | 100 |
 
-#### 2. MessagePack — 1215 of 1400
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Serialize Simple Object | 39.94 ns | 20.54 ns | 72.5 | 32 B | 32 B | 100 |
-| Deserialize Simple Object | 55.75 ns | 20.4 ns | 61.4 | 64 B | 64 B | 100 |
-| Serialize Nested Object | 69.68 ns | 47.34 ns | 82.7 | 48 B | 48 B | 100 |
-| Deserialize Nested Object | 152.04 ns | 90.67 ns | 77.4 | 296 B | 264 B | 94.9 |
-| Serialize Collection | 81.59 ns | 64.21 ns | 88.9 | 56 B | 56 B | 100 |
-| Deserialize Collection | 182.07 ns | 111.5 ns | 78.4 | 328 B | 328 B | 100 |
-| Enum Round Trip | 68.68 ns | 23.05 ns | 58.8 | 56 B | 56 B | 100 |
-
-#### 3. FlatSharp — 1030 of 1400
+#### 2. MemoryPack — 1271 of 1400
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Serialize Simple Object | 55.13 ns | 20.54 ns | 62 | 152 B | 32 B | 56.4 |
-| Deserialize Simple Object | 33.27 ns | 20.4 ns | 79 | 80 B | 64 B | 92 |
-| Serialize Nested Object | 111.06 ns | 47.34 ns | 65.7 | 304 B | 48 B | 46.9 |
-| Deserialize Nested Object | 94.3 ns | 90.67 ns | 98.1 | 264 B | 264 B | 100 |
-| Serialize Collection | 143.44 ns | 64.21 ns | 67.2 | 392 B | 56 B | 43.9 |
-| Deserialize Collection | 134.48 ns | 111.5 ns | 91.1 | 400 B | 328 B | 91.1 |
-| Enum Round Trip | 54.28 ns | 23.05 ns | 66 | 136 B | 56 B | 70.7 |
+| Serialize Simple Object | 25.11 ns | 12.03 ns | 70.6 | 48 B | 32 B | 88.2 |
+| Deserialize Simple Object | 17.91 ns | 13.02 ns | 86.1 | 64 B | 64 B | 100 |
+| Serialize Nested Object | 39.82 ns | 32.08 ns | 90 | 72 B | 48 B | 86.6 |
+| Deserialize Nested Object | 57.25 ns | 57.25 ns | 100 | 296 B | 200 B | 83.7 |
+| Serialize Collection | 42.22 ns | 40.05 ns | 97.5 | 88 B | 56 B | 84.5 |
+| Deserialize Collection | 76.61 ns | 76.61 ns | 100 | 328 B | 304 B | 96.5 |
+| Enum Round Trip | 18.33 ns | 13.74 ns | 87.3 | 56 B | 56 B | 100 |
 
-#### 4. Google.Protobuf — 997 of 1400
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Serialize Simple Object | 35.9 ns | 20.54 ns | 76.4 | 104 B | 32 B | 66.1 |
-| Deserialize Simple Object | 68.09 ns | 20.4 ns | 55.7 | 240 B | 64 B | 57.7 |
-| Serialize Nested Object | 75.17 ns | 47.34 ns | 79.7 | 112 B | 48 B | 72.8 |
-| Deserialize Nested Object | 126.22 ns | 90.67 ns | 84.9 | 392 B | 264 B | 83.2 |
-| Serialize Collection | 82.83 ns | 64.21 ns | 88.2 | 128 B | 56 B | 72.5 |
-| Deserialize Collection | 196.26 ns | 111.5 ns | 75.5 | 536 B | 328 B | 79.3 |
-| Enum Round Trip | 78.04 ns | 23.05 ns | 55.2 | 296 B | 56 B | 50 |
-
-#### 5. protobuf-net — 840 of 1400
+#### 3. FlatSharp — 1012 of 1400
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Serialize Simple Object | 108.74 ns | 20.54 ns | 44.3 | 192 B | 32 B | 50.9 |
-| Deserialize Simple Object | 116.79 ns | 20.4 ns | 42.6 | 152 B | 64 B | 70.7 |
-| Serialize Nested Object | 198.63 ns | 47.34 ns | 49.2 | 200 B | 48 B | 56.7 |
-| Deserialize Nested Object | 248.95 ns | 90.67 ns | 60.6 | 288 B | 264 B | 96.1 |
-| Serialize Collection | 240.87 ns | 64.21 ns | 51.9 | 216 B | 56 B | 57.7 |
-| Deserialize Collection | 386.72 ns | 111.5 ns | 53.9 | 424 B | 328 B | 88.6 |
-| Enum Round Trip | 124.39 ns | 23.05 ns | 43.8 | 128 B | 56 B | 72.5 |
+| Serialize Simple Object | 36.09 ns | 12.03 ns | 59.3 | 152 B | 32 B | 56.4 |
+| Deserialize Simple Object | 22.43 ns | 13.02 ns | 77.4 | 80 B | 64 B | 92 |
+| Serialize Nested Object | 71.86 ns | 32.08 ns | 67.4 | 304 B | 48 B | 46.9 |
+| Deserialize Nested Object | 58.77 ns | 57.25 ns | 98.7 | 264 B | 200 B | 88.2 |
+| Serialize Collection | 89.07 ns | 40.05 ns | 67.5 | 392 B | 56 B | 43.9 |
+| Deserialize Collection | 85.96 ns | 76.61 ns | 94.5 | 400 B | 304 B | 88 |
+| Enum Round Trip | 37.76 ns | 13.74 ns | 61.7 | 136 B | 56 B | 70.7 |
+
+#### 4. Google.Protobuf — 951 of 1400
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Serialize Simple Object | 23.66 ns | 12.03 ns | 72.7 | 104 B | 32 B | 66.1 |
+| Deserialize Simple Object | 50.54 ns | 13.02 ns | 52.2 | 240 B | 64 B | 57.7 |
+| Serialize Nested Object | 62.18 ns | 32.08 ns | 72.4 | 112 B | 48 B | 72.8 |
+| Deserialize Nested Object | 90.48 ns | 57.25 ns | 79.8 | 392 B | 200 B | 73.4 |
+| Serialize Collection | 75.86 ns | 40.05 ns | 73.1 | 128 B | 56 B | 72.5 |
+| Deserialize Collection | 136.33 ns | 76.61 ns | 75.2 | 536 B | 304 B | 76.5 |
+| Enum Round Trip | 45.29 ns | 13.74 ns | 56.4 | 296 B | 56 B | 50 |
+
+#### 5. protobuf-net — 811 of 1400
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Serialize Simple Object | 73.82 ns | 12.03 ns | 41.7 | 192 B | 32 B | 50.9 |
+| Deserialize Simple Object | 79.62 ns | 13.02 ns | 41.7 | 152 B | 64 B | 70.7 |
+| Serialize Nested Object | 152.34 ns | 32.08 ns | 46.4 | 200 B | 48 B | 56.7 |
+| Deserialize Nested Object | 179.16 ns | 57.25 ns | 56.9 | 288 B | 200 B | 84.7 |
+| Serialize Collection | 178.21 ns | 40.05 ns | 47.9 | 216 B | 56 B | 57.7 |
+| Deserialize Collection | 261.63 ns | 76.61 ns | 54.4 | 392 B | 304 B | 88.8 |
+| Enum Round Trip | 90.9 ns | 13.74 ns | 40.1 | 128 B | 56 B | 72.5 |
 
 #### 6. HyperSerializer — 558 of 1400
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Serialize Simple Object | 20.54 ns | 20.54 ns | 100 | 80 B | 32 B | 73.4 |
-| Deserialize Simple Object | 20.4 ns | 20.4 ns | 100 | 64 B | 64 B | 100 |
-| Serialize Nested Object | — | 47.34 ns | 0 | — | 48 B | 0 |
-| Deserialize Nested Object | — | 90.67 ns | 0 | — | 264 B | 0 |
-| Serialize Collection | — | 64.21 ns | 0 | — | 56 B | 0 |
-| Deserialize Collection | — | 111.5 ns | 0 | — | 328 B | 0 |
-| Enum Round Trip | 23.05 ns | 23.05 ns | 100 | 88 B | 56 B | 84.5 |
+| Serialize Simple Object | 12.03 ns | 12.03 ns | 100 | 80 B | 32 B | 73.4 |
+| Deserialize Simple Object | 13.02 ns | 13.02 ns | 100 | 64 B | 64 B | 100 |
+| Serialize Nested Object | — | 32.08 ns | 0 | — | 48 B | 0 |
+| Deserialize Nested Object | — | 57.25 ns | 0 | — | 200 B | 0 |
+| Serialize Collection | — | 40.05 ns | 0 | — | 56 B | 0 |
+| Deserialize Collection | — | 76.61 ns | 0 | — | 304 B | 0 |
+| Enum Round Trip | 13.74 ns | 13.74 ns | 100 | 88 B | 56 B | 84.5 |
 
-#### 7. Apache.Avro — 557 of 1400
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Serialize Simple Object | 172.15 ns | 20.54 ns | 35.3 | 456 B | 32 B | 34.2 |
-| Deserialize Simple Object | 200.22 ns | 20.4 ns | 32.6 | 280 B | 64 B | 53.8 |
-| Serialize Nested Object | 301.17 ns | 47.34 ns | 40 | 568 B | 48 B | 34.9 |
-| Deserialize Nested Object | 469.12 ns | 90.67 ns | 44.2 | 648 B | 264 B | 65.5 |
-| Serialize Collection | 716.2 ns | 64.21 ns | 30.2 | 1.32 KB | 56 B | 24.1 |
-| Deserialize Collection | 1.25 μs | 111.5 ns | 30 | 1.48 KB | 328 B | 47.9 |
-| Enum Round Trip | 190.95 ns | 23.05 ns | 35.4 | 304 B | 56 B | 49.4 |
-
-#### 8. MongoDB.Bson — 437 of 1400
+#### 7. Apache.Avro — 523 of 1400
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Serialize Simple Object | 317.1 ns | 20.54 ns | 26 | 1008 B | 32 B | 23.3 |
-| Deserialize Simple Object | 321.11 ns | 20.4 ns | 25.8 | 736 B | 64 B | 34 |
-| Serialize Nested Object | 516.31 ns | 47.34 ns | 30.6 | 1.02 KB | 48 B | 26 |
-| Deserialize Nested Object | 604.33 ns | 90.67 ns | 38.9 | 1008 B | 264 B | 52.8 |
-| Serialize Collection | 802.57 ns | 64.21 ns | 28.5 | 1.22 KB | 56 B | 25.1 |
-| Deserialize Collection | 1.05 μs | 111.5 ns | 32.8 | 1.45 KB | 328 B | 48.4 |
-| Enum Round Trip | 463.09 ns | 23.05 ns | 22.8 | 1.6 KB | 56 B | 21.9 |
+| Serialize Simple Object | 129.65 ns | 12.03 ns | 31.6 | 456 B | 32 B | 34.2 |
+| Deserialize Simple Object | 168.68 ns | 13.02 ns | 28.7 | 280 B | 64 B | 53.8 |
+| Serialize Nested Object | 238.06 ns | 32.08 ns | 37.2 | 568 B | 48 B | 34.9 |
+| Deserialize Nested Object | 373.66 ns | 57.25 ns | 39.4 | 648 B | 200 B | 57.7 |
+| Serialize Collection | 557.83 ns | 40.05 ns | 27.1 | 1.32 KB | 56 B | 24.1 |
+| Deserialize Collection | 1.06 μs | 76.61 ns | 27.1 | 1.48 KB | 304 B | 46.2 |
+| Enum Round Trip | 150.97 ns | 13.74 ns | 31.1 | 304 B | 56 B | 49.4 |
+
+#### 8. MongoDB.Bson — 416 of 1400
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Serialize Simple Object | 203.6 ns | 12.03 ns | 25.2 | 1008 B | 32 B | 23.3 |
+| Deserialize Simple Object | 229.09 ns | 13.02 ns | 24.7 | 736 B | 64 B | 34 |
+| Serialize Nested Object | 386.04 ns | 32.08 ns | 29.2 | 1.02 KB | 48 B | 26 |
+| Deserialize Nested Object | 461.9 ns | 57.25 ns | 35.5 | 1008 B | 200 B | 46.6 |
+| Serialize Collection | 595 ns | 40.05 ns | 26.2 | 1.22 KB | 56 B | 25.1 |
+| Deserialize Collection | 841.78 ns | 76.61 ns | 30.3 | 1.45 KB | 304 B | 46.7 |
+| Enum Round Trip | 336.42 ns | 13.74 ns | 20.9 | 1.6 KB | 56 B | 21.9 |
 
 </details>
 

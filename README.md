@@ -36,7 +36,7 @@
 
 | Category | Leader | Libraries | Scenarios | Full report |
 |---|---|---:|---:|---|
-| [**Binary Serialization**](#binary-serialization) | [MemoryPack](https://matrix.dev-team.org/?category=binary-serialization&library=MemoryPack) | 8 | 7 | [Every scenario →](reports/BinarySerialization/README.md) |
+| [**Binary Serialization**](#binary-serialization) | [MessagePack](https://matrix.dev-team.org/?category=binary-serialization&library=MessagePack) | 8 | 7 | [Every scenario →](reports/BinarySerialization/README.md) |
 | [**Caching**](#caching) | [LazyCache](https://matrix.dev-team.org/?category=caching&library=LazyCache) | 8 | 8 | [Every scenario →](reports/Caching/README.md) |
 | [**CLI Parsing**](#cli-parsing) | [McMaster.Extensions.CommandLineUtils](https://matrix.dev-team.org/?category=cli-parsing&library=McMaster.Extensions.CommandLineUtils) | 11 | 10 | [Every scenario →](reports/CliParsing/README.md) |
 | [**Compression Codecs**](#compression-codecs) | [ZstdNet](https://matrix.dev-team.org/?category=compression-codecs&library=ZstdNet) | 7 | 6 | [Every scenario →](reports/CompressionCodecs/README.md) |
@@ -68,7 +68,7 @@ The README is a generated snapshot of the reports committed to this repository.
 ## [Binary Serialization](https://matrix.dev-team.org/?category=binary-serialization)
 
 <blockquote>
-<strong><a href="https://matrix.dev-team.org/?category=binary-serialization&amp;library=MemoryPack">MemoryPack</a></strong> leads the current rating · 8 libraries · 7 scenarios
+<strong><a href="https://matrix.dev-team.org/?category=binary-serialization&amp;library=MessagePack">MessagePack</a></strong> leads the current rating · 8 libraries · 7 scenarios
 </blockquote>
 
 [![Binary Serialization rating](reports/BinarySerialization/charts/rating.png)](https://matrix.dev-team.org/?category=binary-serialization)

@@ -1,0 +1,1875 @@
+// Validating benchmarks:
+// ***** BenchmarkRunner: Start   *****
+// ***** Found 20 benchmark(s) in total *****
+// ***** Building 1 exe(s) in Parallel: Start   *****
+// start dotnet restore gen.csproj /p:ArtifactsPath=/home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/a /p:MatrixMode=Benchmark /p:BenchmarkDotNetGatherReferences=true --nodeReuse:false /p:UseSharedCompilation=false /p:Deterministic=true /p:Optimize=true in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1
+// command took 2.16 sec and exited with 0
+// /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/gen.csproj : warning NU1903: Package 'Microsoft.Extensions.Caching.Memory' 6.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-qj66-m88j-hmgj
+// start dotnet build gen.csproj -f net11.0 -c Release /p:ArtifactsPath=/home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/a /p:MatrixMode=Benchmark /p:BenchmarkDotNetGatherReferences=true --no-restore --nodeReuse:false /p:UseSharedCompilation=false /p:Deterministic=true /p:Optimize=true in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1
+// command took 7.96 sec and exited with 0
+// /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/gen.csproj : warning NU1903: Package 'Microsoft.Extensions.Caching.Memory' 6.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-qj66-m88j-hmgj [TargetFramework=net11.0]
+// start dotnet build gen.csproj -f net11.0 -c Release /p:ArtifactsPath=/home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/a /p:MatrixMode=Benchmark --nodeReuse:false /p:UseSharedCompilation=false /p:Deterministic=true /p:Optimize=true in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1
+// command took 4.07 sec and exited with 0
+// /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/gen.csproj : warning NU1903: Package 'Microsoft.Extensions.Caching.Memory' 6.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-qj66-m88j-hmgj
+// /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/gen.csproj : warning NU1903: Package 'Microsoft.Extensions.Caching.Memory' 6.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-qj66-m88j-hmgj [TargetFramework=net11.0]
+// ***** Done, took 00:00:14 (14.27 sec)   *****
+// Found 4 benchmarks:
+//   Escape.Handlebars: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   Escape.RazorBlade: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   Escape.RazorLight: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   Escape.Stubble: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+// **************************
+// Benchmark: Escape.Handlebars: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.TemplateEngines-gen.dll --ipcPort 38523 --benchmarkName Matrix.TemplateEngines.Benchmarks.Escape.Handlebars --job Quick --diagnoserRunMode 3 --benchmarkId 0 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX10v1,AVX512 BF16+FP16,AVX512 BITALG+VBMI2+VNNI+VPOPCNTDQ,AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL,AvxVnni,SERIALIZE VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 15833426.00 ns, 15.8334 ms/op
+WorkloadJitting  2: 30 op, 353587.00 ns, 11.7862 us/op
+WorkloadJitting  3: 30 op, 310317.00 ns, 10.3439 us/op
+WorkloadJitting  4: 1 op, 11077.00 ns, 11.0770 us/op
+
+WorkloadPilot    1: 1 op, 6764.00 ns, 6.7640 us/op
+
+WorkloadPilot    1: 16 op, 12560.00 ns, 785.0000 ns/op
+WorkloadPilot    2: 318480 op, 61386871.00 ns, 192.7495 ns/op
+WorkloadPilot    3: 1297024 op, 243270242.00 ns, 187.5603 ns/op
+WorkloadPilot    4: 1332912 op, 223627875.00 ns, 167.7739 ns/op
+WorkloadPilot    5: 1490112 op, 251171736.00 ns, 168.5590 ns/op
+WorkloadPilot    6: 1483168 op, 251920654.00 ns, 169.8531 ns/op
+WorkloadPilot    7: 1471872 op, 250784420.00 ns, 170.3847 ns/op
+
+WorkloadWarmup   1: 1471872 op, 251188238.00 ns, 170.6590 ns/op
+WorkloadWarmup   2: 1471872 op, 246177914.00 ns, 167.2550 ns/op
+WorkloadWarmup   3: 1471872 op, 246059584.00 ns, 167.1746 ns/op
+WorkloadWarmup   4: 1471872 op, 245270939.00 ns, 166.6388 ns/op
+WorkloadWarmup   5: 1471872 op, 250698207.00 ns, 170.3261 ns/op
+
+// BeforeActualRun
+WorkloadActual   1: 1471872 op, 245177756.00 ns, 166.5755 ns/op
+WorkloadActual   2: 1471872 op, 242907567.00 ns, 165.0331 ns/op
+WorkloadActual   3: 1471872 op, 243399385.00 ns, 165.3672 ns/op
+WorkloadActual   4: 1471872 op, 245225234.00 ns, 166.6077 ns/op
+WorkloadActual   5: 1471872 op, 246967027.00 ns, 167.7911 ns/op
+WorkloadActual   6: 1471872 op, 246462088.00 ns, 167.4480 ns/op
+WorkloadActual   7: 1471872 op, 243473752.00 ns, 165.4177 ns/op
+WorkloadActual   8: 1471872 op, 245041983.00 ns, 166.4832 ns/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 1471872 op, 244788808.00 ns, 166.3112 ns/op
+WorkloadResult   1: 1471872 op, 245177756.00 ns, 166.5755 ns/op
+WorkloadResult   2: 1471872 op, 242907567.00 ns, 165.0331 ns/op
+WorkloadResult   3: 1471872 op, 243399385.00 ns, 165.3672 ns/op
+WorkloadResult   4: 1471872 op, 245225234.00 ns, 166.6077 ns/op
+WorkloadResult   5: 1471872 op, 246967027.00 ns, 167.7911 ns/op
+WorkloadResult   6: 1471872 op, 246462088.00 ns, 167.4480 ns/op
+WorkloadResult   7: 1471872 op, 243473752.00 ns, 165.4177 ns/op
+WorkloadResult   8: 1471872 op, 245041983.00 ns, 166.4832 ns/op
+// GC:  1 0 0 117749760 1471872
+
+// AfterAll
+// Benchmark Process 4534 has exited with code 0.
+
+Mean = 166.340 ns, StdErr = 0.353 ns (0.21%), N = 8, StdDev = 0.999 ns
+Min = 165.033 ns, Q1 = 165.405 ns, Median = 166.529 ns, Q3 = 166.818 ns, Max = 167.791 ns
+IQR = 1.413 ns, LowerFence = 163.286 ns, UpperFence = 168.937 ns
+ConfidenceInterval = [164.430 ns; 168.251 ns] (CI 99.9%), Margin = 1.910 ns (1.15% of Mean)
+Skewness = 0.06, Kurtosis = 1.32, MValue = 2
+
+// ** Remained 19 (95.0 %) benchmark(s) to run. Estimated finish 2026-12-20 8:48 (0h 1m from now) **
+// **************************
+// Benchmark: Escape.RazorBlade: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.TemplateEngines-gen.dll --ipcPort 43707 --benchmarkName Matrix.TemplateEngines.Benchmarks.Escape.RazorBlade --job Quick --diagnoserRunMode 3 --benchmarkId 1 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX10v1,AVX512 BF16+FP16,AVX512 BITALG+VBMI2+VNNI+VPOPCNTDQ,AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL,AvxVnni,SERIALIZE VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 3026883.00 ns, 3.0269 ms/op
+WorkloadJitting  2: 30 op, 101653.00 ns, 3.3884 us/op
+WorkloadJitting  3: 30 op, 131321.00 ns, 4.3774 us/op
+WorkloadJitting  4: 1 op, 5680.00 ns, 5.6800 us/op
+
+WorkloadPilot    1: 1 op, 3970.00 ns, 3.9700 us/op
+
+WorkloadPilot    1: 16 op, 12019.00 ns, 751.1875 ns/op
+WorkloadPilot    2: 332816 op, 90390244.00 ns, 271.5922 ns/op
+WorkloadPilot    3: 920512 op, 175707568.00 ns, 190.8803 ns/op
+WorkloadPilot    4: 1309728 op, 246639801.00 ns, 188.3138 ns/op
+WorkloadPilot    5: 1327584 op, 242158593.00 ns, 182.4055 ns/op
+WorkloadPilot    6: 1370576 op, 253006478.00 ns, 184.5986 ns/op
+WorkloadPilot    7: 1354304 op, 242759136.00 ns, 179.2501 ns/op
+WorkloadPilot    8: 1394704 op, 250531756.00 ns, 179.6308 ns/op
+WorkloadPilot    9: 1391744 op, 250230963.00 ns, 179.7967 ns/op
+
+WorkloadWarmup   1: 1391744 op, 250173394.00 ns, 179.7553 ns/op
+WorkloadWarmup   2: 1391744 op, 246803087.00 ns, 177.3337 ns/op
+WorkloadWarmup   3: 1391744 op, 245879503.00 ns, 176.6701 ns/op
+WorkloadWarmup   4: 1391744 op, 246759027.00 ns, 177.3020 ns/op
+WorkloadWarmup   5: 1391744 op, 249303639.00 ns, 179.1304 ns/op
+
+// BeforeActualRun
+WorkloadActual   1: 1391744 op, 244537557.00 ns, 175.7058 ns/op
+WorkloadActual   2: 1391744 op, 244383395.00 ns, 175.5951 ns/op
+WorkloadActual   3: 1391744 op, 236333063.00 ns, 169.8107 ns/op
+WorkloadActual   4: 1391744 op, 230852224.00 ns, 165.8726 ns/op
+WorkloadActual   5: 1391744 op, 225000619.00 ns, 161.6681 ns/op
+WorkloadActual   6: 1391744 op, 235919713.00 ns, 169.5137 ns/op
+WorkloadActual   7: 1391744 op, 241220330.00 ns, 173.3223 ns/op
+WorkloadActual   8: 1391744 op, 238796943.00 ns, 171.5811 ns/op
+WorkloadActual   9: 1391744 op, 244939474.00 ns, 175.9946 ns/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 1391744 op, 249486601.00 ns, 179.2618 ns/op
+WorkloadResult   1: 1391744 op, 244537557.00 ns, 175.7058 ns/op
+WorkloadResult   2: 1391744 op, 244383395.00 ns, 175.5951 ns/op
+WorkloadResult   3: 1391744 op, 236333063.00 ns, 169.8107 ns/op
+WorkloadResult   4: 1391744 op, 230852224.00 ns, 165.8726 ns/op
+WorkloadResult   5: 1391744 op, 225000619.00 ns, 161.6681 ns/op
+WorkloadResult   6: 1391744 op, 235919713.00 ns, 169.5137 ns/op
+WorkloadResult   7: 1391744 op, 241220330.00 ns, 173.3223 ns/op
+WorkloadResult   8: 1391744 op, 238796943.00 ns, 171.5811 ns/op
+WorkloadResult   9: 1391744 op, 244939474.00 ns, 175.9946 ns/op
+// GC:  11 0 0 1002055680 1391744
+
+// AfterAll
+// Benchmark Process 4551 has exited with code 0.
+
+Mean = 171.007 ns, StdErr = 1.628 ns (0.95%), N = 9, StdDev = 4.885 ns
+Min = 161.668 ns, Q1 = 169.514 ns, Median = 171.581 ns, Q3 = 175.595 ns, Max = 175.995 ns
+IQR = 6.081 ns, LowerFence = 160.392 ns, UpperFence = 184.717 ns
+ConfidenceInterval = [162.798 ns; 179.217 ns] (CI 99.9%), Margin = 8.210 ns (4.80% of Mean)
+Skewness = -0.59, Kurtosis = 1.93, MValue = 2
+
+// ** Remained 18 (90.0 %) benchmark(s) to run. Estimated finish 2026-12-20 8:48 (0h 1m from now) **
+// **************************
+// Benchmark: Escape.RazorLight: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.TemplateEngines-gen.dll --ipcPort 43773 --benchmarkName Matrix.TemplateEngines.Benchmarks.Escape.RazorLight --job Quick --diagnoserRunMode 3 --benchmarkId 2 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX10v1,AVX512 BF16+FP16,AVX512 BITALG+VBMI2+VNNI+VPOPCNTDQ,AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL,AvxVnni,SERIALIZE VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 1215659495.00 ns, 1.2157 s/op
+WorkloadJitting  2: 1 op, 639414.00 ns, 639.4140 us/op
+WorkloadJitting  3: 30 op, 661493.00 ns, 22.0498 us/op
+WorkloadJitting  4: 30 op, 647884.00 ns, 21.5961 us/op
+WorkloadJitting  5: 1 op, 95349.00 ns, 95.3490 us/op
+
+WorkloadPilot    1: 1 op, 72642.00 ns, 72.6420 us/op
+
+WorkloadPilot    1: 16 op, 244988.00 ns, 15.3118 us/op
+WorkloadPilot    2: 16336 op, 38069084.00 ns, 2.3304 us/op
+WorkloadPilot    3: 107280 op, 182948846.00 ns, 1.7053 us/op
+WorkloadPilot    4: 146608 op, 230692327.00 ns, 1.5735 us/op
+WorkloadPilot    5: 158880 op, 249338108.00 ns, 1.5693 us/op
+WorkloadPilot    6: 159312 op, 250677375.00 ns, 1.5735 us/op
+WorkloadPilot    7: 158896 op, 276213448.00 ns, 1.7383 us/op
+WorkloadPilot    8: 143824 op, 231671046.00 ns, 1.6108 us/op
+WorkloadPilot    9: 155216 op, 243003157.00 ns, 1.5656 us/op
+WorkloadPilot   10: 159696 op, 249569189.00 ns, 1.5628 us/op
+WorkloadPilot   11: 159984 op, 251232222.00 ns, 1.5704 us/op
+
+WorkloadWarmup   1: 159984 op, 250698484.00 ns, 1.5670 us/op
+WorkloadWarmup   2: 159984 op, 249888383.00 ns, 1.5620 us/op
+WorkloadWarmup   3: 159984 op, 250317946.00 ns, 1.5646 us/op
+WorkloadWarmup   4: 159984 op, 250676293.00 ns, 1.5669 us/op
+WorkloadWarmup   5: 159984 op, 250440678.00 ns, 1.5654 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 159984 op, 250777729.00 ns, 1.5675 us/op
+WorkloadActual   2: 159984 op, 249721040.00 ns, 1.5609 us/op
+WorkloadActual   3: 159984 op, 255497786.00 ns, 1.5970 us/op
+WorkloadActual   4: 159984 op, 252830432.00 ns, 1.5803 us/op
+WorkloadActual   5: 159984 op, 252050676.00 ns, 1.5755 us/op
+WorkloadActual   6: 159984 op, 247651097.00 ns, 1.5480 us/op
+WorkloadActual   7: 159984 op, 249761273.00 ns, 1.5612 us/op
+WorkloadActual   8: 159984 op, 251052770.00 ns, 1.5692 us/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 159984 op, 248095083.00 ns, 1.5507 us/op
+WorkloadResult   1: 159984 op, 250777729.00 ns, 1.5675 us/op
+WorkloadResult   2: 159984 op, 249721040.00 ns, 1.5609 us/op
+WorkloadResult   3: 159984 op, 255497786.00 ns, 1.5970 us/op
+WorkloadResult   4: 159984 op, 252830432.00 ns, 1.5803 us/op
+WorkloadResult   5: 159984 op, 252050676.00 ns, 1.5755 us/op
+WorkloadResult   6: 159984 op, 247651097.00 ns, 1.5480 us/op
+WorkloadResult   7: 159984 op, 249761273.00 ns, 1.5612 us/op
+WorkloadResult   8: 159984 op, 251052770.00 ns, 1.5692 us/op
+// GC:  4 0 0 409563432 159984
+
+// AfterAll
+// Benchmark Process 4568 has exited with code 0.
+
+Mean = 1.570 μs, StdErr = 0.005 μs (0.33%), N = 8, StdDev = 0.015 μs
+Min = 1.548 μs, Q1 = 1.561 μs, Median = 1.568 μs, Q3 = 1.577 μs, Max = 1.597 μs
+IQR = 0.016 μs, LowerFence = 1.538 μs, UpperFence = 1.600 μs
+ConfidenceInterval = [1.542 μs; 1.598 μs] (CI 99.9%), Margin = 0.028 μs (1.79% of Mean)
+Skewness = 0.35, Kurtosis = 2.11, MValue = 2
+
+// ** Remained 17 (85.0 %) benchmark(s) to run. Estimated finish 2026-12-20 8:49 (0h 1m from now) **
+// **************************
+// Benchmark: Escape.Stubble: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.TemplateEngines-gen.dll --ipcPort 37371 --benchmarkName Matrix.TemplateEngines.Benchmarks.Escape.Stubble --job Quick --diagnoserRunMode 3 --benchmarkId 3 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX10v1,AVX512 BF16+FP16,AVX512 BITALG+VBMI2+VNNI+VPOPCNTDQ,AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL,AvxVnni,SERIALIZE VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 17079655.00 ns, 17.0797 ms/op
+WorkloadJitting  2: 30 op, 589110.00 ns, 19.6370 us/op
+WorkloadJitting  3: 30 op, 193568.00 ns, 6.4523 us/op
+WorkloadJitting  4: 1 op, 11945.00 ns, 11.9450 us/op
+
+WorkloadPilot    1: 1 op, 7275.00 ns, 7.2750 us/op
+
+WorkloadPilot    1: 16 op, 16847.00 ns, 1.0529 us/op
+WorkloadPilot    2: 237440 op, 121676229.00 ns, 512.4504 ns/op
+WorkloadPilot    3: 487856 op, 169859171.00 ns, 348.1748 ns/op
+WorkloadPilot    4: 718032 op, 228045429.00 ns, 317.5979 ns/op
+WorkloadPilot    5: 787168 op, 246808370.00 ns, 313.5396 ns/op
+WorkloadPilot    6: 797360 op, 250761311.00 ns, 314.4895 ns/op
+WorkloadPilot    7: 794944 op, 254609874.00 ns, 320.2866 ns/op
+WorkloadPilot    8: 780560 op, 250461315.00 ns, 320.8739 ns/op
+
+WorkloadWarmup   1: 780560 op, 249415602.00 ns, 319.5342 ns/op
+WorkloadWarmup   2: 780560 op, 256807968.00 ns, 329.0048 ns/op
+WorkloadWarmup   3: 780560 op, 249731861.00 ns, 319.9394 ns/op
+WorkloadWarmup   4: 780560 op, 250143913.00 ns, 320.4672 ns/op
+WorkloadWarmup   5: 780560 op, 259357293.00 ns, 332.2708 ns/op
+
+// BeforeActualRun
+WorkloadActual   1: 780560 op, 248778840.00 ns, 318.7184 ns/op
+WorkloadActual   2: 780560 op, 254330296.00 ns, 325.8306 ns/op
+WorkloadActual   3: 780560 op, 243845295.00 ns, 312.3979 ns/op
+WorkloadActual   4: 780560 op, 254496442.00 ns, 326.0434 ns/op
+WorkloadActual   5: 780560 op, 248356469.00 ns, 318.1773 ns/op
+WorkloadActual   6: 780560 op, 237775193.00 ns, 304.6213 ns/op
+WorkloadActual   7: 780560 op, 240950930.00 ns, 308.6898 ns/op
+WorkloadActual   8: 780560 op, 246675772.00 ns, 316.0241 ns/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 780560 op, 264325227.00 ns, 338.6354 ns/op
+WorkloadResult   1: 780560 op, 248778840.00 ns, 318.7184 ns/op
+WorkloadResult   2: 780560 op, 254330296.00 ns, 325.8306 ns/op
+WorkloadResult   3: 780560 op, 243845295.00 ns, 312.3979 ns/op
+WorkloadResult   4: 780560 op, 254496442.00 ns, 326.0434 ns/op
+WorkloadResult   5: 780560 op, 248356469.00 ns, 318.1773 ns/op
+WorkloadResult   6: 780560 op, 237775193.00 ns, 304.6213 ns/op
+WorkloadResult   7: 780560 op, 240950930.00 ns, 308.6898 ns/op
+WorkloadResult   8: 780560 op, 246675772.00 ns, 316.0241 ns/op
+// GC:  26 0 0 2241768320 780560
+
+// AfterAll
+// Benchmark Process 4587 has exited with code 0.
+
+Mean = 316.313 ns, StdErr = 2.688 ns (0.85%), N = 8, StdDev = 7.604 ns
+Min = 304.621 ns, Q1 = 311.471 ns, Median = 317.101 ns, Q3 = 320.496 ns, Max = 326.043 ns
+IQR = 9.026 ns, LowerFence = 297.933 ns, UpperFence = 334.035 ns
+ConfidenceInterval = [301.774 ns; 330.852 ns] (CI 99.9%), Margin = 14.539 ns (4.60% of Mean)
+Skewness = -0.08, Kurtosis = 1.48, MValue = 2
+
+// ** Remained 16 (80.0 %) benchmark(s) to run. Estimated finish 2026-12-20 8:49 (0h 1m from now) **
+// ***** BenchmarkRunner: Finish  *****
+
+// * Export *
+  tmp/dotnet-matrix/TemplateEngines/15be143629bd42169ed090f694e47245/results/Matrix.TemplateEngines.Benchmarks.Escape-report.csv
+  tmp/dotnet-matrix/TemplateEngines/15be143629bd42169ed090f694e47245/results/Matrix.TemplateEngines.Benchmarks.Escape-report-github.md
+  tmp/dotnet-matrix/TemplateEngines/15be143629bd42169ed090f694e47245/results/Matrix.TemplateEngines.Benchmarks.Escape-report.html
+  tmp/dotnet-matrix/TemplateEngines/15be143629bd42169ed090f694e47245/results/Matrix.TemplateEngines.Benchmarks.Escape-report-full.json
+
+// * Detailed results *
+Escape.Handlebars: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
+Mean = 166.340 ns, StdErr = 0.353 ns (0.21%), N = 8, StdDev = 0.999 ns
+Min = 165.033 ns, Q1 = 165.405 ns, Median = 166.529 ns, Q3 = 166.818 ns, Max = 167.791 ns
+IQR = 1.413 ns, LowerFence = 163.286 ns, UpperFence = 168.937 ns
+ConfidenceInterval = [164.430 ns; 168.251 ns] (CI 99.9%), Margin = 1.910 ns (1.15% of Mean)
+Skewness = 0.06, Kurtosis = 1.32, MValue = 2
+-------------------- Histogram --------------------
+[164.377 ns ; 168.447 ns) | @@@@@@@@
+---------------------------------------------------
+
+Escape.RazorBlade: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
+Mean = 171.007 ns, StdErr = 1.628 ns (0.95%), N = 9, StdDev = 4.885 ns
+Min = 161.668 ns, Q1 = 169.514 ns, Median = 171.581 ns, Q3 = 175.595 ns, Max = 175.995 ns
+IQR = 6.081 ns, LowerFence = 160.392 ns, UpperFence = 184.717 ns
+ConfidenceInterval = [162.798 ns; 179.217 ns] (CI 99.9%), Margin = 8.210 ns (4.80% of Mean)
+Skewness = -0.59, Kurtosis = 1.93, MValue = 2
+-------------------- Histogram --------------------
+[158.585 ns ; 164.759 ns) | @
+[164.759 ns ; 170.705 ns) | @@@
+[170.705 ns ; 176.870 ns) | @@@@@
+---------------------------------------------------
+
+Escape.Stubble: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
+Mean = 316.313 ns, StdErr = 2.688 ns (0.85%), N = 8, StdDev = 7.604 ns
+Min = 304.621 ns, Q1 = 311.471 ns, Median = 317.101 ns, Q3 = 320.496 ns, Max = 326.043 ns
+IQR = 9.026 ns, LowerFence = 297.933 ns, UpperFence = 334.035 ns
+ConfidenceInterval = [301.774 ns; 330.852 ns] (CI 99.9%), Margin = 14.539 ns (4.60% of Mean)
+Skewness = -0.08, Kurtosis = 1.48, MValue = 2
+-------------------- Histogram --------------------
+[299.631 ns ; 310.568 ns) | @@
+[310.568 ns ; 320.548 ns) | @@@@
+[320.548 ns ; 331.034 ns) | @@
+---------------------------------------------------
+
+Escape.RazorLight: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
+Mean = 1.570 μs, StdErr = 0.005 μs (0.33%), N = 8, StdDev = 0.015 μs
+Min = 1.548 μs, Q1 = 1.561 μs, Median = 1.568 μs, Q3 = 1.577 μs, Max = 1.597 μs
+IQR = 0.016 μs, LowerFence = 1.538 μs, UpperFence = 1.600 μs
+ConfidenceInterval = [1.542 μs; 1.598 μs] (CI 99.9%), Margin = 0.028 μs (1.79% of Mean)
+Skewness = 0.35, Kurtosis = 2.11, MValue = 2
+-------------------- Histogram --------------------
+[1.538 μs ; 1.607 μs) | @@@@@@@@
+---------------------------------------------------
+
+// * Summary *
+
+BenchmarkDotNet v0.16.0-preview.2, Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)
+Intel Xeon 6975P-C 2.70GHz, 1 CPU, 4 logical and 2 physical cores
+Memory: 15.33 GB Total, 3.54 GB Available
+.NET SDK 11.0.101
+  [Host] : .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+  Quick  : .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+
+Job=Quick  MaxRelativeError=0.05  Arguments=/p:MatrixMode=Benchmark  
+IterationTime=250ms  MaxIterationCount=12  MaxWarmupIterationCount=5  
+MinIterationCount=8  MinWarmupIterationCount=3  
+
+| Method     | Mean       | Error    | StdDev   | Gen0   | Allocated |
+|----------- |-----------:|---------:|---------:|-------:|----------:|
+| Handlebars |   166.3 ns |  1.91 ns |  1.00 ns | 0.0007 |      80 B |
+| RazorBlade |   171.0 ns |  8.21 ns |  4.89 ns | 0.0079 |     720 B |
+| Stubble    |   316.3 ns | 14.54 ns |  7.60 ns | 0.0333 |    2872 B |
+| RazorLight | 1,570.0 ns | 28.17 ns | 14.73 ns | 0.0250 |    2560 B |
+
+// * Legends *
+  Mean      : Arithmetic mean of all measurements
+  Error     : Half of 99.9% confidence interval
+  StdDev    : Standard deviation of all measurements
+  Gen0      : GC Generation 0 collects per 1000 operations
+  Allocated : Allocated memory per single operation (managed only, inclusive, 1KB = 1024B)
+  1 ns      : 1 Nanosecond (0.000000001 sec)
+
+// * Diagnostic Output - MemoryDiagnoser *
+
+
+// ***** BenchmarkRunner: End *****
+Run time: 00:00:26 (26.02 sec), executed benchmarks: 4
+
+// Found 6 benchmarks:
+//   Parse.Cottle: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   Parse.DotLiquid: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   Parse.Fluid: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   Parse.Handlebars: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   Parse.RazorEngineCore: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   Parse.Scriban: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+// **************************
+// Benchmark: Parse.Cottle: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.TemplateEngines-gen.dll --ipcPort 38027 --benchmarkName Matrix.TemplateEngines.Benchmarks.Parse.Cottle --job Quick --diagnoserRunMode 3 --benchmarkId 4 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX10v1,AVX512 BF16+FP16,AVX512 BITALG+VBMI2+VNNI+VPOPCNTDQ,AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL,AvxVnni,SERIALIZE VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 30936104.00 ns, 30.9361 ms/op
+WorkloadJitting  2: 30 op, 417638.00 ns, 13.9213 us/op
+WorkloadJitting  3: 30 op, 377627.00 ns, 12.5876 us/op
+WorkloadJitting  4: 1 op, 23874.00 ns, 23.8740 us/op
+
+WorkloadPilot    1: 1 op, 17507.00 ns, 17.5070 us/op
+
+WorkloadPilot    1: 16 op, 65004.00 ns, 4.0628 us/op
+WorkloadPilot    2: 61536 op, 82072449.00 ns, 1.3337 us/op
+WorkloadPilot    3: 187456 op, 158799632.00 ns, 847.1302 ns/op
+WorkloadPilot    4: 295120 op, 244666837.00 ns, 829.0419 ns/op
+WorkloadPilot    5: 301568 op, 261357292.00 ns, 866.6612 ns/op
+WorkloadPilot    6: 288464 op, 242006847.00 ns, 838.9499 ns/op
+WorkloadPilot    7: 298000 op, 256394146.00 ns, 860.3830 ns/op
+WorkloadPilot    8: 290576 op, 243035597.00 ns, 836.3925 ns/op
+WorkloadPilot    9: 298912 op, 248196918.00 ns, 830.3344 ns/op
+WorkloadPilot   10: 301088 op, 249635661.00 ns, 829.1120 ns/op
+WorkloadPilot   11: 301536 op, 253509767.00 ns, 840.7280 ns/op
+
+WorkloadWarmup   1: 301536 op, 247035544.00 ns, 819.2572 ns/op
+WorkloadWarmup   2: 301536 op, 263289101.00 ns, 873.1598 ns/op
+WorkloadWarmup   3: 301536 op, 248264766.00 ns, 823.3338 ns/op
+WorkloadWarmup   4: 301536 op, 247194147.00 ns, 819.7832 ns/op
+WorkloadWarmup   5: 301536 op, 253248927.00 ns, 839.8630 ns/op
+
+// BeforeActualRun
+WorkloadActual   1: 301536 op, 256799435.00 ns, 851.6377 ns/op
+WorkloadActual   2: 301536 op, 256870395.00 ns, 851.8731 ns/op
+WorkloadActual   3: 301536 op, 247816850.00 ns, 821.8483 ns/op
+WorkloadActual   4: 301536 op, 248467807.00 ns, 824.0071 ns/op
+WorkloadActual   5: 301536 op, 243354610.00 ns, 807.0499 ns/op
+WorkloadActual   6: 301536 op, 238613327.00 ns, 791.3262 ns/op
+WorkloadActual   7: 301536 op, 237855879.00 ns, 788.8142 ns/op
+WorkloadActual   8: 301536 op, 249597495.00 ns, 827.7536 ns/op
+WorkloadActual   9: 301536 op, 247284649.00 ns, 820.0833 ns/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 301536 op, 256444948.00 ns, 850.4621 ns/op
+WorkloadResult   1: 301536 op, 256799435.00 ns, 851.6377 ns/op
+WorkloadResult   2: 301536 op, 256870395.00 ns, 851.8731 ns/op
+WorkloadResult   3: 301536 op, 247816850.00 ns, 821.8483 ns/op
+WorkloadResult   4: 301536 op, 248467807.00 ns, 824.0071 ns/op
+WorkloadResult   5: 301536 op, 243354610.00 ns, 807.0499 ns/op
+WorkloadResult   6: 301536 op, 238613327.00 ns, 791.3262 ns/op
+WorkloadResult   7: 301536 op, 237855879.00 ns, 788.8142 ns/op
+WorkloadResult   8: 301536 op, 249597495.00 ns, 827.7536 ns/op
+WorkloadResult   9: 301536 op, 247284649.00 ns, 820.0833 ns/op
+// GC:  12 0 0 1013162312 301536
+
+// AfterAll
+// Benchmark Process 4605 has exited with code 0.
+
+Mean = 820.488 ns, StdErr = 7.506 ns (0.91%), N = 9, StdDev = 22.519 ns
+Min = 788.814 ns, Q1 = 807.050 ns, Median = 821.848 ns, Q3 = 827.754 ns, Max = 851.873 ns
+IQR = 20.704 ns, LowerFence = 775.995 ns, UpperFence = 858.809 ns
+ConfidenceInterval = [782.647 ns; 858.329 ns] (CI 99.9%), Margin = 37.841 ns (4.61% of Mean)
+Skewness = 0.02, Kurtosis = 1.59, MValue = 2
+
+// ** Remained 15 (75.0 %) benchmark(s) to run. Estimated finish 2026-12-20 8:49 (0h 1m from now) **
+// **************************
+// Benchmark: Parse.DotLiquid: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.TemplateEngines-gen.dll --ipcPort 37563 --benchmarkName Matrix.TemplateEngines.Benchmarks.Parse.DotLiquid --job Quick --diagnoserRunMode 3 --benchmarkId 5 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX10v1,AVX512 BF16+FP16,AVX512 BITALG+VBMI2+VNNI+VPOPCNTDQ,AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL,AvxVnni,SERIALIZE VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 36140527.00 ns, 36.1405 ms/op
+WorkloadJitting  2: 30 op, 234186.00 ns, 7.8062 us/op
+WorkloadJitting  3: 30 op, 251294.00 ns, 8.3765 us/op
+WorkloadJitting  4: 1 op, 37278.00 ns, 37.2780 us/op
+
+WorkloadPilot    1: 1 op, 19295.00 ns, 19.2950 us/op
+
+WorkloadPilot    1: 16 op, 72556.00 ns, 4.5348 us/op
+WorkloadPilot    2: 55136 op, 89597016.00 ns, 1.6250 us/op
+WorkloadPilot    3: 153856 op, 177604227.00 ns, 1.1544 us/op
+WorkloadPilot    4: 216576 op, 233440318.00 ns, 1.0779 us/op
+WorkloadPilot    5: 231952 op, 251869252.00 ns, 1.0859 us/op
+WorkloadPilot    6: 230240 op, 248917608.00 ns, 1.0811 us/op
+WorkloadPilot    7: 231248 op, 251020125.00 ns, 1.0855 us/op
+WorkloadPilot    8: 230320 op, 249776604.00 ns, 1.0845 us/op
+WorkloadPilot    9: 230528 op, 255525439.00 ns, 1.1084 us/op
+
+WorkloadWarmup   1: 230528 op, 256497820.00 ns, 1.1127 us/op
+WorkloadWarmup   2: 230528 op, 251313190.00 ns, 1.0902 us/op
+WorkloadWarmup   3: 230528 op, 250124355.00 ns, 1.0850 us/op
+WorkloadWarmup   4: 230528 op, 247588131.00 ns, 1.0740 us/op
+WorkloadWarmup   5: 230528 op, 246061932.00 ns, 1.0674 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 230528 op, 246981379.00 ns, 1.0714 us/op
+WorkloadActual   2: 230528 op, 247008256.00 ns, 1.0715 us/op
+WorkloadActual   3: 230528 op, 244269126.00 ns, 1.0596 us/op
+WorkloadActual   4: 230528 op, 250912271.00 ns, 1.0884 us/op
+WorkloadActual   5: 230528 op, 241899221.00 ns, 1.0493 us/op
+WorkloadActual   6: 230528 op, 241092315.00 ns, 1.0458 us/op
+WorkloadActual   7: 230528 op, 242263570.00 ns, 1.0509 us/op
+WorkloadActual   8: 230528 op, 244064275.00 ns, 1.0587 us/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 230528 op, 252456779.00 ns, 1.0951 us/op
+WorkloadResult   1: 230528 op, 246981379.00 ns, 1.0714 us/op
+WorkloadResult   2: 230528 op, 247008256.00 ns, 1.0715 us/op
+WorkloadResult   3: 230528 op, 244269126.00 ns, 1.0596 us/op
+WorkloadResult   4: 230528 op, 250912271.00 ns, 1.0884 us/op
+WorkloadResult   5: 230528 op, 241899221.00 ns, 1.0493 us/op
+WorkloadResult   6: 230528 op, 241092315.00 ns, 1.0458 us/op
+WorkloadResult   7: 230528 op, 242263570.00 ns, 1.0509 us/op
+WorkloadResult   8: 230528 op, 244064275.00 ns, 1.0587 us/op
+// GC:  7 0 0 625193472 230528
+
+// AfterAll
+// Benchmark Process 4624 has exited with code 0.
+
+Mean = 1.062 μs, StdErr = 0.005 μs (0.48%), N = 8, StdDev = 0.014 μs
+Min = 1.046 μs, Q1 = 1.051 μs, Median = 1.059 μs, Q3 = 1.071 μs, Max = 1.088 μs
+IQR = 0.021 μs, LowerFence = 1.019 μs, UpperFence = 1.103 μs
+ConfidenceInterval = [1.035 μs; 1.089 μs] (CI 99.9%), Margin = 0.027 μs (2.58% of Mean)
+Skewness = 0.54, Kurtosis = 1.82, MValue = 2
+
+// ** Remained 14 (70.0 %) benchmark(s) to run. Estimated finish 2026-12-20 8:49 (0h 1m from now) **
+// **************************
+// Benchmark: Parse.Fluid: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.TemplateEngines-gen.dll --ipcPort 36299 --benchmarkName Matrix.TemplateEngines.Benchmarks.Parse.Fluid --job Quick --diagnoserRunMode 3 --benchmarkId 6 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX10v1,AVX512 BF16+FP16,AVX512 BITALG+VBMI2+VNNI+VPOPCNTDQ,AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL,AvxVnni,SERIALIZE VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 26431756.00 ns, 26.4318 ms/op
+WorkloadJitting  2: 30 op, 494198.00 ns, 16.4733 us/op
+WorkloadJitting  3: 30 op, 362692.00 ns, 12.0897 us/op
+WorkloadJitting  4: 1 op, 15048.00 ns, 15.0480 us/op
+
+WorkloadPilot    1: 1 op, 9595.00 ns, 9.5950 us/op
+
+WorkloadPilot    1: 16 op, 44232.00 ns, 2.7645 us/op
+WorkloadPilot    2: 90432 op, 63205999.00 ns, 698.9340 ns/op
+WorkloadPilot    3: 357696 op, 175641759.00 ns, 491.0364 ns/op
+WorkloadPilot    4: 509136 op, 233134461.00 ns, 457.9021 ns/op
+WorkloadPilot    5: 545968 op, 248226912.00 ns, 454.6547 ns/op
+WorkloadPilot    6: 549872 op, 255954737.00 ns, 465.4806 ns/op
+WorkloadPilot    7: 537088 op, 252745384.00 ns, 470.5847 ns/op
+WorkloadPilot    8: 531264 op, 251421343.00 ns, 473.2512 ns/op
+
+WorkloadWarmup   1: 531264 op, 245115494.00 ns, 461.3817 ns/op
+WorkloadWarmup   2: 531264 op, 250320326.00 ns, 471.1788 ns/op
+WorkloadWarmup   3: 531264 op, 254971458.00 ns, 479.9336 ns/op
+WorkloadWarmup   4: 531264 op, 254891758.00 ns, 479.7836 ns/op
+WorkloadWarmup   5: 531264 op, 249312856.00 ns, 469.2824 ns/op
+
+// BeforeActualRun
+WorkloadActual   1: 531264 op, 249750937.00 ns, 470.1070 ns/op
+WorkloadActual   2: 531264 op, 249689984.00 ns, 469.9923 ns/op
+WorkloadActual   3: 531264 op, 250362458.00 ns, 471.2581 ns/op
+WorkloadActual   4: 531264 op, 251563591.00 ns, 473.5190 ns/op
+WorkloadActual   5: 531264 op, 250298583.00 ns, 471.1379 ns/op
+WorkloadActual   6: 531264 op, 250775066.00 ns, 472.0347 ns/op
+WorkloadActual   7: 531264 op, 250742741.00 ns, 471.9739 ns/op
+WorkloadActual   8: 531264 op, 257312786.00 ns, 484.3407 ns/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 531264 op, 255107688.00 ns, 480.1901 ns/op
+WorkloadResult   1: 531264 op, 249750937.00 ns, 470.1070 ns/op
+WorkloadResult   2: 531264 op, 249689984.00 ns, 469.9923 ns/op
+WorkloadResult   3: 531264 op, 250362458.00 ns, 471.2581 ns/op
+WorkloadResult   4: 531264 op, 251563591.00 ns, 473.5190 ns/op
+WorkloadResult   5: 531264 op, 250298583.00 ns, 471.1379 ns/op
+WorkloadResult   6: 531264 op, 250775066.00 ns, 472.0347 ns/op
+WorkloadResult   7: 531264 op, 250742741.00 ns, 471.9739 ns/op
+// GC:  4 0 0 374009856 531264
+
+// AfterAll
+// Benchmark Process 4641 has exited with code 0.
+
+Mean = 471.432 ns, StdErr = 0.462 ns (0.10%), N = 7, StdDev = 1.222 ns
+Min = 469.992 ns, Q1 = 470.622 ns, Median = 471.258 ns, Q3 = 472.004 ns, Max = 473.519 ns
+IQR = 1.382 ns, LowerFence = 468.550 ns, UpperFence = 474.077 ns
+ConfidenceInterval = [468.680 ns; 474.184 ns] (CI 99.9%), Margin = 2.752 ns (0.58% of Mean)
+Skewness = 0.32, Kurtosis = 1.7, MValue = 2
+
+// ** Remained 13 (65.0 %) benchmark(s) to run. Estimated finish 2026-12-20 8:49 (0h 1m from now) **
+// **************************
+// Benchmark: Parse.Handlebars: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.TemplateEngines-gen.dll --ipcPort 34631 --benchmarkName Matrix.TemplateEngines.Benchmarks.Parse.Handlebars --job Quick --diagnoserRunMode 3 --benchmarkId 7 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX10v1,AVX512 BF16+FP16,AVX512 BITALG+VBMI2+VNNI+VPOPCNTDQ,AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL,AvxVnni,SERIALIZE VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 67705720.00 ns, 67.7057 ms/op
+WorkloadJitting  2: 30 op, 19752006.00 ns, 658.4002 us/op
+WorkloadJitting  3: 30 op, 20263001.00 ns, 675.4334 us/op
+WorkloadJitting  4: 1 op, 890694.00 ns, 890.6940 us/op
+
+WorkloadPilot    1: 1 op, 629377.00 ns, 629.3770 us/op
+
+WorkloadPilot    1: 16 op, 7011392.00 ns, 438.2120 us/op
+WorkloadPilot    2: 576 op, 256222588.00 ns, 444.8309 us/op
+
+WorkloadWarmup   1: 576 op, 221305605.00 ns, 384.2111 us/op
+WorkloadWarmup   2: 576 op, 216654640.00 ns, 376.1365 us/op
+WorkloadWarmup   3: 576 op, 210468379.00 ns, 365.3965 us/op
+WorkloadWarmup   4: 576 op, 211152849.00 ns, 366.5848 us/op
+WorkloadWarmup   5: 576 op, 210967337.00 ns, 366.2627 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 576 op, 210752360.00 ns, 365.8895 us/op
+WorkloadActual   2: 576 op, 211740140.00 ns, 367.6044 us/op
+WorkloadActual   3: 576 op, 210518765.00 ns, 365.4840 us/op
+WorkloadActual   4: 576 op, 216707779.00 ns, 376.2288 us/op
+WorkloadActual   5: 576 op, 210935961.00 ns, 366.2083 us/op
+WorkloadActual   6: 576 op, 217060614.00 ns, 376.8413 us/op
+WorkloadActual   7: 576 op, 210874178.00 ns, 366.1010 us/op
+WorkloadActual   8: 576 op, 211374022.00 ns, 366.9688 us/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 576 op, 219947279.00 ns, 381.8529 us/op
+WorkloadResult   1: 576 op, 210752360.00 ns, 365.8895 us/op
+WorkloadResult   2: 576 op, 211740140.00 ns, 367.6044 us/op
+WorkloadResult   3: 576 op, 210518765.00 ns, 365.4840 us/op
+WorkloadResult   4: 576 op, 210935961.00 ns, 366.2083 us/op
+WorkloadResult   5: 576 op, 210874178.00 ns, 366.1010 us/op
+WorkloadResult   6: 576 op, 211374022.00 ns, 366.9688 us/op
+// GC:  0 0 0 25935840 576
+
+// AfterAll
+// Benchmark Process 4659 has exited with code 0.
+
+Mean = 366.376 μs, StdErr = 0.316 μs (0.09%), N = 6, StdDev = 0.774 μs
+Min = 365.484 μs, Q1 = 365.942 μs, Median = 366.155 μs, Q3 = 366.779 μs, Max = 367.604 μs
+IQR = 0.836 μs, LowerFence = 364.688 μs, UpperFence = 368.033 μs
+ConfidenceInterval = [364.205 μs; 368.547 μs] (CI 99.9%), Margin = 2.171 μs (0.59% of Mean)
+Skewness = 0.44, Kurtosis = 1.44, MValue = 2
+
+// ** Remained 12 (60.0 %) benchmark(s) to run. Estimated finish 2026-12-20 8:48 (0h 1m from now) **
+// **************************
+// Benchmark: Parse.RazorEngineCore: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.TemplateEngines-gen.dll --ipcPort 34117 --benchmarkName Matrix.TemplateEngines.Benchmarks.Parse.RazorEngineCore --job Quick --diagnoserRunMode 3 --benchmarkId 8 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX10v1,AVX512 BF16+FP16,AVX512 BITALG+VBMI2+VNNI+VPOPCNTDQ,AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL,AvxVnni,SERIALIZE VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 944627023.00 ns, 944.6270 ms/op
+WorkloadJitting  2: 1 op, 21425080.00 ns, 21.4251 ms/op
+WorkloadJitting  3: 30 op, 271872110.00 ns, 9.0624 ms/op
+WorkloadJitting  4: 30 op, 198602067.00 ns, 6.6201 ms/op
+WorkloadJitting  5: 1 op, 7215571.00 ns, 7.2156 ms/op
+
+WorkloadPilot    1: 1 op, 4808774.00 ns, 4.8088 ms/op
+
+WorkloadPilot    1: 16 op, 66299105.00 ns, 4.1437 ms/op
+WorkloadPilot    2: 64 op, 330032735.00 ns, 5.1568 ms/op
+WorkloadPilot    3: 48 op, 242552830.00 ns, 5.0532 ms/op
+WorkloadPilot    4: 64 op, 316422704.00 ns, 4.9441 ms/op
+
+WorkloadWarmup   1: 64 op, 313310151.00 ns, 4.8955 ms/op
+WorkloadWarmup   2: 64 op, 312022460.00 ns, 4.8754 ms/op
+WorkloadWarmup   3: 64 op, 313524971.00 ns, 4.8988 ms/op
+WorkloadWarmup   4: 64 op, 317360274.00 ns, 4.9588 ms/op
+WorkloadWarmup   5: 64 op, 312190628.00 ns, 4.8780 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 64 op, 318958041.00 ns, 4.9837 ms/op
+WorkloadActual   2: 64 op, 319650491.00 ns, 4.9945 ms/op
+WorkloadActual   3: 64 op, 317016697.00 ns, 4.9534 ms/op
+WorkloadActual   4: 64 op, 315985578.00 ns, 4.9373 ms/op
+WorkloadActual   5: 64 op, 321264016.00 ns, 5.0198 ms/op
+WorkloadActual   6: 64 op, 316489649.00 ns, 4.9452 ms/op
+WorkloadActual   7: 64 op, 316121322.00 ns, 4.9394 ms/op
+WorkloadActual   8: 64 op, 317767351.00 ns, 4.9651 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 64 op, 325207700.00 ns, 5.0814 ms/op
+WorkloadResult   1: 64 op, 318958041.00 ns, 4.9837 ms/op
+WorkloadResult   2: 64 op, 319650491.00 ns, 4.9945 ms/op
+WorkloadResult   3: 64 op, 317016697.00 ns, 4.9534 ms/op
+WorkloadResult   4: 64 op, 315985578.00 ns, 4.9373 ms/op
+WorkloadResult   5: 64 op, 321264016.00 ns, 5.0198 ms/op
+WorkloadResult   6: 64 op, 316489649.00 ns, 4.9452 ms/op
+WorkloadResult   7: 64 op, 316121322.00 ns, 4.9394 ms/op
+WorkloadResult   8: 64 op, 317767351.00 ns, 4.9651 ms/op
+// GC:  1 0 0 169140912 64
+
+// AfterAll
+// Benchmark Process 4674 has exited with code 0.
+
+Mean = 4.967 ms, StdErr = 0.010 ms (0.21%), N = 8, StdDev = 0.030 ms
+Min = 4.937 ms, Q1 = 4.944 ms, Median = 4.959 ms, Q3 = 4.986 ms, Max = 5.020 ms
+IQR = 0.043 ms, LowerFence = 4.880 ms, UpperFence = 5.050 ms
+ConfidenceInterval = [4.911 ms; 5.024 ms] (CI 99.9%), Margin = 0.057 ms (1.14% of Mean)
+Skewness = 0.51, Kurtosis = 1.61, MValue = 2
+
+// ** Remained 11 (55.0 %) benchmark(s) to run. Estimated finish 2026-12-20 8:49 (0h 1m from now) **
+// **************************
+// Benchmark: Parse.Scriban: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.TemplateEngines-gen.dll --ipcPort 46821 --benchmarkName Matrix.TemplateEngines.Benchmarks.Parse.Scriban --job Quick --diagnoserRunMode 3 --benchmarkId 9 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX10v1,AVX512 BF16+FP16,AVX512 BITALG+VBMI2+VNNI+VPOPCNTDQ,AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL,AvxVnni,SERIALIZE VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 14840970.00 ns, 14.8410 ms/op
+WorkloadJitting  2: 30 op, 192519.00 ns, 6.4173 us/op
+WorkloadJitting  3: 30 op, 280228.00 ns, 9.3409 us/op
+WorkloadJitting  4: 1 op, 24185.00 ns, 24.1850 us/op
+
+WorkloadPilot    1: 1 op, 18920.00 ns, 18.9200 us/op
+
+WorkloadPilot    1: 16 op, 56409.00 ns, 3.5256 us/op
+WorkloadPilot    2: 70912 op, 80369736.00 ns, 1.1334 us/op
+WorkloadPilot    3: 220592 op, 167826826.00 ns, 760.8020 ns/op
+WorkloadPilot    4: 328608 op, 237062763.00 ns, 721.4151 ns/op
+WorkloadPilot    5: 346544 op, 252757814.00 ns, 729.3672 ns/op
+WorkloadPilot    6: 342768 op, 248694171.00 ns, 725.5466 ns/op
+WorkloadPilot    7: 344576 op, 243617313.00 ns, 707.0060 ns/op
+WorkloadPilot    8: 353616 op, 248808202.00 ns, 703.6113 ns/op
+WorkloadPilot    9: 355312 op, 254911530.00 ns, 717.4301 ns/op
+WorkloadPilot   10: 348480 op, 256267390.00 ns, 735.3862 ns/op
+
+WorkloadWarmup   1: 348480 op, 257550337.00 ns, 739.0678 ns/op
+WorkloadWarmup   2: 348480 op, 250766006.00 ns, 719.5994 ns/op
+WorkloadWarmup   3: 348480 op, 257442982.00 ns, 738.7597 ns/op
+WorkloadWarmup   4: 348480 op, 256439064.00 ns, 735.8789 ns/op
+WorkloadWarmup   5: 348480 op, 241927458.00 ns, 694.2363 ns/op
+
+// BeforeActualRun
+WorkloadActual   1: 348480 op, 243433452.00 ns, 698.5579 ns/op
+WorkloadActual   2: 348480 op, 244409558.00 ns, 701.3589 ns/op
+WorkloadActual   3: 348480 op, 243764942.00 ns, 699.5091 ns/op
+WorkloadActual   4: 348480 op, 237382185.00 ns, 681.1931 ns/op
+WorkloadActual   5: 348480 op, 239473553.00 ns, 687.1945 ns/op
+WorkloadActual   6: 348480 op, 245017585.00 ns, 703.1037 ns/op
+WorkloadActual   7: 348480 op, 240690872.00 ns, 690.6878 ns/op
+WorkloadActual   8: 348480 op, 237570393.00 ns, 681.7332 ns/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 348480 op, 255154219.00 ns, 732.1919 ns/op
+WorkloadResult   1: 348480 op, 243433452.00 ns, 698.5579 ns/op
+WorkloadResult   2: 348480 op, 244409558.00 ns, 701.3589 ns/op
+WorkloadResult   3: 348480 op, 243764942.00 ns, 699.5091 ns/op
+WorkloadResult   4: 348480 op, 237382185.00 ns, 681.1931 ns/op
+WorkloadResult   5: 348480 op, 239473553.00 ns, 687.1945 ns/op
+WorkloadResult   6: 348480 op, 245017585.00 ns, 703.1037 ns/op
+WorkloadResult   7: 348480 op, 240690872.00 ns, 690.6878 ns/op
+WorkloadResult   8: 348480 op, 237570393.00 ns, 681.7332 ns/op
+// GC:  9 0 0 833575360 348480
+
+// AfterAll
+// Benchmark Process 4698 has exited with code 0.
+
+Mean = 692.917 ns, StdErr = 3.135 ns (0.45%), N = 8, StdDev = 8.869 ns
+Min = 681.193 ns, Q1 = 685.829 ns, Median = 694.623 ns, Q3 = 699.972 ns, Max = 703.104 ns
+IQR = 14.142 ns, LowerFence = 664.616 ns, UpperFence = 721.185 ns
+ConfidenceInterval = [675.961 ns; 709.874 ns] (CI 99.9%), Margin = 16.956 ns (2.45% of Mean)
+Skewness = -0.19, Kurtosis = 1.1, MValue = 2
+
+// ** Remained 10 (50.0 %) benchmark(s) to run. Estimated finish 2026-12-20 8:49 (0h 1m from now) **
+// ***** BenchmarkRunner: Finish  *****
+
+// * Export *
+  tmp/dotnet-matrix/TemplateEngines/15be143629bd42169ed090f694e47245/results/Matrix.TemplateEngines.Benchmarks.Parse-report.csv
+  tmp/dotnet-matrix/TemplateEngines/15be143629bd42169ed090f694e47245/results/Matrix.TemplateEngines.Benchmarks.Parse-report-github.md
+  tmp/dotnet-matrix/TemplateEngines/15be143629bd42169ed090f694e47245/results/Matrix.TemplateEngines.Benchmarks.Parse-report.html
+  tmp/dotnet-matrix/TemplateEngines/15be143629bd42169ed090f694e47245/results/Matrix.TemplateEngines.Benchmarks.Parse-report-full.json
+
+// * Detailed results *
+Parse.Fluid: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
+Mean = 471.432 ns, StdErr = 0.462 ns (0.10%), N = 7, StdDev = 1.222 ns
+Min = 469.992 ns, Q1 = 470.622 ns, Median = 471.258 ns, Q3 = 472.004 ns, Max = 473.519 ns
+IQR = 1.382 ns, LowerFence = 468.550 ns, UpperFence = 474.077 ns
+ConfidenceInterval = [468.680 ns; 474.184 ns] (CI 99.9%), Margin = 2.752 ns (0.58% of Mean)
+Skewness = 0.32, Kurtosis = 1.7, MValue = 2
+-------------------- Histogram --------------------
+[469.154 ns ; 474.357 ns) | @@@@@@@
+---------------------------------------------------
+
+Parse.Scriban: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
+Mean = 692.917 ns, StdErr = 3.135 ns (0.45%), N = 8, StdDev = 8.869 ns
+Min = 681.193 ns, Q1 = 685.829 ns, Median = 694.623 ns, Q3 = 699.972 ns, Max = 703.104 ns
+IQR = 14.142 ns, LowerFence = 664.616 ns, UpperFence = 721.185 ns
+ConfidenceInterval = [675.961 ns; 709.874 ns] (CI 99.9%), Margin = 16.956 ns (2.45% of Mean)
+Skewness = -0.19, Kurtosis = 1.1, MValue = 2
+-------------------- Histogram --------------------
+[679.081 ns ; 693.822 ns) | @@@@
+[693.822 ns ; 708.924 ns) | @@@@
+---------------------------------------------------
+
+Parse.Cottle: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
+Mean = 820.488 ns, StdErr = 7.506 ns (0.91%), N = 9, StdDev = 22.519 ns
+Min = 788.814 ns, Q1 = 807.050 ns, Median = 821.848 ns, Q3 = 827.754 ns, Max = 851.873 ns
+IQR = 20.704 ns, LowerFence = 775.995 ns, UpperFence = 858.809 ns
+ConfidenceInterval = [782.647 ns; 858.329 ns] (CI 99.9%), Margin = 37.841 ns (4.61% of Mean)
+Skewness = 0.02, Kurtosis = 1.59, MValue = 2
+-------------------- Histogram --------------------
+[774.605 ns ; 803.193 ns) | @@
+[803.193 ns ; 837.546 ns) | @@@@@
+[837.546 ns ; 866.082 ns) | @@
+---------------------------------------------------
+
+Parse.DotLiquid: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
+Mean = 1.062 μs, StdErr = 0.005 μs (0.48%), N = 8, StdDev = 0.014 μs
+Min = 1.046 μs, Q1 = 1.051 μs, Median = 1.059 μs, Q3 = 1.071 μs, Max = 1.088 μs
+IQR = 0.021 μs, LowerFence = 1.019 μs, UpperFence = 1.103 μs
+ConfidenceInterval = [1.035 μs; 1.089 μs] (CI 99.9%), Margin = 0.027 μs (2.58% of Mean)
+Skewness = 0.54, Kurtosis = 1.82, MValue = 2
+-------------------- Histogram --------------------
+[1.042 μs ; 1.091 μs) | @@@@@@@@
+---------------------------------------------------
+
+Parse.Handlebars: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
+Mean = 366.376 μs, StdErr = 0.316 μs (0.09%), N = 6, StdDev = 0.774 μs
+Min = 365.484 μs, Q1 = 365.942 μs, Median = 366.155 μs, Q3 = 366.779 μs, Max = 367.604 μs
+IQR = 0.836 μs, LowerFence = 364.688 μs, UpperFence = 368.033 μs
+ConfidenceInterval = [364.205 μs; 368.547 μs] (CI 99.9%), Margin = 2.171 μs (0.59% of Mean)
+Skewness = 0.44, Kurtosis = 1.44, MValue = 2
+-------------------- Histogram --------------------
+[364.925 μs ; 368.164 μs) | @@@@@@
+---------------------------------------------------
+
+Parse.RazorEngineCore: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
+Mean = 4.967 ms, StdErr = 0.010 ms (0.21%), N = 8, StdDev = 0.030 ms
+Min = 4.937 ms, Q1 = 4.944 ms, Median = 4.959 ms, Q3 = 4.986 ms, Max = 5.020 ms
+IQR = 0.043 ms, LowerFence = 4.880 ms, UpperFence = 5.050 ms
+ConfidenceInterval = [4.911 ms; 5.024 ms] (CI 99.9%), Margin = 0.057 ms (1.14% of Mean)
+Skewness = 0.51, Kurtosis = 1.61, MValue = 2
+-------------------- Histogram --------------------
+[4.918 ms ; 5.039 ms) | @@@@@@@@
+---------------------------------------------------
+
+// * Summary *
+
+BenchmarkDotNet v0.16.0-preview.2, Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)
+Intel Xeon 6975P-C 2.70GHz, 1 CPU, 4 logical and 2 physical cores
+Memory: 15.33 GB Total, 3.54 GB Available
+.NET SDK 11.0.101
+  [Host] : .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+  Quick  : .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+
+Job=Quick  MaxRelativeError=0.05  Arguments=/p:MatrixMode=Benchmark  
+IterationTime=250ms  MaxIterationCount=12  MaxWarmupIterationCount=5  
+MinIterationCount=8  MinWarmupIterationCount=3  
+
+| Method          | Mean           | Error        | StdDev       | Gen0    | Allocated |
+|---------------- |---------------:|-------------:|-------------:|--------:|----------:|
+| Fluid           |       471.4 ns |      2.75 ns |      1.22 ns |  0.0075 |     704 B |
+| Scriban         |       692.9 ns |     16.96 ns |      8.87 ns |  0.0258 |    2392 B |
+| Cottle          |       820.5 ns |     37.84 ns |     22.52 ns |  0.0398 |    3360 B |
+| DotLiquid       |     1,062.0 ns |     27.40 ns |     14.33 ns |  0.0304 |    2712 B |
+| Handlebars      |   366,376.0 ns |  2,170.86 ns |    774.15 ns |       - |   45028 B |
+| RazorEngineCore | 4,967,291.3 ns | 56,588.02 ns | 29,596.63 ns | 15.6250 | 2642827 B |
+
+// * Hints *
+Outliers
+  Parse.Fluid: Quick      -> 1 outlier  was  removed (484.34 ns)
+  Parse.Handlebars: Quick -> 2 outliers were removed (376.23 μs, 376.84 μs)
+
+// * Legends *
+  Mean      : Arithmetic mean of all measurements
+  Error     : Half of 99.9% confidence interval
+  StdDev    : Standard deviation of all measurements
+  Gen0      : GC Generation 0 collects per 1000 operations
+  Allocated : Allocated memory per single operation (managed only, inclusive, 1KB = 1024B)
+  1 ns      : 1 Nanosecond (0.000000001 sec)
+
+// * Diagnostic Output - MemoryDiagnoser *
+
+
+// ***** BenchmarkRunner: End *****
+Run time: 00:00:46 (46.17 sec), executed benchmarks: 6
+
+// Found 10 benchmarks:
+//   Render.Cottle: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   Render.DotLiquid: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   Render.Fluid: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   Render.Handlebars: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   Render.RazorBlade: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   Render.RazorEngineCore: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   Render.RazorLight: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   Render.Scriban: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   Render.SmartFormat: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   Render.Stubble: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+// **************************
+// Benchmark: Render.Cottle: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.TemplateEngines-gen.dll --ipcPort 44949 --benchmarkName Matrix.TemplateEngines.Benchmarks.Render.Cottle --job Quick --diagnoserRunMode 3 --benchmarkId 10 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX10v1,AVX512 BF16+FP16,AVX512 BITALG+VBMI2+VNNI+VPOPCNTDQ,AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL,AvxVnni,SERIALIZE VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 3374336.00 ns, 3.3743 ms/op
+WorkloadJitting  2: 30 op, 130687.00 ns, 4.3562 us/op
+WorkloadJitting  3: 30 op, 95848.00 ns, 3.1949 us/op
+WorkloadJitting  4: 1 op, 19478.00 ns, 19.4780 us/op
+
+WorkloadPilot    1: 1 op, 4247.00 ns, 4.2470 us/op
+
+WorkloadPilot    1: 16 op, 6665.00 ns, 416.5625 ns/op
+WorkloadPilot    2: 600160 op, 93319222.00 ns, 155.4906 ns/op
+WorkloadPilot    3: 1607824 op, 169558403.00 ns, 105.4583 ns/op
+WorkloadPilot    4: 2370608 op, 245571737.00 ns, 103.5902 ns/op
+WorkloadPilot    5: 2413360 op, 235381027.00 ns, 97.5325 ns/op
+WorkloadPilot    6: 2563248 op, 258289584.00 ns, 100.7665 ns/op
+WorkloadPilot    7: 2480992 op, 241451732.00 ns, 97.3206 ns/op
+WorkloadPilot    8: 2568832 op, 252976633.00 ns, 98.4792 ns/op
+WorkloadPilot    9: 2538608 op, 242003867.00 ns, 95.3294 ns/op
+WorkloadPilot   10: 2622496 op, 253041712.00 ns, 96.4889 ns/op
+
+WorkloadWarmup   1: 2622496 op, 269914471.00 ns, 102.9227 ns/op
+WorkloadWarmup   2: 2622496 op, 258294094.00 ns, 98.4917 ns/op
+WorkloadWarmup   3: 2622496 op, 259400704.00 ns, 98.9137 ns/op
+WorkloadWarmup   4: 2622496 op, 256591255.00 ns, 97.8424 ns/op
+WorkloadWarmup   5: 2622496 op, 252952064.00 ns, 96.4547 ns/op
+
+// BeforeActualRun
+WorkloadActual   1: 2622496 op, 271361387.00 ns, 103.4745 ns/op
+WorkloadActual   2: 2622496 op, 277129617.00 ns, 105.6740 ns/op
+WorkloadActual   3: 2622496 op, 258602200.00 ns, 98.6092 ns/op
+WorkloadActual   4: 2622496 op, 252756926.00 ns, 96.3803 ns/op
+WorkloadActual   5: 2622496 op, 255889951.00 ns, 97.5750 ns/op
+WorkloadActual   6: 2622496 op, 255479891.00 ns, 97.4186 ns/op
+WorkloadActual   7: 2622496 op, 261264625.00 ns, 99.6244 ns/op
+WorkloadActual   8: 2622496 op, 275045793.00 ns, 104.8794 ns/op
+WorkloadActual   9: 2622496 op, 271146229.00 ns, 103.3924 ns/op
+WorkloadActual  10: 2622496 op, 258208870.00 ns, 98.4592 ns/op
+WorkloadActual  11: 2622496 op, 256411260.00 ns, 97.7737 ns/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 2622496 op, 259645851.00 ns, 99.0071 ns/op
+WorkloadResult   1: 2622496 op, 271361387.00 ns, 103.4745 ns/op
+WorkloadResult   2: 2622496 op, 277129617.00 ns, 105.6740 ns/op
+WorkloadResult   3: 2622496 op, 258602200.00 ns, 98.6092 ns/op
+WorkloadResult   4: 2622496 op, 252756926.00 ns, 96.3803 ns/op
+WorkloadResult   5: 2622496 op, 255889951.00 ns, 97.5750 ns/op
+WorkloadResult   6: 2622496 op, 255479891.00 ns, 97.4186 ns/op
+WorkloadResult   7: 2622496 op, 261264625.00 ns, 99.6244 ns/op
+WorkloadResult   8: 2622496 op, 275045793.00 ns, 104.8794 ns/op
+WorkloadResult   9: 2622496 op, 271146229.00 ns, 103.3924 ns/op
+WorkloadResult  10: 2622496 op, 258208870.00 ns, 98.4592 ns/op
+WorkloadResult  11: 2622496 op, 256411260.00 ns, 97.7737 ns/op
+// GC:  12 0 0 1048998400 2622496
+
+// AfterAll
+// Benchmark Process 4715 has exited with code 0.
+
+Mean = 100.296 ns, StdErr = 1.017 ns (1.01%), N = 11, StdDev = 3.371 ns
+Min = 96.380 ns, Q1 = 97.674 ns, Median = 98.609 ns, Q3 = 103.433 ns, Max = 105.674 ns
+IQR = 5.759 ns, LowerFence = 89.036 ns, UpperFence = 112.072 ns
+ConfidenceInterval = [95.634 ns; 104.959 ns] (CI 99.9%), Margin = 4.663 ns (4.65% of Mean)
+Skewness = 0.43, Kurtosis = 1.33, MValue = 3.14
+
+// ** Remained 9 (45.0 %) benchmark(s) to run. Estimated finish 2026-12-20 8:49 (0h 1m from now) **
+// **************************
+// Benchmark: Render.DotLiquid: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.TemplateEngines-gen.dll --ipcPort 44075 --benchmarkName Matrix.TemplateEngines.Benchmarks.Render.DotLiquid --job Quick --diagnoserRunMode 3 --benchmarkId 11 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX10v1,AVX512 BF16+FP16,AVX512 BITALG+VBMI2+VNNI+VPOPCNTDQ,AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL,AvxVnni,SERIALIZE VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 10842587.00 ns, 10.8426 ms/op
+WorkloadJitting  2: 30 op, 217835.00 ns, 7.2612 us/op
+WorkloadJitting  3: 30 op, 220147.00 ns, 7.3382 us/op
+WorkloadJitting  4: 1 op, 28732.00 ns, 28.7320 us/op
+
+WorkloadPilot    1: 1 op, 17529.00 ns, 17.5290 us/op
+
+WorkloadPilot    1: 16 op, 42005.00 ns, 2.6253 us/op
+WorkloadPilot    2: 95232 op, 71330858.00 ns, 749.0219 ns/op
+WorkloadPilot    3: 333776 op, 152807408.00 ns, 457.8142 ns/op
+WorkloadPilot    4: 546080 op, 230156332.00 ns, 421.4700 ns/op
+WorkloadPilot    5: 593168 op, 249188783.00 ns, 420.0982 ns/op
+WorkloadPilot    6: 595104 op, 250667165.00 ns, 421.2157 ns/op
+WorkloadPilot    7: 593520 op, 260650118.00 ns, 439.1598 ns/op
+WorkloadPilot    8: 569280 op, 244261340.00 ns, 429.0707 ns/op
+WorkloadPilot    9: 582656 op, 249196118.00 ns, 427.6900 ns/op
+WorkloadPilot   10: 584544 op, 243483543.00 ns, 416.5359 ns/op
+WorkloadPilot   11: 600192 op, 251838020.00 ns, 419.5958 ns/op
+
+WorkloadWarmup   1: 600192 op, 247901633.00 ns, 413.0372 ns/op
+WorkloadWarmup   2: 600192 op, 256911783.00 ns, 428.0493 ns/op
+WorkloadWarmup   3: 600192 op, 261894306.00 ns, 436.3509 ns/op
+WorkloadWarmup   4: 600192 op, 257041378.00 ns, 428.2653 ns/op
+WorkloadWarmup   5: 600192 op, 251023507.00 ns, 418.2387 ns/op
+
+// BeforeActualRun
+WorkloadActual   1: 600192 op, 254979036.00 ns, 424.8291 ns/op
+WorkloadActual   2: 600192 op, 258992684.00 ns, 431.5164 ns/op
+WorkloadActual   3: 600192 op, 260441058.00 ns, 433.9296 ns/op
+WorkloadActual   4: 600192 op, 259856343.00 ns, 432.9554 ns/op
+WorkloadActual   5: 600192 op, 255542729.00 ns, 425.7683 ns/op
+WorkloadActual   6: 600192 op, 265222324.00 ns, 441.8958 ns/op
+WorkloadActual   7: 600192 op, 261561775.00 ns, 435.7968 ns/op
+WorkloadActual   8: 600192 op, 261974375.00 ns, 436.4843 ns/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 600192 op, 275942766.00 ns, 459.7575 ns/op
+WorkloadResult   1: 600192 op, 254979036.00 ns, 424.8291 ns/op
+WorkloadResult   2: 600192 op, 258992684.00 ns, 431.5164 ns/op
+WorkloadResult   3: 600192 op, 260441058.00 ns, 433.9296 ns/op
+WorkloadResult   4: 600192 op, 259856343.00 ns, 432.9554 ns/op
+WorkloadResult   5: 600192 op, 255542729.00 ns, 425.7683 ns/op
+WorkloadResult   6: 600192 op, 265222324.00 ns, 441.8958 ns/op
+WorkloadResult   7: 600192 op, 261561775.00 ns, 435.7968 ns/op
+WorkloadResult   8: 600192 op, 261974375.00 ns, 436.4843 ns/op
+// GC:  10 0 0 897887232 600192
+
+// AfterAll
+// Benchmark Process 4736 has exited with code 0.
+
+Mean = 432.897 ns, StdErr = 1.987 ns (0.46%), N = 8, StdDev = 5.621 ns
+Min = 424.829 ns, Q1 = 430.079 ns, Median = 433.442 ns, Q3 = 435.969 ns, Max = 441.896 ns
+IQR = 5.889 ns, LowerFence = 421.245 ns, UpperFence = 444.803 ns
+ConfidenceInterval = [422.150 ns; 443.643 ns] (CI 99.9%), Margin = 10.747 ns (2.48% of Mean)
+Skewness = -0.06, Kurtosis = 1.71, MValue = 2
+
+// ** Remained 8 (40.0 %) benchmark(s) to run. Estimated finish 2026-12-20 8:49 (0h 0m from now) **
+// **************************
+// Benchmark: Render.Fluid: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.TemplateEngines-gen.dll --ipcPort 36809 --benchmarkName Matrix.TemplateEngines.Benchmarks.Render.Fluid --job Quick --diagnoserRunMode 3 --benchmarkId 12 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX10v1,AVX512 BF16+FP16,AVX512 BITALG+VBMI2+VNNI+VPOPCNTDQ,AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL,AvxVnni,SERIALIZE VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 20683405.00 ns, 20.6834 ms/op
+WorkloadJitting  2: 30 op, 126887.00 ns, 4.2296 us/op
+WorkloadJitting  3: 30 op, 97063.00 ns, 3.2354 us/op
+WorkloadJitting  4: 1 op, 5728.00 ns, 5.7280 us/op
+
+WorkloadPilot    1: 1 op, 5386.00 ns, 5.3860 us/op
+
+WorkloadPilot    1: 16 op, 27540.00 ns, 1.7213 us/op
+WorkloadPilot    2: 145248 op, 50479465.00 ns, 347.5398 ns/op
+WorkloadPilot    3: 719344 op, 119939292.00 ns, 166.7343 ns/op
+WorkloadPilot    4: 1499392 op, 235042263.00 ns, 156.7584 ns/op
+WorkloadPilot    5: 1594816 op, 235310856.00 ns, 147.5473 ns/op
+WorkloadPilot    6: 1694384 op, 261702541.00 ns, 154.4529 ns/op
+WorkloadPilot    7: 1618624 op, 238300539.00 ns, 147.2241 ns/op
+WorkloadPilot    8: 1698096 op, 269899191.00 ns, 158.9422 ns/op
+WorkloadPilot    9: 1572912 op, 241439221.00 ns, 153.4982 ns/op
+WorkloadPilot   10: 1628688 op, 244348432.00 ns, 150.0278 ns/op
+WorkloadPilot   11: 1666368 op, 246015230.00 ns, 147.6356 ns/op
+WorkloadPilot   12: 1693360 op, 265309574.00 ns, 156.6764 ns/op
+
+WorkloadWarmup   1: 1693360 op, 261755245.00 ns, 154.5774 ns/op
+WorkloadWarmup   2: 1693360 op, 265202216.00 ns, 156.6130 ns/op
+WorkloadWarmup   3: 1693360 op, 282325250.00 ns, 166.7249 ns/op
+WorkloadWarmup   4: 1693360 op, 284002904.00 ns, 167.7156 ns/op
+WorkloadWarmup   5: 1693360 op, 283406420.00 ns, 167.3634 ns/op
+
+// BeforeActualRun
+WorkloadActual   1: 1693360 op, 279582924.00 ns, 165.1054 ns/op
+WorkloadActual   2: 1693360 op, 269584010.00 ns, 159.2006 ns/op
+WorkloadActual   3: 1693360 op, 270735224.00 ns, 159.8805 ns/op
+WorkloadActual   4: 1693360 op, 274845099.00 ns, 162.3075 ns/op
+WorkloadActual   5: 1693360 op, 269724560.00 ns, 159.2836 ns/op
+WorkloadActual   6: 1693360 op, 280526855.00 ns, 165.6629 ns/op
+WorkloadActual   7: 1693360 op, 275925749.00 ns, 162.9457 ns/op
+WorkloadActual   8: 1693360 op, 278224656.00 ns, 164.3033 ns/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 1693360 op, 279225687.00 ns, 164.8945 ns/op
+WorkloadResult   1: 1693360 op, 279582924.00 ns, 165.1054 ns/op
+WorkloadResult   2: 1693360 op, 269584010.00 ns, 159.2006 ns/op
+WorkloadResult   3: 1693360 op, 270735224.00 ns, 159.8805 ns/op
+WorkloadResult   4: 1693360 op, 274845099.00 ns, 162.3075 ns/op
+WorkloadResult   5: 1693360 op, 269724560.00 ns, 159.2836 ns/op
+WorkloadResult   6: 1693360 op, 280526855.00 ns, 165.6629 ns/op
+WorkloadResult   7: 1693360 op, 275925749.00 ns, 162.9457 ns/op
+WorkloadResult   8: 1693360 op, 278224656.00 ns, 164.3033 ns/op
+// GC:  12 0 0 1016018184 1693360
+
+// AfterAll
+// Benchmark Process 4751 has exited with code 0.
+
+Mean = 162.336 ns, StdErr = 0.927 ns (0.57%), N = 8, StdDev = 2.623 ns
+Min = 159.201 ns, Q1 = 159.731 ns, Median = 162.627 ns, Q3 = 164.504 ns, Max = 165.663 ns
+IQR = 4.773 ns, LowerFence = 152.572 ns, UpperFence = 171.663 ns
+ConfidenceInterval = [157.321 ns; 167.351 ns] (CI 99.9%), Margin = 5.015 ns (3.09% of Mean)
+Skewness = -0.06, Kurtosis = 1.1, MValue = 2
+
+// ** Remained 7 (35.0 %) benchmark(s) to run. Estimated finish 2026-12-20 8:49 (0h 0m from now) **
+// **************************
+// Benchmark: Render.Handlebars: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.TemplateEngines-gen.dll --ipcPort 45651 --benchmarkName Matrix.TemplateEngines.Benchmarks.Render.Handlebars --job Quick --diagnoserRunMode 3 --benchmarkId 13 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX10v1,AVX512 BF16+FP16,AVX512 BITALG+VBMI2+VNNI+VPOPCNTDQ,AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL,AvxVnni,SERIALIZE VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 15846204.00 ns, 15.8462 ms/op
+WorkloadJitting  2: 30 op, 319286.00 ns, 10.6429 us/op
+WorkloadJitting  3: 30 op, 377037.00 ns, 12.5679 us/op
+WorkloadJitting  4: 1 op, 7710.00 ns, 7.7100 us/op
+
+WorkloadPilot    1: 1 op, 5720.00 ns, 5.7200 us/op
+
+WorkloadPilot    1: 16 op, 25999.00 ns, 1.6249 us/op
+WorkloadPilot    2: 153856 op, 25421057.00 ns, 165.2263 ns/op
+WorkloadPilot    3: 1513088 op, 250530886.00 ns, 165.5759 ns/op
+WorkloadPilot    4: 1509888 op, 220175314.00 ns, 145.8223 ns/op
+WorkloadPilot    5: 1714416 op, 250950369.00 ns, 146.3766 ns/op
+WorkloadPilot    6: 1707936 op, 246696772.00 ns, 144.4415 ns/op
+WorkloadPilot    7: 1730816 op, 249898105.00 ns, 144.3817 ns/op
+WorkloadPilot    8: 1731536 op, 250814605.00 ns, 144.8509 ns/op
+
+WorkloadWarmup   1: 1731536 op, 249647278.00 ns, 144.1768 ns/op
+WorkloadWarmup   2: 1731536 op, 248104043.00 ns, 143.2855 ns/op
+WorkloadWarmup   3: 1731536 op, 249537692.00 ns, 144.1135 ns/op
+WorkloadWarmup   4: 1731536 op, 249094410.00 ns, 143.8575 ns/op
+WorkloadWarmup   5: 1731536 op, 247886366.00 ns, 143.1598 ns/op
+
+// BeforeActualRun
+WorkloadActual   1: 1731536 op, 250168783.00 ns, 144.4780 ns/op
+WorkloadActual   2: 1731536 op, 256989254.00 ns, 148.4169 ns/op
+WorkloadActual   3: 1731536 op, 251486788.00 ns, 145.2391 ns/op
+WorkloadActual   4: 1731536 op, 250040236.00 ns, 144.4037 ns/op
+WorkloadActual   5: 1731536 op, 250005304.00 ns, 144.3835 ns/op
+WorkloadActual   6: 1731536 op, 250143379.00 ns, 144.4633 ns/op
+WorkloadActual   7: 1731536 op, 250521498.00 ns, 144.6817 ns/op
+WorkloadActual   8: 1731536 op, 250717400.00 ns, 144.7948 ns/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 1731536 op, 254923026.00 ns, 147.2236 ns/op
+WorkloadResult   1: 1731536 op, 250168783.00 ns, 144.4780 ns/op
+WorkloadResult   2: 1731536 op, 251486788.00 ns, 145.2391 ns/op
+WorkloadResult   3: 1731536 op, 250040236.00 ns, 144.4037 ns/op
+WorkloadResult   4: 1731536 op, 250005304.00 ns, 144.3835 ns/op
+WorkloadResult   5: 1731536 op, 250143379.00 ns, 144.4633 ns/op
+WorkloadResult   6: 1731536 op, 250521498.00 ns, 144.6817 ns/op
+WorkloadResult   7: 1731536 op, 250717400.00 ns, 144.7948 ns/op
+// GC:  0 0 0 83113728 1731536
+
+// AfterAll
+// Benchmark Process 4767 has exited with code 0.
+
+Mean = 144.635 ns, StdErr = 0.116 ns (0.08%), N = 7, StdDev = 0.306 ns
+Min = 144.384 ns, Q1 = 144.434 ns, Median = 144.478 ns, Q3 = 144.738 ns, Max = 145.239 ns
+IQR = 0.305 ns, LowerFence = 143.976 ns, UpperFence = 145.195 ns
+ConfidenceInterval = [143.945 ns; 145.325 ns] (CI 99.9%), Margin = 0.690 ns (0.48% of Mean)
+Skewness = 0.93, Kurtosis = 2.3, MValue = 2
+
+// ** Remained 6 (30.0 %) benchmark(s) to run. Estimated finish 2026-12-20 8:49 (0h 0m from now) **
+// **************************
+// Benchmark: Render.RazorBlade: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.TemplateEngines-gen.dll --ipcPort 45503 --benchmarkName Matrix.TemplateEngines.Benchmarks.Render.RazorBlade --job Quick --diagnoserRunMode 3 --benchmarkId 14 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX10v1,AVX512 BF16+FP16,AVX512 BITALG+VBMI2+VNNI+VPOPCNTDQ,AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL,AvxVnni,SERIALIZE VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 3862897.00 ns, 3.8629 ms/op
+WorkloadJitting  2: 30 op, 91688.00 ns, 3.0563 us/op
+WorkloadJitting  3: 30 op, 130768.00 ns, 4.3589 us/op
+WorkloadJitting  4: 1 op, 6543.00 ns, 6.5430 us/op
+
+WorkloadPilot    1: 1 op, 3866.00 ns, 3.8660 us/op
+
+WorkloadPilot    1: 16 op, 8872.00 ns, 554.5000 ns/op
+WorkloadPilot    2: 450864 op, 87654010.00 ns, 194.4134 ns/op
+WorkloadPilot    3: 1285920 op, 174724120.00 ns, 135.8748 ns/op
+WorkloadPilot    4: 1839936 op, 241080682.00 ns, 131.0267 ns/op
+WorkloadPilot    5: 1908016 op, 245711130.00 ns, 128.7783 ns/op
+WorkloadPilot    6: 1941328 op, 249502910.00 ns, 128.5218 ns/op
+WorkloadPilot    7: 1945200 op, 252692181.00 ns, 129.9055 ns/op
+WorkloadPilot    8: 1924480 op, 249343342.00 ns, 129.5640 ns/op
+WorkloadPilot    9: 1929552 op, 245310764.00 ns, 127.1335 ns/op
+WorkloadPilot   10: 1966448 op, 245994813.00 ns, 125.0960 ns/op
+WorkloadPilot   11: 1998480 op, 254503493.00 ns, 127.3485 ns/op
+WorkloadPilot   12: 1963120 op, 250875698.00 ns, 127.7944 ns/op
+
+WorkloadWarmup   1: 1963120 op, 245399370.00 ns, 125.0048 ns/op
+WorkloadWarmup   2: 1963120 op, 251217582.00 ns, 127.9685 ns/op
+WorkloadWarmup   3: 1963120 op, 242575085.00 ns, 123.5661 ns/op
+WorkloadWarmup   4: 1963120 op, 242261056.00 ns, 123.4061 ns/op
+WorkloadWarmup   5: 1963120 op, 248888945.00 ns, 126.7823 ns/op
+
+// BeforeActualRun
+WorkloadActual   1: 1963120 op, 251596120.00 ns, 128.1614 ns/op
+WorkloadActual   2: 1963120 op, 244855996.00 ns, 124.7280 ns/op
+WorkloadActual   3: 1963120 op, 255773453.00 ns, 130.2893 ns/op
+WorkloadActual   4: 1963120 op, 259492927.00 ns, 132.1839 ns/op
+WorkloadActual   5: 1963120 op, 253660199.00 ns, 129.2128 ns/op
+WorkloadActual   6: 1963120 op, 253540158.00 ns, 129.1516 ns/op
+WorkloadActual   7: 1963120 op, 255106186.00 ns, 129.9494 ns/op
+WorkloadActual   8: 1963120 op, 253587529.00 ns, 129.1758 ns/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 1963120 op, 250594435.00 ns, 127.6511 ns/op
+WorkloadResult   1: 1963120 op, 251596120.00 ns, 128.1614 ns/op
+WorkloadResult   2: 1963120 op, 244855996.00 ns, 124.7280 ns/op
+WorkloadResult   3: 1963120 op, 255773453.00 ns, 130.2893 ns/op
+WorkloadResult   4: 1963120 op, 253660199.00 ns, 129.2128 ns/op
+WorkloadResult   5: 1963120 op, 253540158.00 ns, 129.1516 ns/op
+WorkloadResult   6: 1963120 op, 255106186.00 ns, 129.9494 ns/op
+WorkloadResult   7: 1963120 op, 253587529.00 ns, 129.1758 ns/op
+// GC:  13 0 0 1146462080 1963120
+
+// AfterAll
+// Benchmark Process 4785 has exited with code 0.
+
+Mean = 128.667 ns, StdErr = 0.704 ns (0.55%), N = 7, StdDev = 1.864 ns
+Min = 124.728 ns, Q1 = 128.656 ns, Median = 129.176 ns, Q3 = 129.581 ns, Max = 130.289 ns
+IQR = 0.925 ns, LowerFence = 127.270 ns, UpperFence = 130.968 ns
+ConfidenceInterval = [124.470 ns; 132.864 ns] (CI 99.9%), Margin = 4.197 ns (3.26% of Mean)
+Skewness = -1.2, Kurtosis = 2.97, MValue = 2
+
+// ** Remained 5 (25.0 %) benchmark(s) to run. Estimated finish 2026-12-20 8:49 (0h 0m from now) **
+// **************************
+// Benchmark: Render.RazorEngineCore: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.TemplateEngines-gen.dll --ipcPort 44879 --benchmarkName Matrix.TemplateEngines.Benchmarks.Render.RazorEngineCore --job Quick --diagnoserRunMode 3 --benchmarkId 15 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX10v1,AVX512 BF16+FP16,AVX512 BITALG+VBMI2+VNNI+VPOPCNTDQ,AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL,AvxVnni,SERIALIZE VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 2577686.00 ns, 2.5777 ms/op
+WorkloadJitting  2: 30 op, 84353.00 ns, 2.8118 us/op
+WorkloadJitting  3: 30 op, 122736.00 ns, 4.0912 us/op
+WorkloadJitting  4: 1 op, 24340.00 ns, 24.3400 us/op
+
+WorkloadPilot    1: 1 op, 25348.00 ns, 25.3480 us/op
+
+WorkloadPilot    1: 16 op, 25516.00 ns, 1.5948 us/op
+WorkloadPilot    2: 156768 op, 28938512.00 ns, 184.5945 ns/op
+WorkloadPilot    3: 1354320 op, 106330242.00 ns, 78.5119 ns/op
+WorkloadPilot    4: 3184240 op, 209106726.00 ns, 65.6693 ns/op
+WorkloadPilot    5: 3806960 op, 255414767.00 ns, 67.0915 ns/op
+WorkloadPilot    6: 3726256 op, 259014570.00 ns, 69.5107 ns/op
+WorkloadPilot    7: 3596576 op, 248336657.00 ns, 69.0481 ns/op
+WorkloadPilot    8: 3620672 op, 241148968.00 ns, 66.6034 ns/op
+WorkloadPilot    9: 3753568 op, 248796318.00 ns, 66.2826 ns/op
+WorkloadPilot   10: 3771728 op, 258879037.00 ns, 68.6367 ns/op
+
+WorkloadWarmup   1: 3771728 op, 255277823.00 ns, 67.6819 ns/op
+WorkloadWarmup   2: 3771728 op, 256277296.00 ns, 67.9469 ns/op
+WorkloadWarmup   3: 3771728 op, 255678641.00 ns, 67.7882 ns/op
+WorkloadWarmup   4: 3771728 op, 253310268.00 ns, 67.1603 ns/op
+WorkloadWarmup   5: 3771728 op, 253527437.00 ns, 67.2178 ns/op
+
+// BeforeActualRun
+WorkloadActual   1: 3771728 op, 247173864.00 ns, 65.5333 ns/op
+WorkloadActual   2: 3771728 op, 255395812.00 ns, 67.7132 ns/op
+WorkloadActual   3: 3771728 op, 252263935.00 ns, 66.8829 ns/op
+WorkloadActual   4: 3771728 op, 238148032.00 ns, 63.1403 ns/op
+WorkloadActual   5: 3771728 op, 245628561.00 ns, 65.1236 ns/op
+WorkloadActual   6: 3771728 op, 257749977.00 ns, 68.3374 ns/op
+WorkloadActual   7: 3771728 op, 253876772.00 ns, 67.3105 ns/op
+WorkloadActual   8: 3771728 op, 246424993.00 ns, 65.3348 ns/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 3771728 op, 251244451.00 ns, 66.6126 ns/op
+WorkloadResult   1: 3771728 op, 247173864.00 ns, 65.5333 ns/op
+WorkloadResult   2: 3771728 op, 255395812.00 ns, 67.7132 ns/op
+WorkloadResult   3: 3771728 op, 252263935.00 ns, 66.8829 ns/op
+WorkloadResult   4: 3771728 op, 238148032.00 ns, 63.1403 ns/op
+WorkloadResult   5: 3771728 op, 245628561.00 ns, 65.1236 ns/op
+WorkloadResult   6: 3771728 op, 257749977.00 ns, 68.3374 ns/op
+WorkloadResult   7: 3771728 op, 253876772.00 ns, 67.3105 ns/op
+WorkloadResult   8: 3771728 op, 246424993.00 ns, 65.3348 ns/op
+// GC:  15 0 0 1327651840 3771728
+
+// AfterAll
+// Benchmark Process 4805 has exited with code 0.
+
+Mean = 66.172 ns, StdErr = 0.602 ns (0.91%), N = 8, StdDev = 1.701 ns
+Min = 63.140 ns, Q1 = 65.282 ns, Median = 66.208 ns, Q3 = 67.411 ns, Max = 68.337 ns
+IQR = 2.129 ns, LowerFence = 62.088 ns, UpperFence = 70.605 ns
+ConfidenceInterval = [62.919 ns; 69.425 ns] (CI 99.9%), Margin = 3.253 ns (4.92% of Mean)
+Skewness = -0.36, Kurtosis = 1.73, MValue = 2
+
+// ** Remained 4 (20.0 %) benchmark(s) to run. Estimated finish 2026-12-20 8:49 (0h 0m from now) **
+// **************************
+// Benchmark: Render.RazorLight: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.TemplateEngines-gen.dll --ipcPort 38523 --benchmarkName Matrix.TemplateEngines.Benchmarks.Render.RazorLight --job Quick --diagnoserRunMode 3 --benchmarkId 16 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX10v1,AVX512 BF16+FP16,AVX512 BITALG+VBMI2+VNNI+VPOPCNTDQ,AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL,AvxVnni,SERIALIZE VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 1240588014.00 ns, 1.2406 s/op
+WorkloadJitting  2: 1 op, 610381.00 ns, 610.3810 us/op
+WorkloadJitting  3: 30 op, 666904.00 ns, 22.2301 us/op
+WorkloadJitting  4: 30 op, 751495.00 ns, 25.0498 us/op
+WorkloadJitting  5: 1 op, 111589.00 ns, 111.5890 us/op
+
+WorkloadPilot    1: 1 op, 75176.00 ns, 75.1760 us/op
+
+WorkloadPilot    1: 16 op, 217929.00 ns, 13.6206 us/op
+WorkloadPilot    2: 18368 op, 40675476.00 ns, 2.2145 us/op
+WorkloadPilot    3: 112896 op, 186391623.00 ns, 1.6510 us/op
+WorkloadPilot    4: 151424 op, 230944218.00 ns, 1.5251 us/op
+WorkloadPilot    5: 163920 op, 249766057.00 ns, 1.5237 us/op
+WorkloadPilot    6: 164080 op, 253119865.00 ns, 1.5427 us/op
+WorkloadPilot    7: 162064 op, 248721661.00 ns, 1.5347 us/op
+WorkloadPilot    8: 162912 op, 249613748.00 ns, 1.5322 us/op
+WorkloadPilot    9: 163168 op, 254263848.00 ns, 1.5583 us/op
+WorkloadPilot   10: 160432 op, 251727238.00 ns, 1.5691 us/op
+
+WorkloadWarmup   1: 160432 op, 248108724.00 ns, 1.5465 us/op
+WorkloadWarmup   2: 160432 op, 245499019.00 ns, 1.5302 us/op
+WorkloadWarmup   3: 160432 op, 244936540.00 ns, 1.5267 us/op
+WorkloadWarmup   4: 160432 op, 247355576.00 ns, 1.5418 us/op
+WorkloadWarmup   5: 160432 op, 246999788.00 ns, 1.5396 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 160432 op, 244948145.00 ns, 1.5268 us/op
+WorkloadActual   2: 160432 op, 244189579.00 ns, 1.5221 us/op
+WorkloadActual   3: 160432 op, 243442025.00 ns, 1.5174 us/op
+WorkloadActual   4: 160432 op, 243886009.00 ns, 1.5202 us/op
+WorkloadActual   5: 160432 op, 243452329.00 ns, 1.5175 us/op
+WorkloadActual   6: 160432 op, 243411802.00 ns, 1.5172 us/op
+WorkloadActual   7: 160432 op, 246601077.00 ns, 1.5371 us/op
+WorkloadActual   8: 160432 op, 245204913.00 ns, 1.5284 us/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 160432 op, 244672347.00 ns, 1.5251 us/op
+WorkloadResult   1: 160432 op, 244948145.00 ns, 1.5268 us/op
+WorkloadResult   2: 160432 op, 244189579.00 ns, 1.5221 us/op
+WorkloadResult   3: 160432 op, 243442025.00 ns, 1.5174 us/op
+WorkloadResult   4: 160432 op, 243886009.00 ns, 1.5202 us/op
+WorkloadResult   5: 160432 op, 243452329.00 ns, 1.5175 us/op
+WorkloadResult   6: 160432 op, 243411802.00 ns, 1.5172 us/op
+WorkloadResult   7: 160432 op, 246601077.00 ns, 1.5371 us/op
+WorkloadResult   8: 160432 op, 245204913.00 ns, 1.5284 us/op
+// GC:  4 0 0 376057000 160432
+
+// AfterAll
+// Benchmark Process 4828 has exited with code 0.
+
+Mean = 1.523 μs, StdErr = 0.002 μs (0.16%), N = 8, StdDev = 0.007 μs
+Min = 1.517 μs, Q1 = 1.517 μs, Median = 1.521 μs, Q3 = 1.527 μs, Max = 1.537 μs
+IQR = 0.010 μs, LowerFence = 1.503 μs, UpperFence = 1.542 μs
+ConfidenceInterval = [1.510 μs; 1.537 μs] (CI 99.9%), Margin = 0.013 μs (0.88% of Mean)
+Skewness = 0.76, Kurtosis = 2.09, MValue = 2
+
+// ** Remained 3 (15.0 %) benchmark(s) to run. Estimated finish 2026-12-20 8:49 (0h 0m from now) **
+// **************************
+// Benchmark: Render.Scriban: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.TemplateEngines-gen.dll --ipcPort 42233 --benchmarkName Matrix.TemplateEngines.Benchmarks.Render.Scriban --job Quick --diagnoserRunMode 3 --benchmarkId 17 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX10v1,AVX512 BF16+FP16,AVX512 BITALG+VBMI2+VNNI+VPOPCNTDQ,AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL,AvxVnni,SERIALIZE VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 32464870.00 ns, 32.4649 ms/op
+WorkloadJitting  2: 30 op, 1125850.00 ns, 37.5283 us/op
+WorkloadJitting  3: 30 op, 1801622.00 ns, 60.0541 us/op
+WorkloadJitting  4: 1 op, 310446.00 ns, 310.4460 us/op
+
+WorkloadPilot    1: 1 op, 227839.00 ns, 227.8390 us/op
+
+WorkloadPilot    1: 16 op, 694586.00 ns, 43.4116 us/op
+WorkloadPilot    2: 5760 op, 85744293.00 ns, 14.8862 us/op
+WorkloadPilot    3: 16800 op, 163195957.00 ns, 9.7140 us/op
+WorkloadPilot    4: 25744 op, 249020462.00 ns, 9.6730 us/op
+WorkloadPilot    5: 25856 op, 249666486.00 ns, 9.6560 us/op
+WorkloadPilot    6: 25904 op, 248224056.00 ns, 9.5825 us/op
+WorkloadPilot    7: 26096 op, 248443268.00 ns, 9.5204 us/op
+WorkloadPilot    8: 26272 op, 253414746.00 ns, 9.6458 us/op
+WorkloadPilot    9: 25920 op, 260133545.00 ns, 10.0360 us/op
+WorkloadPilot   10: 24912 op, 244522497.00 ns, 9.8155 us/op
+WorkloadPilot   11: 25472 op, 254276899.00 ns, 9.9826 us/op
+
+WorkloadWarmup   1: 25472 op, 247780479.00 ns, 9.7276 us/op
+WorkloadWarmup   2: 25472 op, 254013581.00 ns, 9.9723 us/op
+WorkloadWarmup   3: 25472 op, 250748100.00 ns, 9.8441 us/op
+WorkloadWarmup   4: 25472 op, 251587417.00 ns, 9.8770 us/op
+WorkloadWarmup   5: 25472 op, 250604213.00 ns, 9.8384 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 25472 op, 254878218.00 ns, 10.0062 us/op
+WorkloadActual   2: 25472 op, 250039250.00 ns, 9.8162 us/op
+WorkloadActual   3: 25472 op, 250315041.00 ns, 9.8271 us/op
+WorkloadActual   4: 25472 op, 248832212.00 ns, 9.7689 us/op
+WorkloadActual   5: 25472 op, 251612892.00 ns, 9.8780 us/op
+WorkloadActual   6: 25472 op, 251405938.00 ns, 9.8699 us/op
+WorkloadActual   7: 25472 op, 250436887.00 ns, 9.8319 us/op
+WorkloadActual   8: 25472 op, 251019617.00 ns, 9.8547 us/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 25472 op, 251853118.00 ns, 9.8874 us/op
+WorkloadResult   1: 25472 op, 250039250.00 ns, 9.8162 us/op
+WorkloadResult   2: 25472 op, 250315041.00 ns, 9.8271 us/op
+WorkloadResult   3: 25472 op, 248832212.00 ns, 9.7689 us/op
+WorkloadResult   4: 25472 op, 251612892.00 ns, 9.8780 us/op
+WorkloadResult   5: 25472 op, 251405938.00 ns, 9.8699 us/op
+WorkloadResult   6: 25472 op, 250436887.00 ns, 9.8319 us/op
+WorkloadResult   7: 25472 op, 251019617.00 ns, 9.8547 us/op
+// GC:  10 1 0 865185504 25472
+
+// AfterAll
+// Benchmark Process 4847 has exited with code 0.
+
+Mean = 9.835 μs, StdErr = 0.014 μs (0.14%), N = 7, StdDev = 0.037 μs
+Min = 9.769 μs, Q1 = 9.822 μs, Median = 9.832 μs, Q3 = 9.862 μs, Max = 9.878 μs
+IQR = 0.041 μs, LowerFence = 9.761 μs, UpperFence = 9.923 μs
+ConfidenceInterval = [9.752 μs; 9.919 μs] (CI 99.9%), Margin = 0.084 μs (0.85% of Mean)
+Skewness = -0.48, Kurtosis = 1.85, MValue = 2
+
+// ** Remained 2 (10.0 %) benchmark(s) to run. Estimated finish 2026-12-20 8:49 (0h 0m from now) **
+// **************************
+// Benchmark: Render.SmartFormat: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.TemplateEngines-gen.dll --ipcPort 41821 --benchmarkName Matrix.TemplateEngines.Benchmarks.Render.SmartFormat --job Quick --diagnoserRunMode 3 --benchmarkId 18 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX10v1,AVX512 BF16+FP16,AVX512 BITALG+VBMI2+VNNI+VPOPCNTDQ,AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL,AvxVnni,SERIALIZE VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 22021031.00 ns, 22.0210 ms/op
+WorkloadJitting  2: 30 op, 663598.00 ns, 22.1199 us/op
+WorkloadJitting  3: 30 op, 472143.00 ns, 15.7381 us/op
+WorkloadJitting  4: 1 op, 33205.00 ns, 33.2050 us/op
+
+WorkloadPilot    1: 1 op, 26064.00 ns, 26.0640 us/op
+
+WorkloadPilot    1: 16 op, 45321.00 ns, 2.8326 us/op
+WorkloadPilot    2: 88272 op, 59075372.00 ns, 669.2425 ns/op
+WorkloadPilot    3: 373568 op, 240514328.00 ns, 643.8301 ns/op
+WorkloadPilot    4: 388304 op, 224522331.00 ns, 578.2128 ns/op
+WorkloadPilot    5: 432368 op, 249400622.00 ns, 576.8249 ns/op
+WorkloadPilot    6: 433408 op, 252248634.00 ns, 582.0119 ns/op
+WorkloadPilot    7: 429552 op, 252585133.00 ns, 588.0199 ns/op
+WorkloadPilot    8: 425168 op, 245408703.00 ns, 577.2041 ns/op
+WorkloadPilot    9: 433136 op, 249801455.00 ns, 576.7275 ns/op
+WorkloadPilot   10: 433488 op, 250513533.00 ns, 577.9019 ns/op
+
+WorkloadWarmup   1: 433488 op, 250437447.00 ns, 577.7264 ns/op
+WorkloadWarmup   2: 433488 op, 250371624.00 ns, 577.5745 ns/op
+WorkloadWarmup   3: 433488 op, 249943803.00 ns, 576.5876 ns/op
+WorkloadWarmup   4: 433488 op, 250338120.00 ns, 577.4972 ns/op
+WorkloadWarmup   5: 433488 op, 251000000.00 ns, 579.0241 ns/op
+
+// BeforeActualRun
+WorkloadActual   1: 433488 op, 250284288.00 ns, 577.3730 ns/op
+WorkloadActual   2: 433488 op, 249413596.00 ns, 575.3645 ns/op
+WorkloadActual   3: 433488 op, 250107637.00 ns, 576.9655 ns/op
+WorkloadActual   4: 433488 op, 253221414.00 ns, 584.1486 ns/op
+WorkloadActual   5: 433488 op, 249790958.00 ns, 576.2350 ns/op
+WorkloadActual   6: 433488 op, 249672260.00 ns, 575.9612 ns/op
+WorkloadActual   7: 433488 op, 250043619.00 ns, 576.8179 ns/op
+WorkloadActual   8: 433488 op, 254203589.00 ns, 586.4144 ns/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 433488 op, 250437048.00 ns, 577.7254 ns/op
+WorkloadResult   1: 433488 op, 250284288.00 ns, 577.3730 ns/op
+WorkloadResult   2: 433488 op, 249413596.00 ns, 575.3645 ns/op
+WorkloadResult   3: 433488 op, 250107637.00 ns, 576.9655 ns/op
+WorkloadResult   4: 433488 op, 249790958.00 ns, 576.2350 ns/op
+WorkloadResult   5: 433488 op, 249672260.00 ns, 575.9612 ns/op
+WorkloadResult   6: 433488 op, 250043619.00 ns, 576.8179 ns/op
+// GC:  1 0 0 100569216 433488
+
+// AfterAll
+// Benchmark Process 4862 has exited with code 0.
+
+Mean = 576.453 ns, StdErr = 0.301 ns (0.05%), N = 6, StdDev = 0.737 ns
+Min = 575.364 ns, Q1 = 576.030 ns, Median = 576.526 ns, Q3 = 576.929 ns, Max = 577.373 ns
+IQR = 0.899 ns, LowerFence = 574.681 ns, UpperFence = 578.277 ns
+ConfidenceInterval = [574.386 ns; 578.520 ns] (CI 99.9%), Margin = 2.067 ns (0.36% of Mean)
+Skewness = -0.19, Kurtosis = 1.28, MValue = 2
+
+// ** Remained 1 (5.0 %) benchmark(s) to run. Estimated finish 2026-12-20 8:49 (0h 0m from now) **
+// **************************
+// Benchmark: Render.Stubble: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.TemplateEngines-gen.dll --ipcPort 33863 --benchmarkName Matrix.TemplateEngines.Benchmarks.Render.Stubble --job Quick --diagnoserRunMode 3 --benchmarkId 19 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.TemplateEngines/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX10v1,AVX512 BF16+FP16,AVX512 BITALG+VBMI2+VNNI+VPOPCNTDQ,AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL,AvxVnni,SERIALIZE VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 19766167.00 ns, 19.7662 ms/op
+WorkloadJitting  2: 30 op, 763182.00 ns, 25.4394 us/op
+WorkloadJitting  3: 30 op, 195248.00 ns, 6.5083 us/op
+WorkloadJitting  4: 1 op, 34093.00 ns, 34.0930 us/op
+
+WorkloadPilot    1: 1 op, 7870.00 ns, 7.8700 us/op
+
+WorkloadPilot    1: 16 op, 44715.00 ns, 2.7947 us/op
+WorkloadPilot    2: 89456 op, 64702956.00 ns, 723.2936 ns/op
+WorkloadPilot    3: 345648 op, 139765138.00 ns, 404.3569 ns/op
+WorkloadPilot    4: 618272 op, 230077445.00 ns, 372.1298 ns/op
+WorkloadPilot    5: 671824 op, 250261366.00 ns, 372.5103 ns/op
+WorkloadPilot    6: 671136 op, 259346349.00 ns, 386.4289 ns/op
+WorkloadPilot    7: 646960 op, 256234335.00 ns, 396.0590 ns/op
+
+WorkloadWarmup   1: 646960 op, 259693524.00 ns, 401.4058 ns/op
+WorkloadWarmup   2: 646960 op, 266784960.00 ns, 412.3670 ns/op
+WorkloadWarmup   3: 646960 op, 258706620.00 ns, 399.8804 ns/op
+WorkloadWarmup   4: 646960 op, 219542991.00 ns, 339.3455 ns/op
+WorkloadWarmup   5: 646960 op, 220106760.00 ns, 340.2170 ns/op
+
+// BeforeActualRun
+WorkloadActual   1: 646960 op, 237497664.00 ns, 367.0979 ns/op
+WorkloadActual   2: 646960 op, 241290994.00 ns, 372.9612 ns/op
+WorkloadActual   3: 646960 op, 214329889.00 ns, 331.2877 ns/op
+WorkloadActual   4: 646960 op, 222240800.00 ns, 343.5155 ns/op
+WorkloadActual   5: 646960 op, 212575615.00 ns, 328.5761 ns/op
+WorkloadActual   6: 646960 op, 207995341.00 ns, 321.4964 ns/op
+WorkloadActual   7: 646960 op, 216048163.00 ns, 333.9436 ns/op
+WorkloadActual   8: 646960 op, 215468053.00 ns, 333.0469 ns/op
+WorkloadActual   9: 646960 op, 219438500.00 ns, 339.1840 ns/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 646960 op, 223723149.00 ns, 345.8068 ns/op
+WorkloadResult   1: 646960 op, 214329889.00 ns, 331.2877 ns/op
+WorkloadResult   2: 646960 op, 222240800.00 ns, 343.5155 ns/op
+WorkloadResult   3: 646960 op, 212575615.00 ns, 328.5761 ns/op
+WorkloadResult   4: 646960 op, 207995341.00 ns, 321.4964 ns/op
+WorkloadResult   5: 646960 op, 216048163.00 ns, 333.9436 ns/op
+WorkloadResult   6: 646960 op, 215468053.00 ns, 333.0469 ns/op
+WorkloadResult   7: 646960 op, 219438500.00 ns, 339.1840 ns/op
+// GC:  20 0 0 1718325760 646960
+
+// AfterAll
+// Benchmark Process 4879 has exited with code 0.
+
+Mean = 333.007 ns, StdErr = 2.693 ns (0.81%), N = 7, StdDev = 7.124 ns
+Min = 321.496 ns, Q1 = 329.932 ns, Median = 333.047 ns, Q3 = 336.564 ns, Max = 343.516 ns
+IQR = 6.632 ns, LowerFence = 319.984 ns, UpperFence = 346.512 ns
+ConfidenceInterval = [316.961 ns; 349.053 ns] (CI 99.9%), Margin = 16.046 ns (4.82% of Mean)
+Skewness = -0.09, Kurtosis = 1.75, MValue = 2
+
+// ** Remained 0 (0.0 %) benchmark(s) to run. Estimated finish 2026-12-20 8:49 (0h 0m from now) **
+// ***** BenchmarkRunner: Finish  *****
+
+// * Export *
+  tmp/dotnet-matrix/TemplateEngines/15be143629bd42169ed090f694e47245/results/Matrix.TemplateEngines.Benchmarks.Render-report.csv
+  tmp/dotnet-matrix/TemplateEngines/15be143629bd42169ed090f694e47245/results/Matrix.TemplateEngines.Benchmarks.Render-report-github.md
+  tmp/dotnet-matrix/TemplateEngines/15be143629bd42169ed090f694e47245/results/Matrix.TemplateEngines.Benchmarks.Render-report.html
+  tmp/dotnet-matrix/TemplateEngines/15be143629bd42169ed090f694e47245/results/Matrix.TemplateEngines.Benchmarks.Render-report-full.json
+
+// * Detailed results *
+Render.RazorEngineCore: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
+Mean = 66.172 ns, StdErr = 0.602 ns (0.91%), N = 8, StdDev = 1.701 ns
+Min = 63.140 ns, Q1 = 65.282 ns, Median = 66.208 ns, Q3 = 67.411 ns, Max = 68.337 ns
+IQR = 2.129 ns, LowerFence = 62.088 ns, UpperFence = 70.605 ns
+ConfidenceInterval = [62.919 ns; 69.425 ns] (CI 99.9%), Margin = 3.253 ns (4.92% of Mean)
+Skewness = -0.36, Kurtosis = 1.73, MValue = 2
+-------------------- Histogram --------------------
+[62.024 ns ; 64.257 ns) | @
+[64.257 ns ; 67.334 ns) | @@@@@
+[67.334 ns ; 69.454 ns) | @@
+---------------------------------------------------
+
+Render.Cottle: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
+Mean = 100.296 ns, StdErr = 1.017 ns (1.01%), N = 11, StdDev = 3.371 ns
+Min = 96.380 ns, Q1 = 97.674 ns, Median = 98.609 ns, Q3 = 103.433 ns, Max = 105.674 ns
+IQR = 5.759 ns, LowerFence = 89.036 ns, UpperFence = 112.072 ns
+ConfidenceInterval = [95.634 ns; 104.959 ns] (CI 99.9%), Margin = 4.663 ns (4.65% of Mean)
+Skewness = 0.43, Kurtosis = 1.33, MValue = 3.14
+-------------------- Histogram --------------------
+[ 96.013 ns ;  99.992 ns) | @@@@@@@
+[ 99.992 ns ; 102.543 ns) | 
+[102.543 ns ; 106.523 ns) | @@@@
+---------------------------------------------------
+
+Render.RazorBlade: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
+Mean = 128.667 ns, StdErr = 0.704 ns (0.55%), N = 7, StdDev = 1.864 ns
+Min = 124.728 ns, Q1 = 128.656 ns, Median = 129.176 ns, Q3 = 129.581 ns, Max = 130.289 ns
+IQR = 0.925 ns, LowerFence = 127.270 ns, UpperFence = 130.968 ns
+ConfidenceInterval = [124.470 ns; 132.864 ns] (CI 99.9%), Margin = 4.197 ns (3.26% of Mean)
+Skewness = -1.2, Kurtosis = 2.97, MValue = 2
+-------------------- Histogram --------------------
+[123.449 ns ; 130.518 ns) | @@@@@@@
+---------------------------------------------------
+
+Render.Handlebars: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
+Mean = 144.635 ns, StdErr = 0.116 ns (0.08%), N = 7, StdDev = 0.306 ns
+Min = 144.384 ns, Q1 = 144.434 ns, Median = 144.478 ns, Q3 = 144.738 ns, Max = 145.239 ns
+IQR = 0.305 ns, LowerFence = 143.976 ns, UpperFence = 145.195 ns
+ConfidenceInterval = [143.945 ns; 145.325 ns] (CI 99.9%), Margin = 0.690 ns (0.48% of Mean)
+Skewness = 0.93, Kurtosis = 2.3, MValue = 2
+-------------------- Histogram --------------------
+[144.173 ns ; 145.450 ns) | @@@@@@@
+---------------------------------------------------
+
+Render.Fluid: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
+Mean = 162.336 ns, StdErr = 0.927 ns (0.57%), N = 8, StdDev = 2.623 ns
+Min = 159.201 ns, Q1 = 159.731 ns, Median = 162.627 ns, Q3 = 164.504 ns, Max = 165.663 ns
+IQR = 4.773 ns, LowerFence = 152.572 ns, UpperFence = 171.663 ns
+ConfidenceInterval = [157.321 ns; 167.351 ns] (CI 99.9%), Margin = 5.015 ns (3.09% of Mean)
+Skewness = -0.06, Kurtosis = 1.1, MValue = 2
+-------------------- Histogram --------------------
+[157.479 ns ; 161.262 ns) | @@@
+[161.262 ns ; 165.706 ns) | @@@@@
+---------------------------------------------------
+
+Render.Stubble: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
+Mean = 333.007 ns, StdErr = 2.693 ns (0.81%), N = 7, StdDev = 7.124 ns
+Min = 321.496 ns, Q1 = 329.932 ns, Median = 333.047 ns, Q3 = 336.564 ns, Max = 343.516 ns
+IQR = 6.632 ns, LowerFence = 319.984 ns, UpperFence = 346.512 ns
+ConfidenceInterval = [316.961 ns; 349.053 ns] (CI 99.9%), Margin = 16.046 ns (4.82% of Mean)
+Skewness = -0.09, Kurtosis = 1.75, MValue = 2
+-------------------- Histogram --------------------
+[316.608 ns ; 326.372 ns) | @
+[326.372 ns ; 336.148 ns) | @@@@
+[336.148 ns ; 346.238 ns) | @@
+---------------------------------------------------
+
+Render.DotLiquid: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
+Mean = 432.897 ns, StdErr = 1.987 ns (0.46%), N = 8, StdDev = 5.621 ns
+Min = 424.829 ns, Q1 = 430.079 ns, Median = 433.442 ns, Q3 = 435.969 ns, Max = 441.896 ns
+IQR = 5.889 ns, LowerFence = 421.245 ns, UpperFence = 444.803 ns
+ConfidenceInterval = [422.150 ns; 443.643 ns] (CI 99.9%), Margin = 10.747 ns (2.48% of Mean)
+Skewness = -0.06, Kurtosis = 1.71, MValue = 2
+-------------------- Histogram --------------------
+[421.141 ns ; 429.660 ns) | @@
+[429.660 ns ; 445.584 ns) | @@@@@@
+---------------------------------------------------
+
+Render.SmartFormat: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
+Mean = 576.453 ns, StdErr = 0.301 ns (0.05%), N = 6, StdDev = 0.737 ns
+Min = 575.364 ns, Q1 = 576.030 ns, Median = 576.526 ns, Q3 = 576.929 ns, Max = 577.373 ns
+IQR = 0.899 ns, LowerFence = 574.681 ns, UpperFence = 578.277 ns
+ConfidenceInterval = [574.386 ns; 578.520 ns] (CI 99.9%), Margin = 2.067 ns (0.36% of Mean)
+Skewness = -0.19, Kurtosis = 1.28, MValue = 2
+-------------------- Histogram --------------------
+[574.832 ns ; 577.906 ns) | @@@@@@
+---------------------------------------------------
+
+Render.RazorLight: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
+Mean = 1.523 μs, StdErr = 0.002 μs (0.16%), N = 8, StdDev = 0.007 μs
+Min = 1.517 μs, Q1 = 1.517 μs, Median = 1.521 μs, Q3 = 1.527 μs, Max = 1.537 μs
+IQR = 0.010 μs, LowerFence = 1.503 μs, UpperFence = 1.542 μs
+ConfidenceInterval = [1.510 μs; 1.537 μs] (CI 99.9%), Margin = 0.013 μs (0.88% of Mean)
+Skewness = 0.76, Kurtosis = 2.09, MValue = 2
+-------------------- Histogram --------------------
+[1.513 μs ; 1.542 μs) | @@@@@@@@
+---------------------------------------------------
+
+Render.Scriban: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4; GC = Concurrent Workstation
+Mean = 9.835 μs, StdErr = 0.014 μs (0.14%), N = 7, StdDev = 0.037 μs
+Min = 9.769 μs, Q1 = 9.822 μs, Median = 9.832 μs, Q3 = 9.862 μs, Max = 9.878 μs
+IQR = 0.041 μs, LowerFence = 9.761 μs, UpperFence = 9.923 μs
+ConfidenceInterval = [9.752 μs; 9.919 μs] (CI 99.9%), Margin = 0.084 μs (0.85% of Mean)
+Skewness = -0.48, Kurtosis = 1.85, MValue = 2
+-------------------- Histogram --------------------
+[9.743 μs ; 9.903 μs) | @@@@@@@
+---------------------------------------------------
+
+// * Summary *
+
+BenchmarkDotNet v0.16.0-preview.2, Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)
+Intel Xeon 6975P-C 2.70GHz, 1 CPU, 4 logical and 2 physical cores
+Memory: 15.33 GB Total, 3.54 GB Available
+.NET SDK 11.0.101
+  [Host] : .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+  Quick  : .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v4
+
+Job=Quick  MaxRelativeError=0.05  Arguments=/p:MatrixMode=Benchmark  
+IterationTime=250ms  MaxIterationCount=12  MaxWarmupIterationCount=5  
+MinIterationCount=8  MinWarmupIterationCount=3  
+
+| Method          | Mean        | Error     | StdDev    | Gen0   | Gen1   | Allocated |
+|---------------- |------------:|----------:|----------:|-------:|-------:|----------:|
+| RazorEngineCore |    66.17 ns |  3.253 ns |  1.701 ns | 0.0040 |      - |     352 B |
+| Cottle          |   100.30 ns |  4.663 ns |  3.371 ns | 0.0046 |      - |     400 B |
+| RazorBlade      |   128.67 ns |  4.197 ns |  1.864 ns | 0.0066 |      - |     584 B |
+| Handlebars      |   144.63 ns |  0.690 ns |  0.306 ns |      - |      - |      48 B |
+| Fluid           |   162.34 ns |  5.015 ns |  2.623 ns | 0.0071 |      - |     600 B |
+| Stubble         |   333.01 ns | 16.046 ns |  7.124 ns | 0.0309 |      - |    2656 B |
+| DotLiquid       |   432.90 ns | 10.747 ns |  5.621 ns | 0.0167 |      - |    1496 B |
+| SmartFormat     |   576.45 ns |  2.067 ns |  0.737 ns | 0.0023 |      - |     232 B |
+| RazorLight      | 1,523.34 ns | 13.433 ns |  7.026 ns | 0.0249 |      - |    2344 B |
+| Scriban         | 9,835.24 ns | 83.551 ns | 37.097 ns | 0.3926 | 0.0393 |   33966 B |
+
+// * Hints *
+Outliers
+  Render.RazorBlade: Quick  -> 1 outlier  was  removed, 2 outliers were detected (124.73 ns, 132.18 ns)
+  Render.Handlebars: Quick  -> 1 outlier  was  removed (148.42 ns)
+  Render.Stubble: Quick     -> 2 outliers were removed (367.10 ns, 372.96 ns)
+  Render.SmartFormat: Quick -> 2 outliers were removed (584.15 ns, 586.41 ns)
+  Render.Scriban: Quick     -> 1 outlier  was  removed (10.01 μs)
+
+// * Legends *
+  Mean      : Arithmetic mean of all measurements
+  Error     : Half of 99.9% confidence interval
+  StdDev    : Standard deviation of all measurements
+  Gen0      : GC Generation 0 collects per 1000 operations
+  Gen1      : GC Generation 1 collects per 1000 operations
+  Allocated : Allocated memory per single operation (managed only, inclusive, 1KB = 1024B)
+  1 ns      : 1 Nanosecond (0.000000001 sec)
+
+// * Diagnostic Output - MemoryDiagnoser *
+
+
+// ***** BenchmarkRunner: End *****
+Run time: 00:01:08 (68.12 sec), executed benchmarks: 10
+
+Global total time: 00:02:34 (154.78 sec), executed benchmarks: 20
+// * Artifacts cleanup *
+Artifacts cleanup is finished

@@ -21,11 +21,11 @@ See [workflows/rating.md](../../workflows/rating.md).
 
 | # | Library | Scenarios | Time | Memory | Points | Group wins |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [**ZLinq**](https://matrix.dev-team.org/?category=linq-queries&library=ZLinq) | 17/17 | 1595 | 1689 | 3284 | gold in Advanced, gold in Core, gold in Sequences, gold in Sources, silver in Partitioning |
-| 2 | [**System.Linq**](https://matrix.dev-team.org/?category=linq-queries&library=System.Linq) | 16/17 | 1471 | 1370 | 2841 | gold in Partitioning, silver in Advanced, silver in Core, bronze in Sequences, bronze in Sources |
-| 3 | [**StructLinq**](https://matrix.dev-team.org/?category=linq-queries&library=StructLinq) | 14/17 | 979 | 1244 | 2222 | silver in Sequences, bronze in Core |
-| 4 | [**LinqAF**](https://matrix.dev-team.org/?category=linq-queries&library=LinqAF) | 16/17 | 1059 | 1072 | 2131 | bronze in Advanced, bronze in Partitioning |
-| 5 | [**NetFabric.Hyperlinq**](https://matrix.dev-team.org/?category=linq-queries&library=NetFabric.Hyperlinq) | 12/17 | 923 | 900 | 1823 | silver in Sources |
+| 1 | [**ZLinq**](https://matrix.dev-team.org/?category=linq-queries&library=ZLinq) | 17/17 | 1588 | 1689 | 3278 | gold in Advanced, gold in Core, gold in Sequences, gold in Sources, silver in Partitioning |
+| 2 | [**System.Linq**](https://matrix.dev-team.org/?category=linq-queries&library=System.Linq) | 16/17 | 1469 | 1370 | 2839 | gold in Partitioning, silver in Advanced, silver in Core, bronze in Sequences, bronze in Sources |
+| 3 | [**StructLinq**](https://matrix.dev-team.org/?category=linq-queries&library=StructLinq) | 14/17 | 983 | 1244 | 2227 | silver in Sequences, bronze in Core |
+| 4 | [**LinqAF**](https://matrix.dev-team.org/?category=linq-queries&library=LinqAF) | 16/17 | 1093 | 1072 | 2164 | bronze in Advanced, bronze in Partitioning |
+| 5 | [**NetFabric.Hyperlinq**](https://matrix.dev-team.org/?category=linq-queries&library=NetFabric.Hyperlinq) | 12/17 | 928 | 900 | 1828 | silver in Sources |
 
 
 <details>
@@ -39,115 +39,115 @@ nothing for it. Add the two Points columns over every scenario and you get the
 rating above. The same breakdown appears as a hint on any points value in the
 [application](https://matrix.dev-team.org/?category=linq-queries).
 
-#### 1. ZLinq — 3284 of 3400
+#### 1. ZLinq — 3278 of 3400
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Filter and Count | 7.74 μs | 6.48 μs | 91.5 | 0 B | 0 B | 100 |
-| Project To Array | 3.59 μs | 3.59 μs | 100 | 39.09 KB | 39.09 KB | 100 |
-| Filter, Project, Materialize | 6.25 μs | 5.37 μs | 92.7 | 9.83 KB | 9.83 KB | 100 |
-| Chained Pipeline | 7.6 μs | 6.59 μs | 93.1 | 3.93 KB | 3.93 KB | 100 |
-| List Source | 8.73 μs | 8.61 μs | 99.4 | 13.07 KB | 13.07 KB | 100 |
-| Opaque Source | 26.34 μs | 21.45 μs | 90.3 | 13.1 KB | 13.1 KB | 100 |
-| Span Source | 11.66 μs | 10.34 μs | 94.2 | 13.07 KB | 13.07 KB | 100 |
-| Paged Slice | 220.58 ns | 188.39 ns | 92.5 | 3.93 KB | 3.93 KB | 100 |
-| Any Match | 2.48 μs | 2.48 μs | 99.9 | 0 B | 0 B | 100 |
-| First Match | 1.78 μs | 1.78 μs | 99.8 | 0 B | 0 B | 100 |
-| Flatten Nested Sequences | 19.7 μs | 4.64 μs | 48.5 | 39.09 KB | 39.09 KB | 100 |
-| Distinct Values | 25.9 μs | 24.6 μs | 97.5 | 3.98 KB | 3.96 KB | 99.7 |
-| Zip Pairs | 8.93 μs | 8.93 μs | 100 | 39.09 KB | 39.09 KB | 100 |
-| Aggregate | 2.64 μs | 2.64 μs | 100 | 0 B | 0 B | 100 |
-| Ordered Top N | 30.46 μs | 27.62 μs | 95.2 | 264 B | 208 B | 89.8 |
-| Group and Aggregate | 62.59 μs | 62.59 μs | 100 | 130.59 KB | 130.59 KB | 100 |
-| Join and Project | 52.79 μs | 52.79 μs | 100 | 129.19 KB | 129.19 KB | 100 |
+| Filter and Count | 8.56 μs | 7.94 μs | 96.4 | 0 B | 0 B | 100 |
+| Project To Array | 4.05 μs | 4 μs | 99.3 | 39.09 KB | 39.09 KB | 100 |
+| Filter, Project, Materialize | 6.08 μs | 4.51 μs | 86.1 | 9.83 KB | 9.83 KB | 100 |
+| Chained Pipeline | 9.58 μs | 7.32 μs | 87.4 | 3.93 KB | 3.93 KB | 100 |
+| List Source | 9.94 μs | 9.94 μs | 100 | 13.07 KB | 13.07 KB | 100 |
+| Opaque Source | 25.4 μs | 22.73 μs | 94.6 | 13.1 KB | 13.1 KB | 100 |
+| Span Source | 10.94 μs | 10.94 μs | 100 | 13.07 KB | 13.07 KB | 100 |
+| Paged Slice | 169.5 ns | 158.37 ns | 96.7 | 3.93 KB | 3.93 KB | 100 |
+| Any Match | 2.62 μs | 2.61 μs | 99.9 | 0 B | 0 B | 100 |
+| First Match | 2.14 μs | 2.02 μs | 97.1 | 0 B | 0 B | 100 |
+| Flatten Nested Sequences | 21.58 μs | 4.84 μs | 47.4 | 39.09 KB | 39.09 KB | 100 |
+| Distinct Values | 34.51 μs | 29.86 μs | 93 | 3.98 KB | 3.96 KB | 99.7 |
+| Zip Pairs | 12.71 μs | 12.71 μs | 100 | 39.09 KB | 39.09 KB | 100 |
+| Aggregate | 2.83 μs | 2.77 μs | 98.9 | 0 B | 0 B | 100 |
+| Ordered Top N | 30.26 μs | 25.19 μs | 91.2 | 264 B | 208 B | 89.8 |
+| Group and Aggregate | 75.26 μs | 75.26 μs | 100 | 130.59 KB | 130.59 KB | 100 |
+| Join and Project | 60.23 μs | 60.23 μs | 100 | 129.19 KB | 129.19 KB | 100 |
 
-#### 2. System.Linq — 2841 of 3400
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Filter and Count | 6.48 μs | 6.48 μs | 100 | 48 B | 0 B | 57.7 |
-| Project To Array | 4.18 μs | 3.59 μs | 92.7 | 39.13 KB | 39.09 KB | 99.9 |
-| Filter, Project, Materialize | 5.37 μs | 5.37 μs | 100 | 9.93 KB | 9.83 KB | 99.5 |
-| Chained Pipeline | 9.98 μs | 6.59 μs | 81.3 | 4.14 KB | 3.93 KB | 97.4 |
-| List Source | 8.61 μs | 8.61 μs | 100 | 13.22 KB | 13.07 KB | 99.4 |
-| Opaque Source | 23.89 μs | 21.45 μs | 94.8 | 13.22 KB | 13.1 KB | 99.6 |
-| Span Source | — | 10.34 μs | 0 | — | 13.07 KB | 0 |
-| Paged Slice | 188.39 ns | 188.39 ns | 100 | 4.02 KB | 3.93 KB | 98.8 |
-| Any Match | 2.48 μs | 2.48 μs | 100 | 0 B | 0 B | 100 |
-| First Match | 1.78 μs | 1.78 μs | 100 | 0 B | 0 B | 100 |
-| Flatten Nested Sequences | 4.64 μs | 4.64 μs | 100 | 39.18 KB | 39.09 KB | 99.9 |
-| Distinct Values | 50.95 μs | 24.6 μs | 69.5 | 179.31 KB | 3.96 KB | 14.9 |
-| Zip Pairs | 41.7 μs | 8.93 μs | 46.3 | 39.24 KB | 39.09 KB | 99.8 |
-| Aggregate | 2.64 μs | 2.64 μs | 100 | 0 B | 0 B | 100 |
-| Ordered Top N | 27.62 μs | 27.62 μs | 100 | 78.56 KB | 208 B | 5.369 |
-| Group and Aggregate | 65.94 μs | 62.59 μs | 97.4 | 131.29 KB | 130.59 KB | 99.7 |
-| Join and Project | 66.29 μs | 52.79 μs | 89.2 | 134.83 KB | 129.19 KB | 97.9 |
-
-#### 3. StructLinq — 2222 of 3400
+#### 2. System.Linq — 2839 of 3400
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Filter and Count | 8.16 μs | 6.48 μs | 89.1 | 32 B | 0 B | 65.5 |
-| Project To Array | 9.41 μs | 3.59 μs | 61.8 | 39.09 KB | 39.09 KB | 100 |
-| Filter, Project, Materialize | 26.47 μs | 5.37 μs | 45 | 9.9 KB | 9.83 KB | 99.6 |
-| Chained Pipeline | 7.92 μs | 6.59 μs | 91.2 | 4.03 KB | 3.93 KB | 98.7 |
-| List Source | 12.34 μs | 8.61 μs | 83.5 | 13.1 KB | 13.07 KB | 99.9 |
-| Opaque Source | 23.92 μs | 21.45 μs | 94.7 | 13.13 KB | 13.1 KB | 99.9 |
-| Span Source | — | 10.34 μs | 0 | — | 13.07 KB | 0 |
-| Paged Slice | 543.49 ns | 188.39 ns | 59 | 3.99 KB | 3.93 KB | 99.2 |
-| Any Match | 5.04 μs | 2.48 μs | 70.1 | 32 B | 0 B | 65.5 |
-| First Match | 3.76 μs | 1.78 μs | 68.7 | 32 B | 0 B | 65.5 |
-| Flatten Nested Sequences | 31.89 μs | 4.64 μs | 38.1 | 54.74 KB | 39.09 KB | 84.5 |
-| Distinct Values | 24.6 μs | 24.6 μs | 100 | 3.96 KB | 3.96 KB | 100 |
-| Zip Pairs | 16.45 μs | 8.93 μs | 73.7 | 39.15 KB | 39.09 KB | 99.9 |
-| Aggregate | 4.36 μs | 2.64 μs | 77.8 | 32 B | 0 B | 65.5 |
-| Ordered Top N | 413.96 μs | 27.62 μs | 25.8 | 208 B | 208 B | 100 |
-| Group and Aggregate | — | 62.59 μs | 0 | — | 130.59 KB | 0 |
-| Join and Project | — | 52.79 μs | 0 | — | 129.19 KB | 0 |
+| Filter and Count | 7.94 μs | 7.94 μs | 100 | 48 B | 0 B | 57.7 |
+| Project To Array | 4 μs | 4 μs | 100 | 39.13 KB | 39.09 KB | 99.9 |
+| Filter, Project, Materialize | 4.51 μs | 4.51 μs | 100 | 9.93 KB | 9.83 KB | 99.5 |
+| Chained Pipeline | 11.68 μs | 7.32 μs | 79.2 | 4.14 KB | 3.93 KB | 97.4 |
+| List Source | 10.33 μs | 9.94 μs | 98.1 | 13.22 KB | 13.07 KB | 99.4 |
+| Opaque Source | 22.73 μs | 22.73 μs | 100 | 13.22 KB | 13.1 KB | 99.6 |
+| Span Source | — | 10.94 μs | 0 | — | 13.07 KB | 0 |
+| Paged Slice | 158.37 ns | 158.37 ns | 100 | 4.02 KB | 3.93 KB | 98.8 |
+| Any Match | 2.62 μs | 2.61 μs | 99.8 | 0 B | 0 B | 100 |
+| First Match | 2.16 μs | 2.02 μs | 96.7 | 0 B | 0 B | 100 |
+| Flatten Nested Sequences | 4.84 μs | 4.84 μs | 100 | 39.18 KB | 39.09 KB | 99.9 |
+| Distinct Values | 65.62 μs | 29.86 μs | 67.5 | 179.31 KB | 3.96 KB | 14.9 |
+| Zip Pairs | 57.71 μs | 12.71 μs | 46.9 | 39.24 KB | 39.09 KB | 99.8 |
+| Aggregate | 2.85 μs | 2.77 μs | 98.5 | 0 B | 0 B | 100 |
+| Ordered Top N | 25.19 μs | 25.19 μs | 100 | 78.56 KB | 208 B | 5.369 |
+| Group and Aggregate | 80.65 μs | 75.26 μs | 96.6 | 131.29 KB | 130.59 KB | 99.7 |
+| Join and Project | 81.61 μs | 60.23 μs | 85.9 | 134.83 KB | 129.19 KB | 97.9 |
 
-#### 4. LinqAF — 2131 of 3400
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Filter and Count | 10.72 μs | 6.48 μs | 77.8 | 0 B | 0 B | 100 |
-| Project To Array | 19.54 μs | 3.59 μs | 42.9 | 151.38 KB | 39.09 KB | 50.8 |
-| Filter, Project, Materialize | 6.93 μs | 5.37 μs | 88.1 | 32.27 KB | 9.83 KB | 55.2 |
-| Chained Pipeline | 6.59 μs | 6.59 μs | 100 | 3.93 KB | 3.93 KB | 100 |
-| List Source | 21.57 μs | 8.61 μs | 63.2 | 45.31 KB | 13.07 KB | 53.7 |
-| Opaque Source | 31.22 μs | 21.45 μs | 82.9 | 45.34 KB | 13.1 KB | 53.8 |
-| Span Source | — | 10.34 μs | 0 | — | 13.07 KB | 0 |
-| Paged Slice | 1.93 μs | 188.39 ns | 31.3 | 3.93 KB | 3.93 KB | 100 |
-| Any Match | 2.48 μs | 2.48 μs | 100 | 0 B | 0 B | 100 |
-| First Match | 1.87 μs | 1.78 μs | 97.5 | 0 B | 0 B | 100 |
-| Flatten Nested Sequences | 83.22 μs | 4.64 μs | 23.6 | 151.38 KB | 39.09 KB | 50.8 |
-| Distinct Values | 162.72 μs | 24.6 μs | 38.9 | 246.72 KB | 3.96 KB | 12.7 |
-| Zip Pairs | 23.01 μs | 8.93 μs | 62.3 | 151.38 KB | 39.09 KB | 50.8 |
-| Aggregate | 2.64 μs | 2.64 μs | 100 | 0 B | 0 B | 100 |
-| Ordered Top N | 234.14 μs | 27.62 μs | 34.3 | 257.15 KB | 208 B | 2.968 |
-| Group and Aggregate | 156.56 μs | 62.59 μs | 63.2 | 194.7 KB | 130.59 KB | 81.9 |
-| Join and Project | 184.55 μs | 52.79 μs | 53.5 | 374.57 KB | 129.19 KB | 58.7 |
-
-#### 5. NetFabric.Hyperlinq — 1823 of 3400
+#### 3. StructLinq — 2227 of 3400
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Filter and Count | 10.12 μs | 6.48 μs | 80 | 0 B | 0 B | 100 |
-| Project To Array | 6.8 μs | 3.59 μs | 72.7 | 39.09 KB | 39.09 KB | 100 |
-| Filter, Project, Materialize | 9.04 μs | 5.37 μs | 77.1 | 32.27 KB | 9.83 KB | 55.2 |
-| Chained Pipeline | 10.25 μs | 6.59 μs | 80.2 | 8.3 KB | 3.93 KB | 68.9 |
-| List Source | 15.55 μs | 8.61 μs | 74.4 | 29.48 KB | 13.07 KB | 66.6 |
-| Opaque Source | 21.45 μs | 21.45 μs | 100 | 29.52 KB | 13.1 KB | 66.7 |
-| Span Source | 10.34 μs | 10.34 μs | 100 | 29.48 KB | 13.07 KB | 66.6 |
-| Paged Slice | 699.41 ns | 188.39 ns | 52 | 3.93 KB | 3.93 KB | 100 |
-| Any Match | 3.72 μs | 2.48 μs | 81.6 | 0 B | 0 B | 100 |
-| First Match | 2.12 μs | 1.78 μs | 91.5 | 0 B | 0 B | 100 |
-| Flatten Nested Sequences | 27.49 μs | 4.64 μs | 41.1 | 103.7 KB | 39.09 KB | 61.4 |
-| Distinct Values | 47.32 μs | 24.6 μs | 72.1 | 179.22 KB | 3.96 KB | 14.9 |
-| Zip Pairs | — | 8.93 μs | 0 | — | 39.09 KB | 0 |
-| Aggregate | — | 2.64 μs | 0 | — | 0 B | 0 |
-| Ordered Top N | — | 27.62 μs | 0 | — | 208 B | 0 |
-| Group and Aggregate | — | 62.59 μs | 0 | — | 130.59 KB | 0 |
-| Join and Project | — | 52.79 μs | 0 | — | 129.19 KB | 0 |
+| Filter and Count | 9.72 μs | 7.94 μs | 90.4 | 32 B | 0 B | 65.5 |
+| Project To Array | 8.81 μs | 4 μs | 67.4 | 39.09 KB | 39.09 KB | 100 |
+| Filter, Project, Materialize | 21.5 μs | 4.51 μs | 45.8 | 9.9 KB | 9.83 KB | 99.6 |
+| Chained Pipeline | 9.65 μs | 7.32 μs | 87.1 | 4.03 KB | 3.93 KB | 98.7 |
+| List Source | 13.39 μs | 9.94 μs | 86.2 | 13.1 KB | 13.07 KB | 99.9 |
+| Opaque Source | 24.06 μs | 22.73 μs | 97.2 | 13.13 KB | 13.1 KB | 99.9 |
+| Span Source | — | 10.94 μs | 0 | — | 13.07 KB | 0 |
+| Paged Slice | 529.52 ns | 158.37 ns | 54.8 | 3.99 KB | 3.93 KB | 99.2 |
+| Any Match | 7.29 μs | 2.61 μs | 59.9 | 32 B | 0 B | 65.5 |
+| First Match | 3.98 μs | 2.02 μs | 71.3 | 32 B | 0 B | 65.5 |
+| Flatten Nested Sequences | 32.92 μs | 4.84 μs | 38.4 | 54.74 KB | 39.09 KB | 84.5 |
+| Distinct Values | 29.86 μs | 29.86 μs | 100 | 3.96 KB | 3.96 KB | 100 |
+| Zip Pairs | 20 μs | 12.71 μs | 79.7 | 39.15 KB | 39.09 KB | 99.9 |
+| Aggregate | 5.5 μs | 2.77 μs | 71 | 32 B | 0 B | 65.5 |
+| Ordered Top N | 212.98 μs | 25.19 μs | 34.4 | 208 B | 208 B | 100 |
+| Group and Aggregate | — | 75.26 μs | 0 | — | 130.59 KB | 0 |
+| Join and Project | — | 60.23 μs | 0 | — | 129.19 KB | 0 |
+
+#### 4. LinqAF — 2164 of 3400
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Filter and Count | 8.68 μs | 7.94 μs | 95.7 | 0 B | 0 B | 100 |
+| Project To Array | 20.83 μs | 4 μs | 43.8 | 151.38 KB | 39.09 KB | 50.8 |
+| Filter, Project, Materialize | 6.15 μs | 4.51 μs | 85.6 | 32.27 KB | 9.83 KB | 55.2 |
+| Chained Pipeline | 7.32 μs | 7.32 μs | 100 | 3.93 KB | 3.93 KB | 100 |
+| List Source | 20.76 μs | 9.94 μs | 69.2 | 45.31 KB | 13.07 KB | 53.7 |
+| Opaque Source | 30.36 μs | 22.73 μs | 86.5 | 45.34 KB | 13.1 KB | 53.8 |
+| Span Source | — | 10.94 μs | 0 | — | 13.07 KB | 0 |
+| Paged Slice | 2.07 μs | 158.37 ns | 27.8 | 3.93 KB | 3.93 KB | 100 |
+| Any Match | 2.61 μs | 2.61 μs | 100 | 0 B | 0 B | 100 |
+| First Match | 2.18 μs | 2.02 μs | 96.3 | 0 B | 0 B | 100 |
+| Flatten Nested Sequences | 65.62 μs | 4.84 μs | 27.2 | 151.38 KB | 39.09 KB | 50.8 |
+| Distinct Values | 187 μs | 29.86 μs | 40 | 246.72 KB | 3.96 KB | 12.7 |
+| Zip Pairs | 25.41 μs | 12.71 μs | 70.7 | 151.38 KB | 39.09 KB | 50.8 |
+| Aggregate | 2.77 μs | 2.77 μs | 100 | 0 B | 0 B | 100 |
+| Ordered Top N | 246.71 μs | 25.19 μs | 32 | 257.15 KB | 208 B | 2.968 |
+| Group and Aggregate | 186.76 μs | 75.26 μs | 63.5 | 194.7 KB | 130.59 KB | 81.9 |
+| Join and Project | 201.98 μs | 60.23 μs | 54.6 | 374.57 KB | 129.19 KB | 58.7 |
+
+#### 5. NetFabric.Hyperlinq — 1828 of 3400
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Filter and Count | 11.43 μs | 7.94 μs | 83.4 | 0 B | 0 B | 100 |
+| Project To Array | 7.35 μs | 4 μs | 73.8 | 39.09 KB | 39.09 KB | 100 |
+| Filter, Project, Materialize | 7.22 μs | 4.51 μs | 79 | 32.27 KB | 9.83 KB | 55.2 |
+| Chained Pipeline | 11.05 μs | 7.32 μs | 81.4 | 8.3 KB | 3.93 KB | 68.9 |
+| List Source | 15.61 μs | 9.94 μs | 79.8 | 29.48 KB | 13.07 KB | 66.6 |
+| Opaque Source | 23.14 μs | 22.73 μs | 99.1 | 29.52 KB | 13.1 KB | 66.7 |
+| Span Source | 11.32 μs | 10.94 μs | 98.3 | 29.48 KB | 13.07 KB | 66.6 |
+| Paged Slice | 714.58 ns | 158.37 ns | 47.2 | 3.93 KB | 3.93 KB | 100 |
+| Any Match | 5.21 μs | 2.61 μs | 70.8 | 0 B | 0 B | 100 |
+| First Match | 2.02 μs | 2.02 μs | 100 | 0 B | 0 B | 100 |
+| Flatten Nested Sequences | 26.16 μs | 4.84 μs | 43 | 103.7 KB | 39.09 KB | 61.4 |
+| Distinct Values | 57.16 μs | 29.86 μs | 72.3 | 179.22 KB | 3.96 KB | 14.9 |
+| Zip Pairs | — | 12.71 μs | 0 | — | 39.09 KB | 0 |
+| Aggregate | — | 2.77 μs | 0 | — | 0 B | 0 |
+| Ordered Top N | — | 25.19 μs | 0 | — | 208 B | 0 |
+| Group and Aggregate | — | 75.26 μs | 0 | — | 130.59 KB | 0 |
+| Join and Project | — | 60.23 μs | 0 | — | 129.19 KB | 0 |
 
 </details>
 

@@ -21,13 +21,13 @@ See [workflows/rating.md](../../workflows/rating.md).
 
 | # | Library | Scenarios | Time | Memory | Points | Group wins |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [**Mediator**](https://matrix.dev-team.org/?category=message-dispatch&library=Mediator) | 8/8 | 690 | 747 | 1437 | gold in Notification, gold in Pipeline, silver in Dispatch, silver in Generated, silver in Setup |
-| 2 | [**Immediate.Handlers**](https://matrix.dev-team.org/?category=message-dispatch&library=Immediate.Handlers) | 7/8 | 665 | 648 | 1313 | gold in Dispatch, gold in Generated, gold in Setup, silver in Pipeline |
-| 3 | [**MediatR**](https://matrix.dev-team.org/?category=message-dispatch&library=MediatR) | 7/8 | 399 | 349 | 748 | bronze in Dispatch, bronze in Generated, bronze in Pipeline |
-| 4 | [**Cortex.Mediator**](https://matrix.dev-team.org/?category=message-dispatch&library=Cortex.Mediator) | 7/8 | 363 | 359 | 722 | bronze in Generated, bronze in Notification |
-| 5 | [**WolverineFx**](https://matrix.dev-team.org/?category=message-dispatch&library=WolverineFx) | 6/8 | 159 | 362 | 521 | silver in Notification, bronze in Generated |
-| 6 | [**Mediator.Net**](https://matrix.dev-team.org/?category=message-dispatch&library=Mediator.Net) | 7/8 | 149 | 176 | 325 | bronze in Generated, bronze in Setup |
-| 7 | [**FastMediator**](https://matrix.dev-team.org/?category=message-dispatch&library=FastMediator) | 6/8 | 99 | 80 | 178 | bronze in Generated |
+| 1 | [**Mediator**](https://matrix.dev-team.org/?category=message-dispatch&library=Mediator) | 8/8 | 678 | 747 | 1425 | gold in Notification, gold in Pipeline, silver in Dispatch, silver in Generated, silver in Setup |
+| 2 | [**Immediate.Handlers**](https://matrix.dev-team.org/?category=message-dispatch&library=Immediate.Handlers) | 7/8 | 663 | 648 | 1310 | gold in Dispatch, gold in Generated, gold in Setup, silver in Pipeline |
+| 3 | [**MediatR**](https://matrix.dev-team.org/?category=message-dispatch&library=MediatR) | 7/8 | 377 | 349 | 726 | bronze in Generated, bronze in Pipeline |
+| 4 | [**Cortex.Mediator**](https://matrix.dev-team.org/?category=message-dispatch&library=Cortex.Mediator) | 7/8 | 366 | 359 | 724 | bronze in Dispatch, bronze in Generated, bronze in Notification |
+| 5 | [**WolverineFx**](https://matrix.dev-team.org/?category=message-dispatch&library=WolverineFx) | 6/8 | 176 | 362 | 538 | silver in Notification, bronze in Generated |
+| 6 | [**Mediator.Net**](https://matrix.dev-team.org/?category=message-dispatch&library=Mediator.Net) | 7/8 | 162 | 176 | 338 | bronze in Generated, bronze in Setup |
+| 7 | [**FastMediator**](https://matrix.dev-team.org/?category=message-dispatch&library=FastMediator) | 6/8 | 103 | 80 | 182 | bronze in Generated |
 
 
 <details>
@@ -41,96 +41,96 @@ nothing for it. Add the two Points columns over every scenario and you get the
 rating above. The same breakdown appears as a hint on any points value in the
 [application](https://matrix.dev-team.org/?category=message-dispatch).
 
-#### 1. Mediator — 1437 of 1600
+#### 1. Mediator — 1425 of 1600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Send Command | 64.76 ns | 50.59 ns | 88.6 | 96 B | 96 B | 100 |
-| Send Query | 59.06 ns | 44.9 ns | 87.4 | 96 B | 96 B | 100 |
-| Publish Notification | 28.93 ns | 28.93 ns | 100 | 96 B | 96 B | 100 |
-| Pipeline Behavior | 58.03 ns | 53.82 ns | 96.4 | 96 B | 96 B | 100 |
-| Exception Behavior | 1.88 μs | 1.88 μs | 100 | 392 B | 392 B | 100 |
-| Async Handler | 805.37 ns | 737.18 ns | 95.7 | 414 B | 414 B | 100 |
-| Source Generated Dispatch | 57.01 ns | 44.27 ns | 88.3 | 96 B | 96 B | 100 |
-| Register | 38.64 μs | 4.3 μs | 33.4 | 35.72 KB | 7.89 KB | 47.1 |
+| Send Command | 48.5 ns | 31.35 ns | 80.8 | 96 B | 96 B | 100 |
+| Send Query | 43.86 ns | 31.09 ns | 84.6 | 96 B | 96 B | 100 |
+| Publish Notification | 21.45 ns | 21.45 ns | 100 | 96 B | 96 B | 100 |
+| Pipeline Behavior | 38.78 ns | 35.71 ns | 96.1 | 96 B | 96 B | 100 |
+| Exception Behavior | 1.4 μs | 1.4 μs | 100 | 392 B | 392 B | 100 |
+| Async Handler | 756.4 ns | 756.4 ns | 100 | 413 B | 413 B | 100 |
+| Source Generated Dispatch | 40.03 ns | 30.59 ns | 87.7 | 96 B | 96 B | 100 |
+| Register | 40.49 μs | 3.31 μs | 28.6 | 35.71 KB | 7.89 KB | 47.1 |
 
-#### 2. Immediate.Handlers — 1313 of 1600
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Send Command | 50.59 ns | 50.59 ns | 100 | 96 B | 96 B | 100 |
-| Send Query | 44.9 ns | 44.9 ns | 100 | 96 B | 96 B | 100 |
-| Publish Notification | — | 28.93 ns | 0 | — | 96 B | 0 |
-| Pipeline Behavior | 53.82 ns | 53.82 ns | 100 | 96 B | 96 B | 100 |
-| Exception Behavior | 4.1 μs | 1.88 μs | 67.7 | 1.25 KB | 392 B | 56.5 |
-| Async Handler | 780.96 ns | 737.18 ns | 97.2 | 500 B | 414 B | 91.4 |
-| Source Generated Dispatch | 44.27 ns | 44.27 ns | 100 | 96 B | 96 B | 100 |
-| Register | 4.3 μs | 4.3 μs | 100 | 7.89 KB | 7.89 KB | 100 |
-
-#### 3. MediatR — 748 of 1600
+#### 2. Immediate.Handlers — 1310 of 1600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Send Command | 157.71 ns | 50.59 ns | 57 | 392 B | 96 B | 53.7 |
-| Send Query | 155.85 ns | 44.9 ns | 54.1 | 464 B | 96 B | 49.6 |
-| Publish Notification | 445.89 ns | 28.93 ns | 25.9 | 1.28 KB | 96 B | 30 |
-| Pipeline Behavior | 159.6 ns | 53.82 ns | 58.4 | 464 B | 96 B | 49.6 |
-| Exception Behavior | 2.06 μs | 1.88 μs | 95.5 | 928 B | 392 B | 66.1 |
-| Async Handler | 737.18 ns | 737.18 ns | 100 | 520 B | 414 B | 89.7 |
-| Source Generated Dispatch | — | 44.27 ns | 0 | — | 96 B | 0 |
-| Register | 609.28 μs | 4.3 μs | 8.401 | 719.99 KB | 7.89 KB | 10.5 |
+| Send Command | 31.35 ns | 31.35 ns | 100 | 96 B | 96 B | 100 |
+| Send Query | 31.09 ns | 31.09 ns | 100 | 96 B | 96 B | 100 |
+| Publish Notification | — | 21.45 ns | 0 | — | 96 B | 0 |
+| Pipeline Behavior | 35.71 ns | 35.71 ns | 100 | 96 B | 96 B | 100 |
+| Exception Behavior | 3.01 μs | 1.4 μs | 68.2 | 1.25 KB | 392 B | 56.5 |
+| Async Handler | 849.7 ns | 756.4 ns | 94.4 | 501 B | 413 B | 91.2 |
+| Source Generated Dispatch | 30.59 ns | 30.59 ns | 100 | 96 B | 96 B | 100 |
+| Register | 3.31 μs | 3.31 μs | 100 | 7.89 KB | 7.89 KB | 100 |
 
-#### 4. Cortex.Mediator — 722 of 1600
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Send Command | 88.41 ns | 50.59 ns | 76 | 96 B | 96 B | 100 |
-| Send Query | 262.28 ns | 44.9 ns | 41.8 | 832 B | 96 B | 37.4 |
-| Publish Notification | 201.72 ns | 28.93 ns | 38.4 | 512 B | 96 B | 47.3 |
-| Pipeline Behavior | 253.45 ns | 53.82 ns | 46.4 | 832 B | 96 B | 37.4 |
-| Exception Behavior | 2.61 μs | 1.88 μs | 85 | 1.17 KB | 392 B | 58.3 |
-| Async Handler | 1.54 μs | 737.18 ns | 69.2 | 1.06 KB | 414 B | 62.8 |
-| Source Generated Dispatch | — | 44.27 ns | 0 | — | 96 B | 0 |
-| Register | 1.12 ms | 4.3 μs | 6.209 | 332.24 KB | 7.89 KB | 15.4 |
-
-#### 5. WolverineFx — 521 of 1600
+#### 3. MediatR — 726 of 1600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Send Command | 500.67 ns | 50.59 ns | 32.1 | 120 B | 96 B | 91.3 |
-| Send Query | 835.52 ns | 44.9 ns | 23.4 | 312 B | 96 B | 59.8 |
-| Publish Notification | 545.86 ns | 28.93 ns | 23.4 | 168 B | 96 B | 79.1 |
-| Pipeline Behavior | 830.44 ns | 53.82 ns | 25.7 | 312 B | 96 B | 59.8 |
-| Exception Behavior | — | 1.88 μs | 0 | — | 392 B | 0 |
-| Async Handler | 2.68 μs | 737.18 ns | 52.5 | 946 B | 414 B | 67.2 |
-| Source Generated Dispatch | — | 44.27 ns | 0 | — | 96 B | 0 |
-| Register | 12.71 ms | 4.3 μs | 1.839 | 2.85 MB | 7.89 KB | 5.212 |
+| Send Command | 124.68 ns | 31.35 ns | 50.7 | 392 B | 96 B | 53.7 |
+| Send Query | 122.7 ns | 31.09 ns | 50.9 | 464 B | 96 B | 49.6 |
+| Publish Notification | 349.42 ns | 21.45 ns | 25.3 | 1.28 KB | 96 B | 30 |
+| Pipeline Behavior | 124.15 ns | 35.71 ns | 54.2 | 464 B | 96 B | 49.6 |
+| Exception Behavior | 1.6 μs | 1.4 μs | 93.4 | 928 B | 392 B | 66.1 |
+| Async Handler | 859.38 ns | 756.4 ns | 93.8 | 519 B | 413 B | 89.7 |
+| Source Generated Dispatch | — | 30.59 ns | 0 | — | 96 B | 0 |
+| Register | 435.35 μs | 3.31 μs | 8.716 | 716.81 KB | 7.89 KB | 10.5 |
 
-#### 6. Mediator.Net — 325 of 1600
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Send Command | 1.94 μs | 50.59 ns | 16.3 | 1.88 KB | 96 B | 24.8 |
-| Send Query | 1.97 μs | 44.9 ns | 15.3 | 2.07 KB | 96 B | 23.7 |
-| Publish Notification | 2.84 μs | 28.93 ns | 10.3 | 2.36 KB | 96 B | 22.2 |
-| Pipeline Behavior | 1.95 μs | 53.82 ns | 16.8 | 2.07 KB | 96 B | 23.7 |
-| Exception Behavior | 17.34 μs | 1.88 μs | 32.9 | 6.14 KB | 392 B | 25.7 |
-| Async Handler | 5.06 μs | 737.18 ns | 38.2 | 2.66 KB | 414 B | 40 |
-| Source Generated Dispatch | — | 44.27 ns | 0 | — | 96 B | 0 |
-| Register | 115.23 μs | 4.3 μs | 19.3 | 304.67 KB | 7.89 KB | 16.1 |
-
-#### 7. FastMediator — 178 of 1600
+#### 4. Cortex.Mediator — 724 of 1600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Send Command | 7.5 μs | 50.59 ns | 8.292 | 8.59 KB | 96 B | 11.7 |
-| Send Query | 7.7 μs | 44.9 ns | 7.72 | 8.57 KB | 96 B | 11.7 |
-| Publish Notification | — | 28.93 ns | 0 | — | 96 B | 0 |
-| Pipeline Behavior | 7.65 μs | 53.82 ns | 8.467 | 8.83 KB | 96 B | 11.5 |
-| Exception Behavior | 10.08 μs | 1.88 μs | 43.2 | 9.12 KB | 392 B | 21.1 |
-| Async Handler | 7.93 μs | 737.18 ns | 30.5 | 9.48 KB | 414 B | 21.2 |
-| Source Generated Dispatch | — | 44.27 ns | 0 | — | 96 B | 0 |
-| Register | 222.66 ms | 4.3 μs | 0.439 | 12.4 MB | 7.89 KB | 2.496 |
+| Send Command | 56.75 ns | 31.35 ns | 74.8 | 96 B | 96 B | 100 |
+| Send Query | 209.77 ns | 31.09 ns | 39 | 832 B | 96 B | 37.4 |
+| Publish Notification | 159.99 ns | 21.45 ns | 37.3 | 512 B | 96 B | 47.3 |
+| Pipeline Behavior | 220.94 ns | 35.71 ns | 40.7 | 832 B | 96 B | 37.4 |
+| Exception Behavior | 1.9 μs | 1.4 μs | 86 | 1.17 KB | 392 B | 58.3 |
+| Async Handler | 1.15 μs | 756.4 ns | 81 | 1.06 KB | 413 B | 62.7 |
+| Source Generated Dispatch | — | 30.59 ns | 0 | — | 96 B | 0 |
+| Register | 738.01 μs | 3.31 μs | 6.695 | 331.2 KB | 7.89 KB | 15.5 |
+
+#### 5. WolverineFx — 538 of 1600
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Send Command | 345.51 ns | 31.35 ns | 30.6 | 120 B | 96 B | 91.3 |
+| Send Query | 449.26 ns | 31.09 ns | 26.7 | 312 B | 96 B | 59.8 |
+| Publish Notification | 366.53 ns | 21.45 ns | 24.7 | 168 B | 96 B | 79.1 |
+| Pipeline Behavior | 449.27 ns | 35.71 ns | 28.6 | 312 B | 96 B | 59.8 |
+| Exception Behavior | — | 1.4 μs | 0 | — | 392 B | 0 |
+| Async Handler | 1.87 μs | 756.4 ns | 63.6 | 948 B | 413 B | 67.1 |
+| Source Generated Dispatch | — | 30.59 ns | 0 | — | 96 B | 0 |
+| Register | 10.25 ms | 3.31 μs | 1.796 | 2.85 MB | 7.89 KB | 5.205 |
+
+#### 6. Mediator.Net — 338 of 1600
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Send Command | 1.14 μs | 31.35 ns | 16.8 | 1.88 KB | 96 B | 24.8 |
+| Send Query | 1.17 μs | 31.09 ns | 16.6 | 2.07 KB | 96 B | 23.7 |
+| Publish Notification | 1.9 μs | 21.45 ns | 10.9 | 2.36 KB | 96 B | 22.2 |
+| Pipeline Behavior | 1.18 μs | 35.71 ns | 17.6 | 2.07 KB | 96 B | 23.7 |
+| Exception Behavior | 13.09 μs | 1.4 μs | 32.7 | 6.14 KB | 392 B | 25.7 |
+| Async Handler | 3.15 μs | 756.4 ns | 49 | 2.67 KB | 413 B | 39.8 |
+| Source Generated Dispatch | — | 30.59 ns | 0 | — | 96 B | 0 |
+| Register | 103.13 μs | 3.31 μs | 17.9 | 303.41 KB | 7.89 KB | 16.1 |
+
+#### 7. FastMediator — 182 of 1600
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Send Command | 5.44 μs | 31.35 ns | 7.708 | 8.62 KB | 96 B | 11.6 |
+| Send Query | 5.37 μs | 31.09 ns | 7.727 | 8.59 KB | 96 B | 11.7 |
+| Publish Notification | — | 21.45 ns | 0 | — | 96 B | 0 |
+| Pipeline Behavior | 5.53 μs | 35.71 ns | 8.149 | 8.85 KB | 96 B | 11.5 |
+| Exception Behavior | 7.59 μs | 1.4 μs | 43 | 9.13 KB | 392 B | 21.1 |
+| Async Handler | 5.89 μs | 756.4 ns | 35.9 | 9.5 KB | 413 B | 21.2 |
+| Source Generated Dispatch | — | 30.59 ns | 0 | — | 96 B | 0 |
+| Register | 197.52 ms | 3.31 μs | 0.409 | 12.4 MB | 7.89 KB | 2.496 |
 
 </details>
 
