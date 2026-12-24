@@ -80,7 +80,8 @@ follows [add-library.md](add-library.md), not this document.
 - **JSON Serialization**: `SpanJson` remains unimplemented. Binary formats stay
   out of this category by design. `BenchmarkResult.PayloadSizeBytes` is
   recorded per result in `reports/<ReportDirectory>/benchmarks.json`, but it
-  does not participate in charts or ratings yet.
+  does not participate in charts or ratings: by decision, payload size is
+  informational only and never enters the rating.
 - **CSV Processing**: the in-memory source of `Async Read` does not model
   external I/O scheduling, so the scenario measures the cost of the
   asynchronous path itself. It is recorded as a caveat on the scenario; both it
@@ -207,8 +208,8 @@ Before starting any category, answer these questions explicitly:
 
 ## Next action
 
-The payload-size question for Binary Serialization is still open: decide how
-`PayloadSizeBytes` participates in charts and ratings. Adding libraries to the
+The payload-size question is decided: `PayloadSizeBytes` is recorded per
+result but never participates in charts or ratings. Adding libraries to the
 thinnest implemented categories — CSV Processing, JSON Serialization,
 Validation, Object Mapping and PDF Processing — is a smaller independent
 improvement that can happen in parallel.
