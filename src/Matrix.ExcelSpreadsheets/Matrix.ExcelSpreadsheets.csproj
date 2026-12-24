@@ -1,0 +1,82 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net11.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <OutputType>Exe</OutputType>
+        <MatrixMode Condition="'$(MatrixMode)' == ''">Validation</MatrixMode>
+        <DefineConstants Condition="'$(MatrixMode)' == 'Validation'">$(DefineConstants);MATRIX_VALIDATION</DefineConstants>
+        <DefineConstants Condition="'$(MatrixMode)' == 'Benchmark'">$(DefineConstants);MATRIX_BENCHMARK</DefineConstants>
+        <OutputPath>bin\$(MatrixMode)\$(Configuration)\</OutputPath>
+        <IntermediateOutputPath>obj\$(MatrixMode)\$(Configuration)\</IntermediateOutputPath>
+        <MatrixModuleId>excel-spreadsheets</MatrixModuleId>
+        <MatrixModuleName>Excel Spreadsheets</MatrixModuleName>
+        <MatrixRunConfigurationPrefix>Excel</MatrixRunConfigurationPrefix>
+        <MatrixReportDirectory>ExcelSpreadsheets</MatrixReportDirectory>
+        <MatrixLibraryCatalogNamespace>Matrix.ExcelSpreadsheets.Infrastructure</MatrixLibraryCatalogNamespace>
+        <AcceptNPOIOSMFLicense>true</AcceptNPOIOSMFLicense>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\Matrix\Matrix.csproj"/>
+        <PackageReference Include="BenchmarkDotNet" Version="0.16.0-preview.2"/>
+        <PackageReference Include="ClosedXML" Version="0.105.1">
+            <MatrixLibraryId>ClosedXML</MatrixLibraryId>
+            <MatrixLibraryName>ClosedXML</MatrixLibraryName>
+            <MatrixCodeName>ClosedXml</MatrixCodeName>
+            <MatrixDescription>A friendly wrapper around the Open XML SDK that exposes workbooks, worksheets and cells as an editable object model.</MatrixDescription>
+            <MatrixDocumentationUrl>https://docs.closedxml.io</MatrixDocumentationUrl>
+            <MatrixRepositoryUrl>https://github.com/ClosedXML/ClosedXML</MatrixRepositoryUrl>
+            <MatrixLogo>logos/closedxml.svg</MatrixLogo>
+        </PackageReference>
+        <PackageReference Include="DocumentFormat.OpenXml" Version="3.5.1">
+            <MatrixLibraryId>DocumentFormat.OpenXml</MatrixLibraryId>
+            <MatrixLibraryName>DocumentFormat.OpenXml</MatrixLibraryName>
+            <MatrixCodeName>OpenXml</MatrixCodeName>
+            <MatrixDescription>The Open XML SDK maintained by Microsoft, exposing workbook parts, worksheets and cells as strongly typed elements and a streaming writer.</MatrixDescription>
+            <MatrixDocumentationUrl>https://learn.microsoft.com/office/open-xml/open-xml-sdk</MatrixDocumentationUrl>
+            <MatrixRepositoryUrl>https://github.com/dotnet/Open-XML-SDK</MatrixRepositoryUrl>
+            <MatrixLogo>logos/open-xml.svg</MatrixLogo>
+        </PackageReference>
+        <PackageReference Include="MiniExcel" Version="2.0.1">
+            <MatrixLibraryId>MiniExcel</MatrixLibraryId>
+            <MatrixLibraryName>MiniExcel</MatrixLibraryName>
+            <MatrixCodeName>MiniExcel</MatrixCodeName>
+            <MatrixDescription>A lightweight, streaming-first reader and writer that maps rows to typed objects with a small memory footprint.</MatrixDescription>
+            <MatrixDocumentationUrl>https://github.com/mini-software/MiniExcel</MatrixDocumentationUrl>
+            <MatrixRepositoryUrl>https://github.com/mini-software/MiniExcel</MatrixRepositoryUrl>
+            <MatrixLogo>logos/mini-excel.svg</MatrixLogo>
+        </PackageReference>
+        <PackageReference Include="NPOI" Version="2.8.2">
+            <MatrixLibraryId>NPOI</MatrixLibraryId>
+            <MatrixLibraryName>NPOI</MatrixLibraryName>
+            <MatrixCodeName>Npoi</MatrixCodeName>
+            <MatrixDescription>A .NET port of the Apache POI project that reads and writes XLS and XLSX workbooks through a spreadsheet object model, with a streaming workbook writer.</MatrixDescription>
+            <MatrixDocumentationUrl>https://github.com/nissl-lab/npoi</MatrixDocumentationUrl>
+            <MatrixRepositoryUrl>https://github.com/nissl-lab/npoi</MatrixRepositoryUrl>
+            <MatrixLogo>logos/npoi.svg</MatrixLogo>
+        </PackageReference>
+        <PackageReference Include="Sylvan.Data.Excel" Version="0.5.8">
+            <MatrixLibraryId>Sylvan.Data.Excel</MatrixLibraryId>
+            <MatrixLibraryName>Sylvan.Data.Excel</MatrixLibraryName>
+            <MatrixCodeName>SylvanDataExcel</MatrixCodeName>
+            <MatrixDescription>A fast, forward-only DbDataReader-style reader for XLS, XLSX and XLSB worksheets.</MatrixDescription>
+            <MatrixDocumentationUrl>https://github.com/MarkPflug/Sylvan.Data.Excel</MatrixDocumentationUrl>
+            <MatrixRepositoryUrl>https://github.com/MarkPflug/Sylvan.Data.Excel</MatrixRepositoryUrl>
+            <MatrixLogo>logos/sylvan-data-excel.svg</MatrixLogo>
+        </PackageReference>
+        <PackageReference Include="ExcelDataReader" Version="3.9.0">
+            <MatrixLibraryId>ExcelDataReader</MatrixLibraryId>
+            <MatrixLibraryName>ExcelDataReader</MatrixLibraryName>
+            <MatrixCodeName>ExcelDataReader</MatrixCodeName>
+            <MatrixDescription>A forward-only, IDataReader-style reader for XLS, XLSX, XLSB and CSV files.</MatrixDescription>
+            <MatrixDocumentationUrl>https://github.com/ExcelDataReader/ExcelDataReader</MatrixDocumentationUrl>
+            <MatrixRepositoryUrl>https://github.com/ExcelDataReader/ExcelDataReader</MatrixRepositoryUrl>
+            <MatrixLogo>logos/excel-data-reader.svg</MatrixLogo>
+        </PackageReference>
+    </ItemGroup>
+
+    <Import Project="..\Matrix\Matrix.Module.targets"/>
+
+</Project>
