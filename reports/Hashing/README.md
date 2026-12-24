@@ -128,7 +128,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 <table>
 <tr>
 <td width="64"><img src="../../metadata/Hashing/logos/blake3.svg" width="48" height="48" alt="Blake3 logo"></td>
-<td><strong><a href="https://github.com/xoofx/Blake3.NET">Blake3</a></strong> 3.0.4<br>A managed BLAKE3 implementation offering one-shot hashing and an incremental hasher.</td>
+<td><strong><a href="https://github.com/xoofx/Blake3.NET">Blake3</a></strong> 3.1.0<br>A managed BLAKE3 implementation offering one-shot hashing and an incremental hasher.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=hashing&amp;library=Blake3">Compare →</a></td>
 </tr>
 <tr>

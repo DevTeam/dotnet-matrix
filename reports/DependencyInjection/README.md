@@ -515,7 +515,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/DependencyInjection/logos/lamar.png" width="48" height="48" alt="Lamar logo"></td>
-<td><strong><a href="https://jasperfx.github.io/lamar/">Lamar</a></strong> 16.0.0<br>The successor to StructureMap, built around runtime code generation.</td>
+<td><strong><a href="https://jasperfx.github.io/lamar/">Lamar</a></strong> 17.0.0<br>The successor to StructureMap, built around runtime code generation.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=dependency-injection&amp;library=Lamar">Compare →</a></td>
 </tr>
 <tr>
@@ -550,7 +550,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/DependencyInjection/logos/simple-injector.svg" width="48" height="48" alt="Simple Injector logo"></td>
-<td><strong><a href="https://docs.simpleinjector.org/">Simple Injector</a></strong> 5.6.0<br>A fast, opinionated dependency injection library that promotes explicit configuration and maintainable application design.</td>
+<td><strong><a href="https://docs.simpleinjector.org/">Simple Injector</a></strong> 5.7.0<br>A fast, opinionated dependency injection library that promotes explicit configuration and maintainable application design.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=dependency-injection&amp;library=SimpleInjector">Compare →</a></td>
 </tr>
 <tr>

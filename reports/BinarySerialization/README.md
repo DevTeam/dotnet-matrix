@@ -189,7 +189,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/BinarySerialization/logos/message-pack.svg" width="48" height="48" alt="MessagePack logo"></td>
-<td><strong><a href="https://github.com/MessagePack-CSharp/MessagePack-CSharp">MessagePack</a></strong> 4.1.1<br>A compact binary serializer with attribute-driven contracts, contractless mode, and LZ4 compression support.</td>
+<td><strong><a href="https://github.com/MessagePack-CSharp/MessagePack-CSharp">MessagePack</a></strong> 4.1.2<br>A compact binary serializer with attribute-driven contracts, contractless mode, and LZ4 compression support.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=binary-serialization&amp;library=MessagePack">Compare →</a></td>
 </tr>
 <tr>

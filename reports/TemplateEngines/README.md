@@ -195,7 +195,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/TemplateEngines/logos/scriban.svg" width="48" height="48" alt="Scriban logo"></td>
-<td><strong><a href="https://github.com/scriban/scriban">Scriban</a></strong> 7.6.2<br>A fast Liquid and Handlebars flavoured engine with an optional scripting mode and reusable parsed templates.</td>
+<td><strong><a href="https://github.com/scriban/scriban">Scriban</a></strong> 7.7.0<br>A fast Liquid and Handlebars flavoured engine with an optional scripting mode and reusable parsed templates.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=template-engines&amp;library=Scriban">Compare →</a></td>
 </tr>
 <tr>

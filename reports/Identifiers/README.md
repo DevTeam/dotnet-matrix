@@ -263,7 +263,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/Identifiers/logos/ulid.svg" width="48" height="48" alt="Ulid logo"></td>
-<td><strong><a href="https://github.com/Cysharp/Ulid">Ulid</a></strong> 1.4.1<br>A fast, allocation-conscious Cysharp implementation of Universally Unique Lexicographically Sortable Identifiers.</td>
+<td><strong><a href="https://github.com/Cysharp/Ulid">Ulid</a></strong> 2.0.1<br>A fast, allocation-conscious Cysharp implementation of Universally Unique Lexicographically Sortable Identifiers.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=identifiers&amp;library=Ulid">Compare →</a></td>
 </tr>
 <tr>
