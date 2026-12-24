@@ -1,0 +1,65 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net11.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <OutputType>Exe</OutputType>
+        <MatrixMode Condition="'$(MatrixMode)' == ''">Validation</MatrixMode>
+        <DefineConstants Condition="'$(MatrixMode)' == 'Validation'">$(DefineConstants);MATRIX_VALIDATION</DefineConstants>
+        <DefineConstants Condition="'$(MatrixMode)' == 'Benchmark'">$(DefineConstants);MATRIX_BENCHMARK</DefineConstants>
+        <OutputPath>bin\$(MatrixMode)\$(Configuration)\</OutputPath>
+        <IntermediateOutputPath>obj\$(MatrixMode)\$(Configuration)\</IntermediateOutputPath>
+        <MatrixModuleId>expression-evaluation</MatrixModuleId>
+        <MatrixModuleName>Expression Evaluation</MatrixModuleName>
+        <MatrixRunConfigurationPrefix>Expression</MatrixRunConfigurationPrefix>
+        <MatrixReportDirectory>ExpressionEvaluation</MatrixReportDirectory>
+        <MatrixLibraryCatalogNamespace>Matrix.ExpressionEvaluation.Infrastructure</MatrixLibraryCatalogNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\Matrix\Matrix.csproj"/>
+        <PackageReference Include="BenchmarkDotNet" Version="0.16.0-preview.2"/>
+        <PackageReference Include="NCalc" Version="7.7.0">
+            <MatrixLibraryId>NCalc</MatrixLibraryId>
+            <MatrixLibraryName>NCalc</MatrixLibraryName>
+            <MatrixCodeName>NCalc</MatrixCodeName>
+            <MatrixDescription>A mathematical expression evaluator with its own parser, functions, parameters and lambda support.</MatrixDescription>
+            <MatrixDocumentationUrl>https://ncalc.github.io/ncalc/</MatrixDocumentationUrl>
+            <MatrixRepositoryUrl>https://github.com/ncalc/ncalc</MatrixRepositoryUrl>
+            <MatrixLogo>logos/ncalc.svg</MatrixLogo>
+        </PackageReference>
+        <!-- Official NCalc extension from the same project and version: compiles an expression into a delegate. -->
+        <PackageReference Include="NCalc.LambdaCompilation" Version="7.7.0"/>
+        <PackageReference Include="DynamicExpresso.Core" Version="2.19.6">
+            <MatrixLibraryId>DynamicExpresso.Core</MatrixLibraryId>
+            <MatrixLibraryName>DynamicExpresso</MatrixLibraryName>
+            <MatrixCodeName>DynamicExpresso</MatrixCodeName>
+            <MatrixDescription>A C# expression parser and interpreter that converts expressions into delegates with a configurable type system.</MatrixDescription>
+            <MatrixDocumentationUrl>https://github.com/davideicardi/DynamicExpresso</MatrixDocumentationUrl>
+            <MatrixRepositoryUrl>https://github.com/davideicardi/DynamicExpresso</MatrixRepositoryUrl>
+            <MatrixLogo>logos/dynamic-expresso.svg</MatrixLogo>
+        </PackageReference>
+        <PackageReference Include="Jace" Version="1.0.0">
+            <MatrixLibraryId>Jace</MatrixLibraryId>
+            <MatrixLibraryName>Jace</MatrixLibraryName>
+            <MatrixCodeName>Jace</MatrixCodeName>
+            <MatrixDescription>A lightweight expression calculator that parses and evaluates numeric expressions with variables and custom functions.</MatrixDescription>
+            <MatrixDocumentationUrl>https://github.com/pieterderycke/Jace</MatrixDocumentationUrl>
+            <MatrixRepositoryUrl>https://github.com/pieterderycke/Jace</MatrixRepositoryUrl>
+            <MatrixLogo>logos/jace.svg</MatrixLogo>
+        </PackageReference>
+        <PackageReference Include="Flee" Version="2.0.0">
+            <MatrixLibraryId>Flee</MatrixLibraryId>
+            <MatrixLibraryName>Flee</MatrixLibraryName>
+            <MatrixCodeName>Flee</MatrixCodeName>
+            <MatrixDescription>A fast expression evaluator that compiles expressions into IL through its own parser and dynamic type system.</MatrixDescription>
+            <MatrixDocumentationUrl>https://github.com/mparlak/Flee</MatrixDocumentationUrl>
+            <MatrixRepositoryUrl>https://github.com/mparlak/Flee</MatrixRepositoryUrl>
+            <MatrixLogo>logos/flee.svg</MatrixLogo>
+        </PackageReference>
+    </ItemGroup>
+
+    <Import Project="..\Matrix\Matrix.Module.targets"/>
+
+</Project>
