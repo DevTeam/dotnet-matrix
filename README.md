@@ -26,9 +26,9 @@
 
 <table align="center">
 <tr>
-<td width="180" align="center"><strong>17</strong><br><sub>CATEGORIES</sub></td>
-<td width="180" align="center"><strong>131</strong><br><sub>LIBRARIES</sub></td>
-<td width="180" align="center"><strong>164</strong><br><sub>SCENARIOS</sub></td>
+<td width="180" align="center"><strong>19</strong><br><sub>CATEGORIES</sub></td>
+<td width="180" align="center"><strong>141</strong><br><sub>LIBRARIES</sub></td>
+<td width="180" align="center"><strong>177</strong><br><sub>SCENARIOS</sub></td>
 </tr>
 </table>
 
@@ -42,6 +42,8 @@
 | [**Compression Codecs**](#compression-codecs) | [ZstdNet](https://matrix.dev-team.org/?category=compression-codecs&library=ZstdNet) | 7 | 6 | [Every scenario →](reports/CompressionCodecs/README.md) |
 | [**CSV Processing**](#csv-processing) | [Sep](https://matrix.dev-team.org/?category=csv-processing&library=Sep) | 6 | 10 | [Every scenario →](reports/CsvProcessing/README.md) |
 | [**Dependency Injection**](#dependency-injection) | [Pure.DI](https://matrix.dev-team.org/?category=dependency-injection&library=Pure.DI) | 22 | 15 | [Every scenario →](reports/DependencyInjection/README.md) |
+| [**Excel Spreadsheets**](#excel-spreadsheets) | [Sylvan.Data.Excel](https://matrix.dev-team.org/?category=excel-spreadsheets&library=Sylvan.Data.Excel) | 6 | 7 | [Every scenario →](reports/ExcelSpreadsheets/README.md) |
+| [**Expression Evaluation**](#expression-evaluation) | [NCalc](https://matrix.dev-team.org/?category=expression-evaluation&library=NCalc) | 4 | 6 | [Every scenario →](reports/ExpressionEvaluation/README.md) |
 | [**Hashing**](#hashing) | [System.IO.Hashing](https://matrix.dev-team.org/?category=hashing&library=System.IO.Hashing) | 8 | 9 | [Every scenario →](reports/Hashing/README.md) |
 | [**Identifiers**](#identifiers) | [Ulid](https://matrix.dev-team.org/?category=identifiers&library=Ulid) | 11 | 8 | [Every scenario →](reports/Identifiers/README.md) |
 | [**JSON Serialization**](#json-serialization) | [SpanJson](https://matrix.dev-team.org/?category=json-serialization&library=SpanJson) | 4 | 14 | [Every scenario →](reports/JsonSerialization/README.md) |
@@ -49,7 +51,7 @@
 | [**Logging**](#logging) | [ZLogger](https://matrix.dev-team.org/?category=logging&library=ZLogger) | 7 | 9 | [Every scenario →](reports/Logging/README.md) |
 | [**Message Dispatch**](#message-dispatch) | [Mediator](https://matrix.dev-team.org/?category=message-dispatch&library=Mediator) | 7 | 8 | [Every scenario →](reports/MessageDispatch/README.md) |
 | [**Object Mapping**](#object-mapping) | [Mapperly](https://matrix.dev-team.org/?category=object-mapping&library=Mapperly) | 4 | 10 | [Every scenario →](reports/ObjectMapping/README.md) |
-| [**PDF Processing**](#pdf-processing) | [PDFsharp](https://matrix.dev-team.org/?category=pdf-processing&library=PDFsharp) | 4 | 6 | [Every scenario →](reports/PdfProcessing/README.md) |
+| [**PDF Processing**](#pdf-processing) | [PdfPig](https://matrix.dev-team.org/?category=pdf-processing&library=PdfPig) | 4 | 6 | [Every scenario →](reports/PdfProcessing/README.md) |
 | [**Template Engines**](#template-engines) | [Handlebars.Net](https://matrix.dev-team.org/?category=template-engines&library=Handlebars.Net) | 11 | 3 | [Every scenario →](reports/TemplateEngines/README.md) |
 | [**Validation**](#validation) | [ValidationModules](https://matrix.dev-team.org/?category=validation&library=ValidationModules) | 6 | 10 | [Every scenario →](reports/Validation/README.md) |
 | [**ZIP Archives**](#zip-archives) | [System.IO.Compression](https://matrix.dev-team.org/?category=zip-archives&library=System.IO.Compression) | 4 | 13 | [Every scenario →](reports/ZipArchives/README.md) |
@@ -129,6 +131,28 @@ The README is a generated snapshot of the reports committed to this repository.
 [![Dependency Injection rating](reports/DependencyInjection/charts/rating.png)](https://matrix.dev-team.org/?category=dependency-injection)
 
 <p><a href="reports/DependencyInjection/README.md"><strong>Full report →</strong></a> every scenario's measurements, the rating breakdown, every compared library and every benchmark chart.</p>
+
+
+## [Excel Spreadsheets](https://matrix.dev-team.org/?category=excel-spreadsheets)
+
+<blockquote>
+<strong><a href="https://matrix.dev-team.org/?category=excel-spreadsheets&amp;library=Sylvan.Data.Excel">Sylvan.Data.Excel</a></strong> leads the current rating · 6 libraries · 7 scenarios
+</blockquote>
+
+[![Excel Spreadsheets rating](reports/ExcelSpreadsheets/charts/rating.png)](https://matrix.dev-team.org/?category=excel-spreadsheets)
+
+<p><a href="reports/ExcelSpreadsheets/README.md"><strong>Full report →</strong></a> every scenario's measurements, the rating breakdown, every compared library and every benchmark chart.</p>
+
+
+## [Expression Evaluation](https://matrix.dev-team.org/?category=expression-evaluation)
+
+<blockquote>
+<strong><a href="https://matrix.dev-team.org/?category=expression-evaluation&amp;library=NCalc">NCalc</a></strong> leads the current rating · 4 libraries · 6 scenarios
+</blockquote>
+
+[![Expression Evaluation rating](reports/ExpressionEvaluation/charts/rating.png)](https://matrix.dev-team.org/?category=expression-evaluation)
+
+<p><a href="reports/ExpressionEvaluation/README.md"><strong>Full report →</strong></a> every scenario's measurements, the rating breakdown, every compared library and every benchmark chart.</p>
 
 
 ## [Hashing](https://matrix.dev-team.org/?category=hashing)
@@ -211,7 +235,7 @@ The README is a generated snapshot of the reports committed to this repository.
 ## [PDF Processing](https://matrix.dev-team.org/?category=pdf-processing)
 
 <blockquote>
-<strong><a href="https://matrix.dev-team.org/?category=pdf-processing&amp;library=PDFsharp">PDFsharp</a></strong> leads the current rating · 4 libraries · 6 scenarios
+<strong><a href="https://matrix.dev-team.org/?category=pdf-processing&amp;library=PdfPig">PdfPig</a></strong> leads the current rating · 4 libraries · 6 scenarios
 </blockquote>
 
 [![PDF Processing rating](reports/PdfProcessing/charts/rating.png)](https://matrix.dev-team.org/?category=pdf-processing)

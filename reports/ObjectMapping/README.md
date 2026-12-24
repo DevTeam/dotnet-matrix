@@ -22,8 +22,8 @@ See [workflows/rating.md](../../workflows/rating.md).
 | # | Library | Scenarios | Time | Memory | Points | Group wins |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [**Mapperly**](https://matrix.dev-team.org/?category=object-mapping&library=Mapperly) | 10/10 | 1000 | 1000 | 2000 | gold in Advanced, gold in Basic, gold in Prepare |
-| 2 | [**Mapster**](https://matrix.dev-team.org/?category=object-mapping&library=Mapster) | 10/10 | 578 | 792 | 1370 | silver in Advanced, silver in Basic, bronze in Prepare |
-| 3 | [**AutoMapper**](https://matrix.dev-team.org/?category=object-mapping&library=AutoMapper) | 10/10 | 399 | 802 | 1200 | silver in Prepare, bronze in Advanced, bronze in Basic |
+| 2 | [**Mapster**](https://matrix.dev-team.org/?category=object-mapping&library=Mapster) | 10/10 | 576 | 792 | 1368 | silver in Advanced, silver in Basic, bronze in Prepare |
+| 3 | [**AutoMapper**](https://matrix.dev-team.org/?category=object-mapping&library=AutoMapper) | 10/10 | 389 | 802 | 1190 | silver in Prepare, bronze in Advanced, bronze in Basic |
 
 
 <details>
@@ -41,46 +41,46 @@ rating above. The same breakdown appears as a hint on any points value in the
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Simple Object | 10.07 ns | 10.07 ns | 100 | 56 B | 56 B | 100 |
-| Nested Object | 47.62 ns | 47.62 ns | 100 | 248 B | 248 B | 100 |
-| Collection | 1.08 μs | 1.08 μs | 100 | 6.27 KB | 6.27 KB | 100 |
-| Flattening | 10.86 ns | 10.86 ns | 100 | 56 B | 56 B | 100 |
-| Map To Existing | 4.17 ns | 4.17 ns | 100 | 0 B | 0 B | 100 |
-| Null Handling | 9.76 ns | 9.76 ns | 100 | 40 B | 40 B | 100 |
-| Custom Conversion | 69.02 ns | 69.02 ns | 100 | 88 B | 88 B | 100 |
-| Polymorphic Mapping | 35.19 ns | 35.19 ns | 100 | 144 B | 144 B | 100 |
+| Simple Object | 9 ns | 9 ns | 100 | 56 B | 56 B | 100 |
+| Nested Object | 45.06 ns | 45.06 ns | 100 | 248 B | 248 B | 100 |
+| Collection | 958.67 ns | 958.67 ns | 100 | 6.27 KB | 6.27 KB | 100 |
+| Flattening | 10.13 ns | 10.13 ns | 100 | 56 B | 56 B | 100 |
+| Map To Existing | 4.11 ns | 4.11 ns | 100 | 0 B | 0 B | 100 |
+| Null Handling | 9.12 ns | 9.12 ns | 100 | 40 B | 40 B | 100 |
+| Custom Conversion | 66.05 ns | 66.05 ns | 100 | 88 B | 88 B | 100 |
+| Polymorphic Mapping | 31.75 ns | 31.75 ns | 100 | 144 B | 144 B | 100 |
 | Prepare Configuration | 0 ns | 0 ns | 100 | 0 B | 0 B | 100 |
-| Prepare And Simple Map | 9.99 ns | 9.99 ns | 100 | 56 B | 56 B | 100 |
+| Prepare And Simple Map | 9.31 ns | 9.31 ns | 100 | 56 B | 56 B | 100 |
 
-#### 2. Mapster — 1370 of 2000
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Simple Object | 18.56 ns | 10.07 ns | 75.2 | 56 B | 56 B | 100 |
-| Nested Object | 65.05 ns | 47.62 ns | 85.8 | 248 B | 248 B | 100 |
-| Collection | 1.27 μs | 1.08 μs | 92.1 | 6.27 KB | 6.27 KB | 100 |
-| Flattening | 20.95 ns | 10.86 ns | 73.5 | 56 B | 56 B | 100 |
-| Map To Existing | 14.33 ns | 4.17 ns | 58.1 | 0 B | 0 B | 100 |
-| Null Handling | 29.77 ns | 9.76 ns | 59.1 | 40 B | 40 B | 100 |
-| Custom Conversion | 110.01 ns | 69.02 ns | 79.4 | 112 B | 88 B | 90.7 |
-| Polymorphic Mapping | 119.96 ns | 35.19 ns | 54.7 | 144 B | 144 B | 100 |
-| Prepare Configuration | 15.63 ms | 0 ns | 0.025 | 2.23 MB | 0 B | 0.32 |
-| Prepare And Simple Map | 15.68 ms | 9.99 ns | 0.084 | 2.35 MB | 56 B | 0.57 |
-
-#### 3. AutoMapper — 1200 of 2000
+#### 2. Mapster — 1368 of 2000
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Simple Object | 77.58 ns | 10.07 ns | 37.5 | 56 B | 56 B | 100 |
-| Nested Object | 125.44 ns | 47.62 ns | 62 | 248 B | 248 B | 100 |
-| Collection | 1.21 μs | 1.08 μs | 94.3 | 6.27 KB | 6.27 KB | 100 |
-| Flattening | 76.29 ns | 10.86 ns | 39.2 | 56 B | 56 B | 100 |
-| Map To Existing | 73.12 ns | 4.17 ns | 26.4 | 0 B | 0 B | 100 |
-| Null Handling | 80.7 ns | 9.76 ns | 36.3 | 40 B | 40 B | 100 |
-| Custom Conversion | 140.15 ns | 69.02 ns | 70.4 | 88 B | 88 B | 100 |
-| Polymorphic Mapping | 343.66 ns | 35.19 ns | 32.4 | 144 B | 144 B | 100 |
-| Prepare Configuration | 11.37 ms | 0 ns | 0.03 | 650.92 KB | 0 B | 0.6 |
-| Prepare And Simple Map | 12.02 ms | 9.99 ns | 0.096 | 688.05 KB | 56 B | 1.066 |
+| Simple Object | 16.93 ns | 9 ns | 74.7 | 56 B | 56 B | 100 |
+| Nested Object | 58.06 ns | 45.06 ns | 88.3 | 248 B | 248 B | 100 |
+| Collection | 1.21 μs | 958.67 ns | 89.1 | 6.27 KB | 6.27 KB | 100 |
+| Flattening | 18.76 ns | 10.13 ns | 75 | 56 B | 56 B | 100 |
+| Map To Existing | 14.49 ns | 4.11 ns | 57.4 | 0 B | 0 B | 100 |
+| Null Handling | 29.03 ns | 9.12 ns | 58 | 40 B | 40 B | 100 |
+| Custom Conversion | 100.08 ns | 66.05 ns | 81.4 | 112 B | 88 B | 90.7 |
+| Polymorphic Mapping | 120.5 ns | 31.75 ns | 51.9 | 144 B | 144 B | 100 |
+| Prepare Configuration | 14.86 ms | 0 ns | 0.026 | 2.23 MB | 0 B | 0.321 |
+| Prepare And Simple Map | 15.26 ms | 9.31 ns | 0.082 | 2.35 MB | 56 B | 0.57 |
+
+#### 3. AutoMapper — 1190 of 2000
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Simple Object | 76.12 ns | 9 ns | 36 | 56 B | 56 B | 100 |
+| Nested Object | 116.73 ns | 45.06 ns | 62.6 | 248 B | 248 B | 100 |
+| Collection | 1.14 μs | 958.67 ns | 91.9 | 6.27 KB | 6.27 KB | 100 |
+| Flattening | 82.14 ns | 10.13 ns | 36.6 | 56 B | 56 B | 100 |
+| Map To Existing | 69.27 ns | 4.11 ns | 27 | 0 B | 0 B | 100 |
+| Null Handling | 75.68 ns | 9.12 ns | 36.3 | 40 B | 40 B | 100 |
+| Custom Conversion | 146.32 ns | 66.05 ns | 67.5 | 88 B | 88 B | 100 |
+| Polymorphic Mapping | 348.23 ns | 31.75 ns | 30.6 | 144 B | 144 B | 100 |
+| Prepare Configuration | 11.01 ms | 0 ns | 0.03 | 650.04 KB | 0 B | 0.6 |
+| Prepare And Simple Map | 11.68 ms | 9.31 ns | 0.094 | 685.09 KB | 56 B | 1.068 |
 
 </details>
 

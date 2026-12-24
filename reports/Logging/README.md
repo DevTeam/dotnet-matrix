@@ -21,13 +21,13 @@ See [workflows/rating.md](../../workflows/rating.md).
 
 | # | Library | Scenarios | Time | Memory | Points | Group wins |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [**ZLogger**](https://matrix.dev-team.org/?category=logging&library=ZLogger) | 9/9 | 409 | 800 | 1209 | silver in Structured, bronze in Core |
-| 2 | [**Microsoft.Extensions.Logging**](https://matrix.dev-team.org/?category=logging&library=Microsoft.Extensions.Logging) | 7/9 | 565 | 583 | 1148 | gold in Structured |
-| 3 | [**NLog**](https://matrix.dev-team.org/?category=logging&library=NLog) | 9/9 | 690 | 419 | 1109 | silver in Core, bronze in Prepare |
-| 4 | [**ZeroLog**](https://matrix.dev-team.org/?category=logging&library=ZeroLog) | 8/9 | 386 | 702 | 1089 | gold in Core, bronze in Structured |
-| 5 | [**Serilog**](https://matrix.dev-team.org/?category=logging&library=Serilog) | 9/9 | 536 | 432 | 968 | gold in Prepare |
-| 6 | [**log4net**](https://matrix.dev-team.org/?category=logging&library=log4net) | 9/9 | 425 | 382 | 807 | silver in Prepare |
-| 7 | [**OpenTelemetry**](https://matrix.dev-team.org/?category=logging&library=OpenTelemetry) | 8/9 | 349 | 449 | 798 |  |
+| 1 | [**ZLogger**](https://matrix.dev-team.org/?category=logging&library=ZLogger) | 9/9 | 444 | 800 | 1244 | silver in Core, silver in Structured |
+| 2 | [**ZeroLog**](https://matrix.dev-team.org/?category=logging&library=ZeroLog) | 8/9 | 448 | 702 | 1151 | gold in Core, bronze in Structured |
+| 3 | [**Microsoft.Extensions.Logging**](https://matrix.dev-team.org/?category=logging&library=Microsoft.Extensions.Logging) | 7/9 | 567 | 583 | 1150 | gold in Structured |
+| 4 | [**NLog**](https://matrix.dev-team.org/?category=logging&library=NLog) | 9/9 | 720 | 419 | 1139 | bronze in Core, bronze in Prepare |
+| 5 | [**Serilog**](https://matrix.dev-team.org/?category=logging&library=Serilog) | 9/9 | 563 | 432 | 994 | gold in Prepare |
+| 6 | [**OpenTelemetry**](https://matrix.dev-team.org/?category=logging&library=OpenTelemetry) | 8/9 | 378 | 449 | 826 |  |
+| 7 | [**log4net**](https://matrix.dev-team.org/?category=logging&library=log4net) | 9/9 | 436 | 384 | 820 | silver in Prepare |
 
 
 <details>
@@ -41,103 +41,103 @@ nothing for it. Add the two Points columns over every scenario and you get the
 rating above. The same breakdown appears as a hint on any points value in the
 [application](https://matrix.dev-team.org/?category=logging).
 
-#### 1. ZLogger — 1209 of 1800
+#### 1. ZLogger — 1244 of 1800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Disabled Log | 3.38 ns | 0.94 ns | 66.6 | 0 B | 0 B | 100 |
-| Simple Message | 123.21 ns | 14.94 ns | 35.8 | 0 B | 0 B | 100 |
-| Structured Properties | 138.92 ns | 31.04 ns | 47.8 | 0 B | 0 B | 100 |
-| Exception | 124.28 ns | 14.66 ns | 35.4 | 0 B | 0 B | 100 |
-| Scope Or Context | 209.59 ns | 49.97 ns | 49.2 | 336 B | 120 B | 63.2 |
-| Template Rendering | 134.76 ns | 30.59 ns | 48.2 | 0 B | 0 B | 100 |
-| Buffered Logging | 659.2 ns | 91.4 ns | 37.4 | 0 B | 0 B | 100 |
-| Prepare Logger | 23.62 μs | 681.87 ns | 17 | 22.57 KB | 3.02 KB | 36.7 |
-| Formatted Output | 241.36 ns | 122.46 ns | 71.4 | 0 B | 0 B | 100 |
+| Disabled Log | 4.61 ns | 1.13 ns | 61.6 | 0 B | 0 B | 100 |
+| Simple Message | 115.34 ns | 16.71 ns | 39 | 0 B | 0 B | 100 |
+| Structured Properties | 134.61 ns | 37.72 ns | 53.4 | 0 B | 0 B | 100 |
+| Exception | 128.73 ns | 19.28 ns | 39.5 | 0 B | 0 B | 100 |
+| Scope Or Context | 201.6 ns | 49.79 ns | 50.1 | 336 B | 120 B | 63.2 |
+| Template Rendering | 129.67 ns | 29.88 ns | 48.6 | 0 B | 0 B | 100 |
+| Buffered Logging | 287.06 ns | 90.56 ns | 56.4 | 0 B | 0 B | 100 |
+| Prepare Logger | 21.77 μs | 782.42 ns | 19 | 22.57 KB | 3.02 KB | 36.7 |
+| Formatted Output | 259.73 ns | 149.96 ns | 76.1 | 0 B | 0 B | 100 |
 
-#### 2. Microsoft.Extensions.Logging — 1148 of 1800
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Disabled Log | 7.44 ns | 0.94 ns | 48 | 0 B | 0 B | 100 |
-| Simple Message | 14.94 ns | 14.94 ns | 100 | 0 B | 0 B | 100 |
-| Structured Properties | 31.04 ns | 31.04 ns | 100 | 88 B | 0 B | 46.3 |
-| Exception | 14.66 ns | 14.66 ns | 100 | 0 B | 0 B | 100 |
-| Scope Or Context | 49.97 ns | 49.97 ns | 100 | 120 B | 120 B | 100 |
-| Template Rendering | 30.59 ns | 30.59 ns | 100 | 0 B | 0 B | 100 |
-| Buffered Logging | — | 91.4 ns | 0 | — | 0 B | 0 |
-| Prepare Logger | 22.77 μs | 681.87 ns | 17.3 | 22.43 KB | 3.02 KB | 36.8 |
-| Formatted Output | — | 122.46 ns | 0 | — | 0 B | 0 |
-
-#### 3. NLog — 1109 of 1800
+#### 2. ZeroLog — 1151 of 1800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Disabled Log | 0.94 ns | 0.94 ns | 100 | 0 B | 0 B | 100 |
-| Simple Message | 39.2 ns | 14.94 ns | 63 | 120 B | 0 B | 40.8 |
-| Structured Properties | 65.16 ns | 31.04 ns | 69.6 | 248 B | 0 B | 29.7 |
-| Exception | 41.5 ns | 14.66 ns | 60.7 | 120 B | 0 B | 40.8 |
-| Scope Or Context | 68.19 ns | 49.97 ns | 85.8 | 248 B | 120 B | 72.8 |
-| Template Rendering | 69.24 ns | 30.59 ns | 67.1 | 232 B | 0 B | 30.6 |
-| Buffered Logging | 91.4 ns | 91.4 ns | 100 | 120 B | 0 B | 40.8 |
-| Prepare Logger | 3.49 μs | 681.87 ns | 44.2 | 24.38 KB | 3.02 KB | 35.3 |
-| Formatted Output | 122.46 ns | 122.46 ns | 100 | 281 B | 0 B | 28.1 |
+| Disabled Log | 2.5 ns | 1.13 ns | 78 | 0 B | 0 B | 100 |
+| Simple Message | 63.15 ns | 16.71 ns | 52.5 | 0 B | 0 B | 100 |
+| Structured Properties | 117.35 ns | 37.72 ns | 57.2 | 0 B | 0 B | 100 |
+| Exception | 66.92 ns | 19.28 ns | 54.6 | 0 B | 0 B | 100 |
+| Scope Or Context | — | 49.79 ns | 0 | — | 120 B | 0 |
+| Template Rendering | 125.07 ns | 29.88 ns | 49.5 | 0 B | 0 B | 100 |
+| Buffered Logging | 165.97 ns | 90.56 ns | 74.1 | 0 B | 0 B | 100 |
+| Prepare Logger | 517.94 μs | 782.42 ns | 3.889 | 5.21 MB | 3.02 KB | 2.387 |
+| Formatted Output | 243.09 ns | 149.96 ns | 78.6 | 0 B | 0 B | 100 |
 
-#### 4. ZeroLog — 1089 of 1800
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Disabled Log | 2.42 ns | 0.94 ns | 75.4 | 0 B | 0 B | 100 |
-| Simple Message | 74.21 ns | 14.94 ns | 46 | 0 B | 0 B | 100 |
-| Structured Properties | 117.31 ns | 31.04 ns | 52 | 0 B | 0 B | 100 |
-| Exception | 75.27 ns | 14.66 ns | 45.3 | 0 B | 0 B | 100 |
-| Scope Or Context | — | 49.97 ns | 0 | — | 120 B | 0 |
-| Template Rendering | 129.54 ns | 30.59 ns | 49.2 | 0 B | 0 B | 100 |
-| Buffered Logging | 480.86 ns | 91.4 ns | 43.8 | 0 B | 0 B | 100 |
-| Prepare Logger | 806.16 μs | 681.87 ns | 2.91 | 5.21 MB | 3.02 KB | 2.387 |
-| Formatted Output | 239.32 ns | 122.46 ns | 71.7 | 0 B | 0 B | 100 |
-
-#### 5. Serilog — 968 of 1800
+#### 3. Microsoft.Extensions.Logging — 1150 of 1800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Disabled Log | 1.56 ns | 0.94 ns | 87.1 | 0 B | 0 B | 100 |
-| Simple Message | 72.66 ns | 14.94 ns | 46.5 | 160 B | 0 B | 36.1 |
-| Structured Properties | 141.14 ns | 31.04 ns | 47.5 | 448 B | 0 B | 22.5 |
-| Exception | 77.88 ns | 14.66 ns | 44.6 | 160 B | 0 B | 36.1 |
-| Scope Or Context | 144.19 ns | 49.97 ns | 59.3 | 544 B | 120 B | 50.4 |
-| Template Rendering | 140.53 ns | 30.59 ns | 47.2 | 432 B | 0 B | 22.9 |
-| Buffered Logging | 714.92 ns | 91.4 ns | 35.9 | 160 B | 0 B | 36.1 |
-| Prepare Logger | 681.87 ns | 681.87 ns | 100 | 3.02 KB | 3.02 KB | 100 |
-| Formatted Output | 264.14 ns | 122.46 ns | 68.2 | 296 B | 0 B | 27.4 |
+| Disabled Log | 8.41 ns | 1.13 ns | 47.6 | 0 B | 0 B | 100 |
+| Simple Message | 16.71 ns | 16.71 ns | 100 | 0 B | 0 B | 100 |
+| Structured Properties | 37.72 ns | 37.72 ns | 100 | 88 B | 0 B | 46.3 |
+| Exception | 19.28 ns | 19.28 ns | 100 | 0 B | 0 B | 100 |
+| Scope Or Context | 49.79 ns | 49.79 ns | 100 | 120 B | 120 B | 100 |
+| Template Rendering | 29.88 ns | 29.88 ns | 100 | 0 B | 0 B | 100 |
+| Buffered Logging | — | 90.56 ns | 0 | — | 0 B | 0 |
+| Prepare Logger | 21.44 μs | 782.42 ns | 19.1 | 22.43 KB | 3.02 KB | 36.8 |
+| Formatted Output | — | 149.96 ns | 0 | — | 0 B | 0 |
 
-#### 6. log4net — 807 of 1800
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Disabled Log | 11.91 ns | 0.94 ns | 38.8 | 0 B | 0 B | 100 |
-| Simple Message | 96.2 ns | 14.94 ns | 40.5 | 160 B | 0 B | 36.1 |
-| Structured Properties | 157.39 ns | 31.04 ns | 45 | 336 B | 0 B | 25.8 |
-| Exception | 99.17 ns | 14.66 ns | 39.5 | 160 B | 0 B | 36.1 |
-| Scope Or Context | 249.43 ns | 49.97 ns | 45.1 | 840 B | 120 B | 40.8 |
-| Template Rendering | 109.29 ns | 30.59 ns | 53.5 | 272 B | 0 B | 28.5 |
-| Buffered Logging | 351.38 ns | 91.4 ns | 51.2 | 840 B | 0 B | 16.7 |
-| Prepare Logger | 8.9 μs | 681.87 ns | 27.7 | 6.76 KB | 3.02 KB | 66.9 |
-| Formatted Output | 176.82 ns | 122.46 ns | 83.3 | 224 B | 0 B | 31.1 |
-
-#### 7. OpenTelemetry — 798 of 1800
+#### 4. NLog — 1139 of 1800
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Disabled Log | 7.25 ns | 0.94 ns | 48.5 | 0 B | 0 B | 100 |
-| Simple Message | 95.96 ns | 14.94 ns | 40.5 | 48 B | 0 B | 57.7 |
-| Structured Properties | 158.18 ns | 31.04 ns | 44.9 | 216 B | 0 B | 31.6 |
-| Exception | 93.18 ns | 14.66 ns | 40.8 | 48 B | 0 B | 57.7 |
-| Scope Or Context | 145.31 ns | 49.97 ns | 59 | 168 B | 120 B | 86.6 |
-| Template Rendering | 180.69 ns | 30.59 ns | 41.7 | 112 B | 0 B | 42 |
-| Buffered Logging | 216.39 ns | 91.4 ns | 65.2 | 48 B | 0 B | 57.7 |
-| Prepare Logger | 86.43 μs | 681.87 ns | 8.889 | 131.68 KB | 3.02 KB | 15.2 |
-| Formatted Output | — | 122.46 ns | 0 | — | 0 B | 0 |
+| Disabled Log | 1.13 ns | 1.13 ns | 100 | 0 B | 0 B | 100 |
+| Simple Message | 35.61 ns | 16.71 ns | 69.6 | 120 B | 0 B | 40.8 |
+| Structured Properties | 63.11 ns | 37.72 ns | 77.7 | 248 B | 0 B | 29.7 |
+| Exception | 36.12 ns | 19.28 ns | 73.9 | 120 B | 0 B | 40.8 |
+| Scope Or Context | 69.06 ns | 49.79 ns | 85.1 | 248 B | 120 B | 72.8 |
+| Template Rendering | 67.76 ns | 29.88 ns | 67 | 232 B | 0 B | 30.6 |
+| Buffered Logging | 90.56 ns | 90.56 ns | 100 | 120 B | 0 B | 40.8 |
+| Prepare Logger | 3.63 μs | 782.42 ns | 46.4 | 24.38 KB | 3.02 KB | 35.3 |
+| Formatted Output | 149.96 ns | 149.96 ns | 100 | 272 B | 0 B | 28.5 |
+
+#### 5. Serilog — 994 of 1800
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Disabled Log | 3.03 ns | 1.13 ns | 72.7 | 0 B | 0 B | 100 |
+| Simple Message | 72.09 ns | 16.71 ns | 49.2 | 160 B | 0 B | 36.1 |
+| Structured Properties | 142.2 ns | 37.72 ns | 52 | 448 B | 0 B | 22.5 |
+| Exception | 72.1 ns | 19.28 ns | 52.7 | 160 B | 0 B | 36.1 |
+| Scope Or Context | 137.01 ns | 49.79 ns | 60.7 | 544 B | 120 B | 50.4 |
+| Template Rendering | 144.7 ns | 29.88 ns | 46 | 432 B | 0 B | 22.9 |
+| Buffered Logging | 314.18 ns | 90.56 ns | 53.9 | 160 B | 0 B | 36.1 |
+| Prepare Logger | 782.42 ns | 782.42 ns | 100 | 3.02 KB | 3.02 KB | 100 |
+| Formatted Output | 262.91 ns | 149.96 ns | 75.6 | 296 B | 0 B | 27.4 |
+
+#### 6. OpenTelemetry — 826 of 1800
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Disabled Log | 8.42 ns | 1.13 ns | 47.5 | 0 B | 0 B | 100 |
+| Simple Message | 92.02 ns | 16.71 ns | 43.6 | 48 B | 0 B | 57.7 |
+| Structured Properties | 168.28 ns | 37.72 ns | 47.8 | 216 B | 0 B | 31.6 |
+| Exception | 89.2 ns | 19.28 ns | 47.4 | 48 B | 0 B | 57.7 |
+| Scope Or Context | 133.2 ns | 49.79 ns | 61.5 | 168 B | 120 B | 86.6 |
+| Template Rendering | 187.07 ns | 29.88 ns | 40.5 | 112 B | 0 B | 42 |
+| Buffered Logging | 140.49 ns | 90.56 ns | 80.4 | 48 B | 0 B | 57.7 |
+| Prepare Logger | 98.22 μs | 782.42 ns | 8.931 | 131.95 KB | 3.02 KB | 15.2 |
+| Formatted Output | — | 149.96 ns | 0 | — | 0 B | 0 |
+
+#### 7. log4net — 820 of 1800
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Disabled Log | 12.96 ns | 1.13 ns | 39.1 | 0 B | 0 B | 100 |
+| Simple Message | 92.96 ns | 16.71 ns | 43.4 | 160 B | 0 B | 36.1 |
+| Structured Properties | 191.86 ns | 37.72 ns | 44.8 | 336 B | 0 B | 25.8 |
+| Exception | 94.2 ns | 19.28 ns | 46.2 | 160 B | 0 B | 36.1 |
+| Scope Or Context | 233.53 ns | 49.79 ns | 46.5 | 840 B | 120 B | 40.8 |
+| Template Rendering | 121.48 ns | 29.88 ns | 50.2 | 272 B | 0 B | 28.5 |
+| Buffered Logging | 358.24 ns | 90.56 ns | 50.5 | 840 B | 0 B | 16.7 |
+| Prepare Logger | 10.66 μs | 782.42 ns | 27.1 | 6.76 KB | 3.02 KB | 66.9 |
+| Formatted Output | 192.18 ns | 149.96 ns | 88.4 | 194 B | 0 B | 33.2 |
 
 </details>
 

@@ -21,10 +21,10 @@ See [workflows/rating.md](../../workflows/rating.md).
 
 | # | Library | Scenarios | Time | Memory | Points | Group wins |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [**SpanJson**](https://matrix.dev-team.org/?category=json-serialization&library=SpanJson) | 12/13 | 1122 | 1136 | 2258 | gold in Basic, gold in Collections, gold in Nested, gold in Stream, silver in Advanced, silver in Prepare |
-| 2 | [**System.Text.Json**](https://matrix.dev-team.org/?category=json-serialization&library=System.Text.Json) | 13/13 | 789 | 1057 | 1847 | gold in Advanced, silver in Basic, silver in Collections, silver in Stream, bronze in Nested, bronze in Prepare |
-| 3 | [**ServiceStack.Text**](https://matrix.dev-team.org/?category=json-serialization&library=ServiceStack.Text) | 12/13 | 709 | 804 | 1513 | gold in Prepare, silver in Nested, bronze in Advanced, bronze in Basic, bronze in Collections, bronze in Stream |
-| 4 | [**Newtonsoft.Json**](https://matrix.dev-team.org/?category=json-serialization&library=Newtonsoft.Json) | 13/13 | 504 | 349 | 852 |  |
+| 1 | [**SpanJson**](https://matrix.dev-team.org/?category=json-serialization&library=SpanJson) | 12/13 | 1126 | 1136 | 2262 | gold in Basic, gold in Collections, gold in Nested, gold in Stream, silver in Advanced, silver in Prepare |
+| 2 | [**System.Text.Json**](https://matrix.dev-team.org/?category=json-serialization&library=System.Text.Json) | 13/13 | 798 | 1058 | 1856 | gold in Advanced, silver in Basic, silver in Collections, silver in Stream, bronze in Nested, bronze in Prepare |
+| 3 | [**ServiceStack.Text**](https://matrix.dev-team.org/?category=json-serialization&library=ServiceStack.Text) | 12/13 | 745 | 804 | 1549 | gold in Prepare, silver in Nested, bronze in Advanced, bronze in Basic, bronze in Collections, bronze in Stream |
+| 4 | [**Newtonsoft.Json**](https://matrix.dev-team.org/?category=json-serialization&library=Newtonsoft.Json) | 13/13 | 544 | 349 | 893 |  |
 
 
 <details>
@@ -38,77 +38,77 @@ nothing for it. Add the two Points columns over every scenario and you get the
 rating above. The same breakdown appears as a hint on any points value in the
 [application](https://matrix.dev-team.org/?category=json-serialization).
 
-#### 1. SpanJson — 2258 of 2600
+#### 1. SpanJson — 2262 of 2600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Serialize Simple Object | 51.51 ns | 51.51 ns | 100 | 96 B | 96 B | 100 |
-| Deserialize Simple Object | 74.85 ns | 74.85 ns | 100 | 64 B | 64 B | 100 |
-| Serialize Nested Object | 94.78 ns | 94.78 ns | 100 | 192 B | 192 B | 100 |
-| Deserialize Nested Object | 213.73 ns | 213.73 ns | 100 | 296 B | 296 B | 100 |
-| Serialize Collection | 110.3 ns | 110.3 ns | 100 | 248 B | 248 B | 100 |
-| Deserialize Collection | 275.78 ns | 275.78 ns | 100 | 240 B | 240 B | 100 |
-| Serialize Dictionary | 95.5 ns | 95.5 ns | 100 | 144 B | 88 B | 81.6 |
-| Deserialize Dictionary | 148.97 ns | 148.97 ns | 100 | 312 B | 312 B | 100 |
-| Enum Round Trip | 65.92 ns | 65.92 ns | 100 | 88 B | 88 B | 100 |
-| Custom Converter Round Trip | 88.03 ns | 88.03 ns | 100 | 120 B | 120 B | 100 |
-| Polymorphic Round Trip | — | 1.5 μs | 0 | — | 1.32 KB | 0 |
-| UTF-8 Stream Round Trip | 143.47 ns | 143.47 ns | 100 | 280 B | 280 B | 100 |
-| Prepare Serializer | 20.62 ns | 0 ns | 21.5 | 56 B | 0 B | 54.8 |
+| Serialize Simple Object | 52.26 ns | 52.26 ns | 100 | 96 B | 96 B | 100 |
+| Deserialize Simple Object | 57.87 ns | 57.87 ns | 100 | 64 B | 64 B | 100 |
+| Serialize Nested Object | 99.58 ns | 99.58 ns | 100 | 192 B | 192 B | 100 |
+| Deserialize Nested Object | 153.25 ns | 153.25 ns | 100 | 296 B | 296 B | 100 |
+| Serialize Collection | 119.82 ns | 119.82 ns | 100 | 248 B | 248 B | 100 |
+| Deserialize Collection | 212.58 ns | 212.58 ns | 100 | 240 B | 240 B | 100 |
+| Serialize Dictionary | 96.77 ns | 96.77 ns | 100 | 144 B | 88 B | 81.6 |
+| Deserialize Dictionary | 121.69 ns | 121.69 ns | 100 | 312 B | 312 B | 100 |
+| Enum Round Trip | 58.93 ns | 58.93 ns | 100 | 88 B | 88 B | 100 |
+| Custom Converter Round Trip | 74.42 ns | 74.42 ns | 100 | 120 B | 120 B | 100 |
+| Polymorphic Round Trip | — | 1.29 μs | 0 | — | 1.32 KB | 0 |
+| UTF-8 Stream Round Trip | 142.5 ns | 142.5 ns | 100 | 280 B | 280 B | 100 |
+| Prepare Serializer | 14.36 ns | 0 ns | 25.5 | 56 B | 0 B | 54.8 |
 
-#### 2. System.Text.Json — 1847 of 2600
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Serialize Simple Object | 132.8 ns | 51.51 ns | 62.6 | 96 B | 96 B | 100 |
-| Deserialize Simple Object | 178.36 ns | 74.85 ns | 65 | 64 B | 64 B | 100 |
-| Serialize Nested Object | 313.62 ns | 94.78 ns | 55.2 | 504 B | 192 B | 64 |
-| Deserialize Nested Object | 538.03 ns | 213.73 ns | 63.1 | 768 B | 296 B | 63.6 |
-| Serialize Collection | 441.04 ns | 110.3 ns | 50.2 | 560 B | 248 B | 68.2 |
-| Deserialize Collection | 766.51 ns | 275.78 ns | 60.1 | 800 B | 240 B | 56.6 |
-| Serialize Dictionary | 133.44 ns | 95.5 ns | 84.7 | 88 B | 88 B | 100 |
-| Deserialize Dictionary | 261.01 ns | 148.97 ns | 75.7 | 312 B | 312 B | 100 |
-| Enum Round Trip | 238.43 ns | 65.92 ns | 52.9 | 88 B | 88 B | 100 |
-| Custom Converter Round Trip | 235.82 ns | 88.03 ns | 61.3 | 120 B | 120 B | 100 |
-| Polymorphic Round Trip | 1.5 μs | 1.5 μs | 100 | 1.32 KB | 1.32 KB | 100 |
-| UTF-8 Stream Round Trip | 434.91 ns | 143.47 ns | 57.6 | 280 B | 280 B | 100 |
-| Prepare Serializer | 13.95 μs | 0 ns | 0.847 | 8.9 KB | 0 B | 5.124 |
-
-#### 3. ServiceStack.Text — 1513 of 2600
+#### 2. System.Text.Json — 1856 of 2600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Serialize Simple Object | 264.87 ns | 51.51 ns | 44.4 | 336 B | 96 B | 57.7 |
-| Deserialize Simple Object | 160.41 ns | 74.85 ns | 68.6 | 112 B | 64 B | 80.4 |
-| Serialize Nested Object | 542.16 ns | 94.78 ns | 42 | 792 B | 192 B | 51.4 |
-| Deserialize Nested Object | 485.08 ns | 213.73 ns | 66.5 | 320 B | 296 B | 96.4 |
-| Serialize Collection | 833.43 ns | 110.3 ns | 36.5 | 1000 B | 248 B | 51.5 |
-| Deserialize Collection | 819.55 ns | 275.78 ns | 58.1 | 472 B | 240 B | 73 |
-| Serialize Dictionary | 190.3 ns | 95.5 ns | 71 | 288 B | 88 B | 59.9 |
-| Deserialize Dictionary | 226.5 ns | 148.97 ns | 81.2 | 424 B | 312 B | 86.6 |
-| Enum Round Trip | 293.36 ns | 65.92 ns | 47.7 | 336 B | 88 B | 55.8 |
-| Custom Converter Round Trip | 286.18 ns | 88.03 ns | 55.7 | 392 B | 120 B | 58.8 |
-| Polymorphic Round Trip | — | 1.5 μs | 0 | — | 1.32 KB | 0 |
-| UTF-8 Stream Round Trip | 1.02 μs | 143.47 ns | 37.7 | 2.8 KB | 280 B | 32.4 |
+| Serialize Simple Object | 127.18 ns | 52.26 ns | 64.5 | 96 B | 96 B | 100 |
+| Deserialize Simple Object | 168.54 ns | 57.87 ns | 58.9 | 64 B | 64 B | 100 |
+| Serialize Nested Object | 269.13 ns | 99.58 ns | 61 | 504 B | 192 B | 64 |
+| Deserialize Nested Object | 436.49 ns | 153.25 ns | 59.4 | 768 B | 296 B | 63.6 |
+| Serialize Collection | 344.42 ns | 119.82 ns | 59.1 | 560 B | 248 B | 68.2 |
+| Deserialize Collection | 594.49 ns | 212.58 ns | 59.9 | 800 B | 240 B | 56.6 |
+| Serialize Dictionary | 132.04 ns | 96.77 ns | 85.7 | 88 B | 88 B | 100 |
+| Deserialize Dictionary | 231.99 ns | 121.69 ns | 72.6 | 312 B | 312 B | 100 |
+| Enum Round Trip | 211.35 ns | 58.93 ns | 53.1 | 88 B | 88 B | 100 |
+| Custom Converter Round Trip | 206.69 ns | 74.42 ns | 60.3 | 120 B | 120 B | 100 |
+| Polymorphic Round Trip | 1.29 μs | 1.29 μs | 100 | 1.32 KB | 1.32 KB | 100 |
+| UTF-8 Stream Round Trip | 362.85 ns | 142.5 ns | 62.8 | 280 B | 280 B | 100 |
+| Prepare Serializer | 12.42 μs | 0 ns | 0.897 | 8.89 KB | 0 B | 5.127 |
+
+#### 3. ServiceStack.Text — 1549 of 2600
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Serialize Simple Object | 207.16 ns | 52.26 ns | 50.6 | 336 B | 96 B | 57.7 |
+| Deserialize Simple Object | 141.96 ns | 57.87 ns | 64.2 | 112 B | 64 B | 80.4 |
+| Serialize Nested Object | 443.79 ns | 99.58 ns | 47.6 | 792 B | 192 B | 51.4 |
+| Deserialize Nested Object | 400.34 ns | 153.25 ns | 62 | 320 B | 296 B | 96.4 |
+| Serialize Collection | 660.75 ns | 119.82 ns | 42.7 | 1000 B | 248 B | 51.5 |
+| Deserialize Collection | 548.67 ns | 212.58 ns | 62.3 | 472 B | 240 B | 73 |
+| Serialize Dictionary | 152.04 ns | 96.77 ns | 79.9 | 288 B | 88 B | 59.9 |
+| Deserialize Dictionary | 173.16 ns | 121.69 ns | 83.9 | 424 B | 312 B | 86.6 |
+| Enum Round Trip | 233.96 ns | 58.93 ns | 50.5 | 336 B | 88 B | 55.8 |
+| Custom Converter Round Trip | 214.51 ns | 74.42 ns | 59.2 | 392 B | 120 B | 58.8 |
+| Polymorphic Round Trip | — | 1.29 μs | 0 | — | 1.32 KB | 0 |
+| UTF-8 Stream Round Trip | 806.4 ns | 142.5 ns | 42.2 | 2.8 KB | 280 B | 32.4 |
 | Prepare Serializer | 0 ns | 0 ns | 100 | 0 B | 0 B | 100 |
 
-#### 4. Newtonsoft.Json — 852 of 2600
+#### 4. Newtonsoft.Json — 893 of 2600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Serialize Simple Object | 356.88 ns | 51.51 ns | 38.3 | 1.41 KB | 96 B | 28.6 |
-| Deserialize Simple Object | 589.21 ns | 74.85 ns | 35.8 | 2.61 KB | 64 B | 18.1 |
-| Serialize Nested Object | 548.15 ns | 94.78 ns | 41.8 | 1.63 KB | 192 B | 35.8 |
-| Deserialize Nested Object | 1.01 μs | 213.73 ns | 46.1 | 2.89 KB | 296 B | 32.7 |
-| Serialize Collection | 765.82 ns | 110.3 ns | 38.1 | 1.83 KB | 248 B | 37.9 |
-| Deserialize Collection | 1.46 μs | 275.78 ns | 43.5 | 2.99 KB | 240 B | 29.2 |
-| Serialize Dictionary | 354.91 ns | 95.5 ns | 52.1 | 1.48 KB | 88 B | 27 |
-| Deserialize Dictionary | 632.3 ns | 148.97 ns | 48.7 | 2.83 KB | 312 B | 33.9 |
-| Enum Round Trip | 1.02 μs | 65.92 ns | 25.6 | 4.68 KB | 88 B | 15.2 |
-| Custom Converter Round Trip | 979.54 ns | 88.03 ns | 30.1 | 4.68 KB | 120 B | 17.3 |
-| Polymorphic Round Trip | 3.23 μs | 1.5 μs | 68.2 | 7.79 KB | 1.32 KB | 41.5 |
-| UTF-8 Stream Round Trip | 1.2 μs | 143.47 ns | 34.7 | 4.13 KB | 280 B | 26.8 |
-| Prepare Serializer | 27.9 μs | 0 ns | 0.599 | 11.64 KB | 0 B | 4.483 |
+| Serialize Simple Object | 274.75 ns | 52.26 ns | 43.9 | 1.41 KB | 96 B | 28.6 |
+| Deserialize Simple Object | 398.27 ns | 57.87 ns | 38.4 | 2.61 KB | 64 B | 18.1 |
+| Serialize Nested Object | 474.3 ns | 99.58 ns | 46 | 1.63 KB | 192 B | 35.8 |
+| Deserialize Nested Object | 774.79 ns | 153.25 ns | 44.6 | 2.89 KB | 296 B | 32.7 |
+| Serialize Collection | 674.93 ns | 119.82 ns | 42.3 | 1.83 KB | 248 B | 37.9 |
+| Deserialize Collection | 1.22 μs | 212.58 ns | 41.8 | 2.99 KB | 240 B | 29.2 |
+| Serialize Dictionary | 258.59 ns | 96.77 ns | 61.4 | 1.48 KB | 88 B | 27 |
+| Deserialize Dictionary | 422.47 ns | 121.69 ns | 53.8 | 2.83 KB | 312 B | 33.9 |
+| Enum Round Trip | 759.37 ns | 58.93 ns | 28.1 | 4.68 KB | 88 B | 15.2 |
+| Custom Converter Round Trip | 658.62 ns | 74.42 ns | 33.8 | 4.68 KB | 120 B | 17.3 |
+| Polymorphic Round Trip | 2.64 μs | 1.29 μs | 70 | 7.79 KB | 1.32 KB | 41.5 |
+| UTF-8 Stream Round Trip | 915.42 ns | 142.5 ns | 39.6 | 4.13 KB | 280 B | 26.8 |
+| Prepare Serializer | 18.15 μs | 0 ns | 0.742 | 11.56 KB | 0 B | 4.498 |
 
 </details>
 

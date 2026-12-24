@@ -21,10 +21,10 @@ See [workflows/rating.md](../../workflows/rating.md).
 
 | # | Library | Scenarios | Time | Memory | Points | Group wins |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [**ZstdNet**](https://matrix.dev-team.org/?category=compression-codecs&library=ZstdNet) | 6/6 | 407 | 600 | 1007 | gold in Compress, bronze in Decompress, bronze in Round Trip |
-| 2 | [**Snappier**](https://matrix.dev-team.org/?category=compression-codecs&library=Snappier) | 5/6 | 487 | 412 | 899 | gold in Decompress, gold in Round Trip, bronze in Compress |
-| 3 | [**K4os.Compression.LZ4**](https://matrix.dev-team.org/?category=compression-codecs&library=K4os.Compression.LZ4) | 6/6 | 488 | 353 | 842 | silver in Compress, silver in Decompress, silver in Round Trip |
-| 4 | [**ZstdSharp.Port**](https://matrix.dev-team.org/?category=compression-codecs&library=ZstdSharp.Port) | 6/6 | 305 | 272 | 577 |  |
+| 1 | [**ZstdNet**](https://matrix.dev-team.org/?category=compression-codecs&library=ZstdNet) | 6/6 | 411 | 600 | 1011 | gold in Compress, bronze in Decompress, bronze in Round Trip |
+| 2 | [**Snappier**](https://matrix.dev-team.org/?category=compression-codecs&library=Snappier) | 5/6 | 488 | 412 | 900 | gold in Decompress, gold in Round Trip, bronze in Compress |
+| 3 | [**K4os.Compression.LZ4**](https://matrix.dev-team.org/?category=compression-codecs&library=K4os.Compression.LZ4) | 6/6 | 489 | 353 | 842 | silver in Compress, silver in Decompress, silver in Round Trip |
+| 4 | [**ZstdSharp.Port**](https://matrix.dev-team.org/?category=compression-codecs&library=ZstdSharp.Port) | 6/6 | 303 | 272 | 575 |  |
 | 5 | [**System.IO.Compression**](https://matrix.dev-team.org/?category=compression-codecs&library=System.IO.Compression) | 6/6 | 194 | 366 | 560 |  |
 | 6 | [**BrotliSharpLib**](https://matrix.dev-team.org/?category=compression-codecs&library=BrotliSharpLib) | 6/6 | 214 | 180 | 393 |  |
 | 7 | [**LZMA-SDK**](https://matrix.dev-team.org/?category=compression-codecs&library=LZMA-SDK) | 6/6 | 32 | 139 | 172 |  |
@@ -41,82 +41,82 @@ nothing for it. Add the two Points columns over every scenario and you get the
 rating above. The same breakdown appears as a hint on any points value in the
 [application](https://matrix.dev-team.org/?category=compression-codecs).
 
-#### 1. ZstdNet — 1007 of 1200
+#### 1. ZstdNet — 1011 of 1200
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Compress Text | 16.98 μs | 14.14 μs | 91.2 | 200 B | 200 B | 100 |
-| Compress Text Max Effort | 310.5 μs | 34.12 μs | 33.1 | 200 B | 200 B | 100 |
-| Compress Incompressible | 125.39 μs | 106.61 μs | 92.2 | 256.2 KB | 256.19 KB | 100 |
-| Decompress Text | 95.93 μs | 46.02 μs | 69.3 | 256.17 KB | 256.1 KB | 100 |
-| Decompress Incompressible | 33.43 μs | 31.78 μs | 97.5 | 256.59 KB | 256.08 KB | 99.9 |
-| Round Trip Small | 7.46 μs | 410.87 ns | 23.5 | 1.27 KB | 1.27 KB | 100 |
+| Compress Text | 25.26 μs | 19.01 μs | 86.8 | 200 B | 200 B | 100 |
+| Compress Text Max Effort | 353.88 μs | 42.4 μs | 34.6 | 200 B | 200 B | 100 |
+| Compress Incompressible | 150.41 μs | 128.49 μs | 92.4 | 256.19 KB | 256.19 KB | 100 |
+| Decompress Text | 117.92 μs | 57.17 μs | 69.6 | 256.17 KB | 256.1 KB | 100 |
+| Decompress Incompressible | 36.7 μs | 36.7 μs | 100 | 256.61 KB | 256.08 KB | 99.9 |
+| Round Trip Small | 5.74 μs | 450.06 ns | 28 | 1.27 KB | 1.27 KB | 100 |
 
-#### 2. Snappier — 899 of 1200
+#### 2. Snappier — 900 of 1200
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Compress Text | 14.14 μs | 14.14 μs | 100 | 12.3 KB | 200 B | 13.3 |
-| Compress Text Max Effort | — | 34.12 μs | 0 | — | 200 B | 0 |
-| Compress Incompressible | 106.61 μs | 106.61 μs | 100 | 256.19 KB | 256.19 KB | 100 |
-| Decompress Text | 46.02 μs | 46.02 μs | 100 | 256.72 KB | 256.1 KB | 99.9 |
-| Decompress Incompressible | 42.07 μs | 31.78 μs | 86.9 | 256.68 KB | 256.08 KB | 99.9 |
-| Round Trip Small | 410.87 ns | 410.87 ns | 100 | 1.3 KB | 1.27 KB | 98.8 |
+| Compress Text | 19.01 μs | 19.01 μs | 100 | 12.3 KB | 200 B | 13.3 |
+| Compress Text Max Effort | — | 42.4 μs | 0 | — | 200 B | 0 |
+| Compress Incompressible | 128.49 μs | 128.49 μs | 100 | 256.19 KB | 256.19 KB | 100 |
+| Decompress Text | 57.17 μs | 57.17 μs | 100 | 256.72 KB | 256.1 KB | 99.9 |
+| Decompress Incompressible | 47.53 μs | 36.7 μs | 87.9 | 256.67 KB | 256.08 KB | 99.9 |
+| Round Trip Small | 450.06 ns | 450.06 ns | 100 | 1.3 KB | 1.27 KB | 98.8 |
 
 #### 3. K4os.Compression.LZ4 — 842 of 1200
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Compress Text | 32.18 μs | 14.14 μs | 66.3 | 258.19 KB | 200 B | 2.911 |
-| Compress Text Max Effort | 34.12 μs | 34.12 μs | 100 | 258.22 KB | 200 B | 2.91 |
-| Compress Incompressible | 197.21 μs | 106.61 μs | 73.5 | 514.18 KB | 256.19 KB | 70.6 |
-| Decompress Text | 77.21 μs | 46.02 μs | 77.2 | 256.1 KB | 256.1 KB | 100 |
-| Decompress Incompressible | 31.78 μs | 31.78 μs | 100 | 256.08 KB | 256.08 KB | 100 |
-| Round Trip Small | 812.67 ns | 410.87 ns | 71.1 | 2.16 KB | 1.27 KB | 77 |
+| Compress Text | 34.13 μs | 19.01 μs | 74.6 | 258.19 KB | 200 B | 2.911 |
+| Compress Text Max Effort | 42.4 μs | 42.4 μs | 100 | 258.22 KB | 200 B | 2.91 |
+| Compress Incompressible | 240.28 μs | 128.49 μs | 73.1 | 514.18 KB | 256.19 KB | 70.6 |
+| Decompress Text | 95.72 μs | 57.17 μs | 77.3 | 256.1 KB | 256.1 KB | 100 |
+| Decompress Incompressible | 37.67 μs | 36.7 μs | 98.7 | 256.08 KB | 256.08 KB | 100 |
+| Round Trip Small | 1.06 μs | 450.06 ns | 65.3 | 2.16 KB | 1.27 KB | 77 |
 
-#### 4. ZstdSharp.Port — 577 of 1200
+#### 4. ZstdSharp.Port — 575 of 1200
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Compress Text | 30.93 μs | 14.14 μs | 67.6 | 257.26 KB | 200 B | 2.916 |
-| Compress Text Max Effort | 361.5 μs | 34.12 μs | 30.7 | 257.26 KB | 200 B | 2.916 |
-| Compress Incompressible | 213.08 μs | 106.61 μs | 70.7 | 513.23 KB | 256.19 KB | 70.7 |
-| Decompress Text | 179.73 μs | 46.02 μs | 50.6 | 513.21 KB | 256.1 KB | 70.6 |
-| Decompress Incompressible | 175.89 μs | 31.78 μs | 42.5 | 513.21 KB | 256.08 KB | 70.6 |
-| Round Trip Small | 2.21 μs | 410.87 ns | 43.2 | 4.38 KB | 1.27 KB | 54.3 |
+| Compress Text | 38.76 μs | 19.01 μs | 70 | 257.26 KB | 200 B | 2.916 |
+| Compress Text Max Effort | 449.87 μs | 42.4 μs | 30.7 | 257.26 KB | 200 B | 2.916 |
+| Compress Incompressible | 269.96 μs | 128.49 μs | 69 | 513.23 KB | 256.19 KB | 70.7 |
+| Decompress Text | 220.39 μs | 57.17 μs | 50.9 | 513.21 KB | 256.1 KB | 70.6 |
+| Decompress Incompressible | 216.88 μs | 36.7 μs | 41.1 | 513.21 KB | 256.08 KB | 70.6 |
+| Round Trip Small | 2.62 μs | 450.06 ns | 41.5 | 4.38 KB | 1.27 KB | 54.3 |
 
 #### 5. System.IO.Compression — 560 of 1200
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Compress Text | 153.86 μs | 14.14 μs | 30.3 | 608 B | 200 B | 59.5 |
-| Compress Text Max Effort | 9.14 ms | 34.12 μs | 6.111 | 575 B | 200 B | 61.2 |
-| Compress Incompressible | 361.68 μs | 106.61 μs | 54.3 | 1.19 MB | 256.19 KB | 45.9 |
-| Decompress Text | 384.91 μs | 46.02 μs | 34.6 | 513.48 KB | 256.1 KB | 70.6 |
-| Decompress Incompressible | 181.78 μs | 31.78 μs | 41.8 | 513.48 KB | 256.08 KB | 70.6 |
-| Round Trip Small | 5.64 μs | 410.87 ns | 27 | 3.85 KB | 1.27 KB | 57.9 |
+| Compress Text | 194.53 μs | 19.01 μs | 31.3 | 608 B | 200 B | 59.5 |
+| Compress Text Max Effort | 10.11 ms | 42.4 μs | 6.477 | 575 B | 200 B | 61.2 |
+| Compress Incompressible | 425.3 μs | 128.49 μs | 55 | 1.19 MB | 256.19 KB | 45.9 |
+| Decompress Text | 458.89 μs | 57.17 μs | 35.3 | 513.48 KB | 256.1 KB | 70.6 |
+| Decompress Incompressible | 224.83 μs | 36.7 μs | 40.4 | 513.48 KB | 256.08 KB | 70.6 |
+| Round Trip Small | 6.74 μs | 450.06 ns | 25.9 | 3.85 KB | 1.27 KB | 57.9 |
 
 #### 6. BrotliSharpLib — 393 of 1200
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Compress Text | 39.08 μs | 14.14 μs | 60.2 | 71.13 KB | 200 B | 5.545 |
-| Compress Text Max Effort | 7.42 ms | 34.12 μs | 6.782 | 87.38 KB | 200 B | 5.003 |
-| Compress Incompressible | 228.05 μs | 106.61 μs | 68.4 | 1.26 MB | 256.19 KB | 44.6 |
-| Decompress Text | 567.64 μs | 46.02 μs | 28.5 | 773.86 KB | 256.1 KB | 57.5 |
-| Decompress Incompressible | 243.62 μs | 31.78 μs | 36.1 | 773.8 KB | 256.08 KB | 57.5 |
-| Round Trip Small | 21.87 μs | 410.87 ns | 13.7 | 141.89 KB | 1.27 KB | 9.56 |
+| Compress Text | 66.31 μs | 19.01 μs | 53.5 | 71.13 KB | 200 B | 5.544 |
+| Compress Text Max Effort | 9.2 ms | 42.4 μs | 6.788 | 87.4 KB | 200 B | 5.002 |
+| Compress Incompressible | 237.07 μs | 128.49 μs | 73.6 | 1.26 MB | 256.19 KB | 44.6 |
+| Decompress Text | 700.82 μs | 57.17 μs | 28.6 | 773.86 KB | 256.1 KB | 57.5 |
+| Decompress Incompressible | 304.14 μs | 36.7 μs | 34.7 | 773.8 KB | 256.08 KB | 57.5 |
+| Round Trip Small | 16.9 μs | 450.06 ns | 16.3 | 141.89 KB | 1.27 KB | 9.56 |
 
 #### 7. LZMA-SDK — 172 of 1200
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Compress Text | 25.2 ms | 14.14 μs | 2.369 | 3.49 MB | 200 B | 0.782 |
-| Compress Text Max Effort | 131.08 ms | 34.12 μs | 1.613 | 3.49 MB | 200 B | 0.782 |
-| Compress Incompressible | 73.09 ms | 106.61 μs | 3.819 | 4.74 MB | 256.19 KB | 23 |
-| Decompress Text | 1.21 ms | 46.02 μs | 19.5 | 800.59 KB | 256.1 KB | 56.6 |
-| Decompress Incompressible | 33.57 ms | 31.78 μs | 3.077 | 800.51 KB | 256.08 KB | 56.6 |
-| Round Trip Small | 974.93 μs | 410.87 ns | 2.055 | 3.78 MB | 1.27 KB | 1.832 |
+| Compress Text | 31.64 ms | 19.01 μs | 2.451 | 3.49 MB | 200 B | 0.782 |
+| Compress Text Max Effort | 177.91 ms | 42.4 μs | 1.544 | 3.49 MB | 200 B | 0.782 |
+| Compress Incompressible | 88.52 ms | 128.49 μs | 3.81 | 4.74 MB | 256.19 KB | 23 |
+| Decompress Text | 1.48 ms | 57.17 μs | 19.7 | 800.59 KB | 256.1 KB | 56.6 |
+| Decompress Incompressible | 38.89 ms | 36.7 μs | 3.072 | 800.54 KB | 256.08 KB | 56.6 |
+| Round Trip Small | 1.39 ms | 450.06 ns | 1.8 | 3.78 MB | 1.27 KB | 1.832 |
 
 </details>
 

@@ -21,17 +21,17 @@ See [workflows/rating.md](../../workflows/rating.md).
 
 | # | Library | Scenarios | Time | Memory | Points | Group wins |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [**McMaster.Extensions.CommandLineUtils**](https://matrix.dev-team.org/?category=cli-parsing&library=McMaster.Extensions.CommandLineUtils) | 10/10 | 601 | 767 | 1368 | gold in Parse, silver in Errors, silver in Help, silver in Options |
-| 2 | [**System.CommandLine**](https://matrix.dev-team.org/?category=cli-parsing&library=System.CommandLine) | 10/10 | 713 | 560 | 1273 | gold in Errors, gold in Options, silver in Parse, bronze in Help |
-| 3 | [**ConsoleAppFramework**](https://matrix.dev-team.org/?category=cli-parsing&library=ConsoleAppFramework) | 5/10 | 305 | 305 | 611 | gold in Help, bronze in Options, bronze in Parse |
-| 4 | [**CommandDotNet**](https://matrix.dev-team.org/?category=cli-parsing&library=CommandDotNet) | 10/10 | 202 | 257 | 459 |  |
-| 5 | [**clipr**](https://matrix.dev-team.org/?category=cli-parsing&library=clipr) | 10/10 | 143 | 255 | 398 |  |
+| 1 | [**McMaster.Extensions.CommandLineUtils**](https://matrix.dev-team.org/?category=cli-parsing&library=McMaster.Extensions.CommandLineUtils) | 10/10 | 603 | 767 | 1370 | gold in Parse, silver in Errors, silver in Help, silver in Options |
+| 2 | [**System.CommandLine**](https://matrix.dev-team.org/?category=cli-parsing&library=System.CommandLine) | 10/10 | 707 | 560 | 1268 | gold in Errors, gold in Options, silver in Parse, bronze in Help |
+| 3 | [**ConsoleAppFramework**](https://matrix.dev-team.org/?category=cli-parsing&library=ConsoleAppFramework) | 5/10 | 305 | 306 | 611 | gold in Help, bronze in Options, bronze in Parse |
+| 4 | [**CommandDotNet**](https://matrix.dev-team.org/?category=cli-parsing&library=CommandDotNet) | 10/10 | 201 | 257 | 458 |  |
+| 5 | [**clipr**](https://matrix.dev-team.org/?category=cli-parsing&library=clipr) | 10/10 | 144 | 255 | 399 |  |
 | 6 | [**CommandLineParser**](https://matrix.dev-team.org/?category=cli-parsing&library=CommandLineParser) | 9/10 | 180 | 208 | 388 | bronze in Errors |
-| 7 | [**Spectre.Console.Cli**](https://matrix.dev-team.org/?category=cli-parsing&library=Spectre.Console.Cli) | 10/10 | 146 | 207 | 353 |  |
+| 7 | [**Spectre.Console.Cli**](https://matrix.dev-team.org/?category=cli-parsing&library=Spectre.Console.Cli) | 10/10 | 145 | 207 | 352 |  |
 | 8 | [**PowerArgs**](https://matrix.dev-team.org/?category=cli-parsing&library=PowerArgs) | 9/10 | 127 | 145 | 272 |  |
-| 9 | [**Typin**](https://matrix.dev-team.org/?category=cli-parsing&library=Typin) | 10/10 | 93 | 129 | 223 |  |
-| 10 | [**CliFx**](https://matrix.dev-team.org/?category=cli-parsing&library=CliFx) | 10/10 | 113 | 92 | 206 |  |
-| 11 | [**Cocona**](https://matrix.dev-team.org/?category=cli-parsing&library=Cocona) | 10/10 | 28 | 56 | 84 |  |
+| 9 | [**Typin**](https://matrix.dev-team.org/?category=cli-parsing&library=Typin) | 10/10 | 93 | 129 | 222 |  |
+| 10 | [**CliFx**](https://matrix.dev-team.org/?category=cli-parsing&library=CliFx) | 10/10 | 114 | 91 | 205 |  |
+| 11 | [**Cocona**](https://matrix.dev-team.org/?category=cli-parsing&library=Cocona) | 10/10 | 28 | 58 | 86 |  |
 
 
 <details>
@@ -45,170 +45,170 @@ nothing for it. Add the two Points columns over every scenario and you get the
 rating above. The same breakdown appears as a hint on any points value in the
 [application](https://matrix.dev-team.org/?category=cli-parsing).
 
-#### 1. McMaster.Extensions.CommandLineUtils — 1368 of 2000
+#### 1. McMaster.Extensions.CommandLineUtils — 1370 of 2000
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Parse Option Value | 2.62 μs | 48.39 ns | 13.7 | 3.95 KB | 96 B | 17.2 |
-| Parse Positional Argument | 1.49 μs | 1.49 μs | 100 | 2.34 KB | 2.34 KB | 100 |
-| Parse Repeated Option | 3.69 μs | 2.59 μs | 83.8 | 5.26 KB | 5.26 KB | 100 |
-| Parse Switch | 5.72 μs | 96.64 ns | 13.1 | 8.27 KB | 144 B | 14.1 |
-| Bind Typed Model | 1.53 μs | 1.53 μs | 100 | 2.34 KB | 2.34 KB | 100 |
-| Generate Help | 2.09 μs | 92.82 ns | 21.2 | 5.38 KB | 672 B | 35.5 |
-| Error Unknown Option | 3.39 μs | 1.62 μs | 69.2 | 3.18 KB | 3.18 KB | 100 |
-| Error Missing Required Value | 3.89 μs | 1.46 μs | 61.2 | 3.41 KB | 3.41 KB | 100 |
-| Error Invalid Type | 4.45 μs | 1.85 μs | 64.4 | 1.89 KB | 1.89 KB | 100 |
-| Error Missing Required Argument | 2.93 μs | 1.64 μs | 74.8 | 2.45 KB | 2.45 KB | 100 |
+| Parse Option Value | 3.17 μs | 60.33 ns | 13.9 | 3.95 KB | 96 B | 17.2 |
+| Parse Positional Argument | 1.71 μs | 1.71 μs | 100 | 2.34 KB | 2.34 KB | 100 |
+| Parse Repeated Option | 4.63 μs | 3.11 μs | 82 | 5.26 KB | 5.26 KB | 100 |
+| Parse Switch | 6.8 μs | 112.13 ns | 12.9 | 8.27 KB | 144 B | 14.1 |
+| Bind Typed Model | 1.84 μs | 1.84 μs | 100 | 2.34 KB | 2.34 KB | 100 |
+| Generate Help | 2.55 μs | 114.38 ns | 21.3 | 5.38 KB | 672 B | 35.5 |
+| Error Unknown Option | 4.13 μs | 2.04 μs | 70.3 | 3.18 KB | 3.18 KB | 100 |
+| Error Missing Required Value | 4.94 μs | 1.77 μs | 59.9 | 3.41 KB | 3.41 KB | 100 |
+| Error Invalid Type | 5.1 μs | 2.53 μs | 70.4 | 1.89 KB | 1.89 KB | 100 |
+| Error Missing Required Argument | 3.73 μs | 1.97 μs | 72.8 | 2.45 KB | 2.45 KB | 100 |
 
-#### 2. System.CommandLine — 1273 of 2000
+#### 2. System.CommandLine — 1268 of 2000
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Parse Option Value | 1.93 μs | 48.39 ns | 16 | 5.71 KB | 96 B | 14.3 |
-| Parse Positional Argument | 2.08 μs | 1.49 μs | 84.6 | 5.68 KB | 2.34 KB | 64.3 |
-| Parse Repeated Option | 2.59 μs | 2.59 μs | 100 | 6.6 KB | 5.26 KB | 89.3 |
-| Parse Switch | 3.79 μs | 96.64 ns | 16.1 | 11.47 KB | 144 B | 11.9 |
-| Bind Typed Model | 2 μs | 1.53 μs | 87.4 | 5.68 KB | 2.34 KB | 64.3 |
-| Generate Help | 11.93 μs | 92.82 ns | 8.869 | 26.66 KB | 672 B | 16 |
-| Error Unknown Option | 1.62 μs | 1.62 μs | 100 | 4.92 KB | 3.18 KB | 80.5 |
-| Error Missing Required Value | 1.46 μs | 1.46 μs | 100 | 4.45 KB | 3.41 KB | 87.6 |
-| Error Invalid Type | 1.85 μs | 1.85 μs | 100 | 5.33 KB | 1.89 KB | 59.8 |
-| Error Missing Required Argument | 1.64 μs | 1.64 μs | 100 | 4.7 KB | 2.45 KB | 72.4 |
+| Parse Option Value | 2.26 μs | 60.33 ns | 16.5 | 5.71 KB | 96 B | 14.3 |
+| Parse Positional Argument | 2.53 μs | 1.71 μs | 82.3 | 5.68 KB | 2.34 KB | 64.3 |
+| Parse Repeated Option | 3.11 μs | 3.11 μs | 100 | 6.6 KB | 5.26 KB | 89.3 |
+| Parse Switch | 4.57 μs | 112.13 ns | 15.7 | 11.47 KB | 144 B | 11.9 |
+| Bind Typed Model | 2.63 μs | 1.84 μs | 83.6 | 5.68 KB | 2.34 KB | 64.3 |
+| Generate Help | 13.33 μs | 114.38 ns | 9.302 | 26.66 KB | 672 B | 16 |
+| Error Unknown Option | 2.04 μs | 2.04 μs | 100 | 4.92 KB | 3.18 KB | 80.5 |
+| Error Missing Required Value | 1.77 μs | 1.77 μs | 100 | 4.45 KB | 3.41 KB | 87.6 |
+| Error Invalid Type | 2.53 μs | 2.53 μs | 100 | 5.33 KB | 1.89 KB | 59.8 |
+| Error Missing Required Argument | 1.97 μs | 1.97 μs | 100 | 4.7 KB | 2.45 KB | 72.4 |
 
 #### 3. ConsoleAppFramework — 611 of 2000
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Parse Option Value | 48.39 ns | 48.39 ns | 100 | 96 B | 96 B | 100 |
-| Parse Positional Argument | — | 1.49 μs | 0 | — | 2.34 KB | 0 |
-| Parse Repeated Option | — | 2.59 μs | 0 | — | 5.26 KB | 0 |
-| Parse Switch | 96.64 ns | 96.64 ns | 100 | 144 B | 144 B | 100 |
-| Bind Typed Model | — | 1.53 μs | 0 | — | 2.34 KB | 0 |
-| Generate Help | 92.82 ns | 92.82 ns | 100 | 672 B | 672 B | 100 |
-| Error Unknown Option | 2.19 ms | 1.62 μs | 2.72 | 4.17 MB | 3.18 KB | 2.74 |
-| Error Missing Required Value | 1.94 ms | 1.46 μs | 2.744 | 4.68 MB | 3.41 KB | 2.677 |
-| Error Invalid Type | — | 1.85 μs | 0 | — | 1.89 KB | 0 |
-| Error Missing Required Argument | — | 1.64 μs | 0 | — | 2.45 KB | 0 |
+| Parse Option Value | 60.33 ns | 60.33 ns | 100 | 96 B | 96 B | 100 |
+| Parse Positional Argument | — | 1.71 μs | 0 | — | 2.34 KB | 0 |
+| Parse Repeated Option | — | 3.11 μs | 0 | — | 5.26 KB | 0 |
+| Parse Switch | 112.13 ns | 112.13 ns | 100 | 144 B | 144 B | 100 |
+| Bind Typed Model | — | 1.84 μs | 0 | — | 2.34 KB | 0 |
+| Generate Help | 114.38 ns | 114.38 ns | 100 | 672 B | 672 B | 100 |
+| Error Unknown Option | 2.51 ms | 2.04 μs | 2.852 | 3.37 MB | 3.18 KB | 3.049 |
+| Error Missing Required Value | 2.66 ms | 1.77 μs | 2.581 | 3.75 MB | 3.41 KB | 2.987 |
+| Error Invalid Type | — | 2.53 μs | 0 | — | 1.89 KB | 0 |
+| Error Missing Required Argument | — | 1.97 μs | 0 | — | 2.45 KB | 0 |
 
-#### 4. CommandDotNet — 459 of 2000
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Parse Option Value | 33.67 μs | 48.39 ns | 3.83 | 31.84 KB | 96 B | 6.065 |
-| Parse Positional Argument | 17.04 μs | 1.49 μs | 29.5 | 21.06 KB | 2.34 KB | 33.5 |
-| Parse Repeated Option | 34.82 μs | 2.59 μs | 27.3 | 34.19 KB | 5.26 KB | 39.3 |
-| Parse Switch | 67.7 μs | 96.64 ns | 3.798 | 64.27 KB | 144 B | 5.051 |
-| Bind Typed Model | 22.41 μs | 1.53 μs | 26.1 | 22.87 KB | 2.34 KB | 32.1 |
-| Generate Help | 34.19 μs | 92.82 ns | 5.238 | 37.71 KB | 672 B | 13.4 |
-| Error Unknown Option | 32.94 μs | 1.62 μs | 22.2 | 39.64 KB | 3.18 KB | 28.4 |
-| Error Missing Required Value | 31.1 μs | 1.46 μs | 21.7 | 30.63 KB | 3.41 KB | 33.5 |
-| Error Invalid Type | 19.8 μs | 1.85 μs | 30.6 | 19.99 KB | 1.89 KB | 30.9 |
-| Error Missing Required Argument | 16.04 μs | 1.64 μs | 32 | 20.25 KB | 2.45 KB | 34.9 |
-
-#### 5. clipr — 398 of 2000
+#### 4. CommandDotNet — 458 of 2000
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Parse Option Value | 74.35 μs | 48.39 ns | 2.577 | 38.62 KB | 96 B | 5.507 |
-| Parse Positional Argument | 31.43 μs | 1.49 μs | 21.8 | 18 KB | 2.34 KB | 36.2 |
-| Parse Repeated Option | 82.56 μs | 2.59 μs | 17.7 | 42.86 KB | 5.26 KB | 35.1 |
-| Parse Switch | 149.24 μs | 96.64 ns | 2.558 | 77.82 KB | 144 B | 4.591 |
-| Bind Typed Model | 31.59 μs | 1.53 μs | 22 | 18 KB | 2.34 KB | 36.2 |
-| Generate Help | 79.38 μs | 92.82 ns | 3.438 | 58.66 KB | 672 B | 10.8 |
-| Error Unknown Option | 72.27 μs | 1.62 μs | 15 | 39.13 KB | 3.18 KB | 28.6 |
-| Error Missing Required Value | 72.5 μs | 1.46 μs | 14.2 | 38.65 KB | 3.41 KB | 29.8 |
-| Error Invalid Type | 40.03 μs | 1.85 μs | 21.5 | 19.04 KB | 1.89 KB | 31.7 |
-| Error Missing Required Argument | 33 μs | 1.64 μs | 22.3 | 18.11 KB | 2.45 KB | 37 |
+| Parse Option Value | 40.34 μs | 60.33 ns | 3.899 | 31.78 KB | 96 B | 6.07 |
+| Parse Positional Argument | 21.02 μs | 1.71 μs | 28.6 | 21.06 KB | 2.34 KB | 33.5 |
+| Parse Repeated Option | 42.59 μs | 3.11 μs | 27 | 34.14 KB | 5.26 KB | 39.3 |
+| Parse Switch | 80.96 μs | 112.13 ns | 3.738 | 64.27 KB | 144 B | 5.051 |
+| Bind Typed Model | 26.87 μs | 1.84 μs | 26.2 | 22.87 KB | 2.34 KB | 32.1 |
+| Generate Help | 41.82 μs | 114.38 ns | 5.253 | 37.76 KB | 672 B | 13.4 |
+| Error Unknown Option | 42.89 μs | 2.04 μs | 21.8 | 39.64 KB | 3.18 KB | 28.4 |
+| Error Missing Required Value | 39.68 μs | 1.77 μs | 21.1 | 30.63 KB | 3.41 KB | 33.5 |
+| Error Invalid Type | 24.69 μs | 2.53 μs | 32 | 19.99 KB | 1.89 KB | 30.9 |
+| Error Missing Required Argument | 19.62 μs | 1.97 μs | 31.7 | 20.25 KB | 2.45 KB | 34.9 |
+
+#### 5. clipr — 399 of 2000
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Parse Option Value | 89.34 μs | 60.33 ns | 2.62 | 38.62 KB | 96 B | 5.507 |
+| Parse Positional Argument | 37.54 μs | 1.71 μs | 21.4 | 18 KB | 2.34 KB | 36.2 |
+| Parse Repeated Option | 97.65 μs | 3.11 μs | 17.9 | 42.86 KB | 5.26 KB | 35.1 |
+| Parse Switch | 177.84 μs | 112.13 ns | 2.522 | 77.82 KB | 144 B | 4.591 |
+| Bind Typed Model | 37.77 μs | 1.84 μs | 22.1 | 18 KB | 2.34 KB | 36.2 |
+| Generate Help | 102.29 μs | 114.38 ns | 3.358 | 58.67 KB | 672 B | 10.8 |
+| Error Unknown Option | 92.18 μs | 2.04 μs | 14.9 | 39.13 KB | 3.18 KB | 28.6 |
+| Error Missing Required Value | 92.18 μs | 1.77 μs | 13.9 | 38.66 KB | 3.41 KB | 29.8 |
+| Error Invalid Type | 46.86 μs | 2.53 μs | 23.2 | 19.04 KB | 1.89 KB | 31.7 |
+| Error Missing Required Argument | 41.68 μs | 1.97 μs | 21.8 | 18.11 KB | 2.45 KB | 37 |
 
 #### 6. CommandLineParser — 388 of 2000
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Parse Option Value | 26.72 μs | 48.39 ns | 4.299 | 32.59 KB | 96 B | 5.994 |
-| Parse Positional Argument | 17.66 μs | 1.49 μs | 29 | 24.2 KB | 2.34 KB | 31.2 |
-| Parse Repeated Option | — | 2.59 μs | 0 | — | 5.26 KB | 0 |
-| Parse Switch | 57.53 μs | 96.64 ns | 4.12 | 67.93 KB | 144 B | 4.914 |
-| Bind Typed Model | 17.8 μs | 1.53 μs | 29.3 | 24.2 KB | 2.34 KB | 31.2 |
-| Generate Help | 75.98 μs | 92.82 ns | 3.514 | 69.21 KB | 672 B | 9.908 |
-| Error Unknown Option | 26.66 μs | 1.62 μs | 24.7 | 33.86 KB | 3.18 KB | 30.7 |
-| Error Missing Required Value | 24.31 μs | 1.46 μs | 24.5 | 30.59 KB | 3.41 KB | 33.5 |
-| Error Invalid Type | 22.56 μs | 1.85 μs | 28.6 | 25.25 KB | 1.89 KB | 27.5 |
-| Error Missing Required Argument | 16.09 μs | 1.64 μs | 31.9 | 22.75 KB | 2.45 KB | 33 |
+| Parse Option Value | 32.97 μs | 60.33 ns | 4.313 | 32.65 KB | 96 B | 5.989 |
+| Parse Positional Argument | 20.51 μs | 1.71 μs | 28.9 | 24.25 KB | 2.34 KB | 31.2 |
+| Parse Repeated Option | — | 3.11 μs | 0 | — | 5.26 KB | 0 |
+| Parse Switch | 67.66 μs | 112.13 ns | 4.089 | 67.93 KB | 144 B | 4.914 |
+| Bind Typed Model | 21.88 μs | 1.84 μs | 29 | 24.25 KB | 2.34 KB | 31.2 |
+| Generate Help | 94.45 μs | 114.38 ns | 3.495 | 69.25 KB | 672 B | 9.906 |
+| Error Unknown Option | 34.15 μs | 2.04 μs | 24.5 | 33.86 KB | 3.18 KB | 30.7 |
+| Error Missing Required Value | 31.91 μs | 1.77 μs | 23.6 | 30.59 KB | 3.41 KB | 33.5 |
+| Error Invalid Type | 26.82 μs | 2.53 μs | 30.7 | 25.25 KB | 1.89 KB | 27.5 |
+| Error Missing Required Argument | 19.47 μs | 1.97 μs | 31.9 | 22.75 KB | 2.45 KB | 33 |
 
-#### 7. Spectre.Console.Cli — 353 of 2000
+#### 7. Spectre.Console.Cli — 352 of 2000
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Parse Option Value | 44.81 μs | 48.39 ns | 3.32 | 37.53 KB | 96 B | 5.586 |
-| Parse Positional Argument | 33.15 μs | 1.49 μs | 21.2 | 30.2 KB | 2.34 KB | 27.9 |
-| Parse Repeated Option | 47.88 μs | 2.59 μs | 23.3 | 42.24 KB | 5.26 KB | 35.4 |
-| Parse Switch | 86.88 μs | 96.64 ns | 3.352 | 75.96 KB | 144 B | 4.647 |
-| Bind Typed Model | 34.11 μs | 1.53 μs | 21.2 | 30.2 KB | 2.34 KB | 27.9 |
-| Generate Help | 159.91 μs | 92.82 ns | 2.422 | 153.35 KB | 672 B | 6.657 |
-| Error Unknown Option | 87.1 μs | 1.62 μs | 13.7 | 98.85 KB | 3.18 KB | 18 |
-| Error Missing Required Value | 50.14 μs | 1.46 μs | 17.1 | 39.21 KB | 3.41 KB | 29.6 |
-| Error Invalid Type | 44.97 μs | 1.85 μs | 20.3 | 34.15 KB | 1.89 KB | 23.7 |
-| Error Missing Required Argument | 39.38 μs | 1.64 μs | 20.4 | 31.69 KB | 2.45 KB | 27.9 |
+| Parse Option Value | 53.4 μs | 60.33 ns | 3.389 | 37.53 KB | 96 B | 5.586 |
+| Parse Positional Argument | 40.69 μs | 1.71 μs | 20.5 | 30.2 KB | 2.34 KB | 27.9 |
+| Parse Repeated Option | 57.06 μs | 3.11 μs | 23.4 | 42.24 KB | 5.26 KB | 35.4 |
+| Parse Switch | 104.68 μs | 112.13 ns | 3.287 | 75.97 KB | 144 B | 4.647 |
+| Bind Typed Model | 41.8 μs | 1.84 μs | 21 | 30.2 KB | 2.34 KB | 27.9 |
+| Generate Help | 185.41 μs | 114.38 ns | 2.495 | 153.57 KB | 672 B | 6.652 |
+| Error Unknown Option | 111.25 μs | 2.04 μs | 13.6 | 98.86 KB | 3.18 KB | 18 |
+| Error Missing Required Value | 62.46 μs | 1.77 μs | 16.9 | 39.17 KB | 3.41 KB | 29.6 |
+| Error Invalid Type | 58.99 μs | 2.53 μs | 20.7 | 34.15 KB | 1.89 KB | 23.7 |
+| Error Missing Required Argument | 49.94 μs | 1.97 μs | 19.9 | 31.69 KB | 2.45 KB | 27.9 |
 
 #### 8. PowerArgs — 272 of 2000
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Parse Option Value | 62.15 μs | 48.39 ns | 2.819 | 87.24 KB | 96 B | 3.665 |
-| Parse Positional Argument | 31.5 μs | 1.49 μs | 21.7 | 42.41 KB | 2.34 KB | 23.6 |
-| Parse Repeated Option | — | 2.59 μs | 0 | — | 5.26 KB | 0 |
-| Parse Switch | 133.14 μs | 96.64 ns | 2.708 | 189.26 KB | 144 B | 2.944 |
-| Bind Typed Model | 32.64 μs | 1.53 μs | 21.6 | 42.41 KB | 2.34 KB | 23.6 |
-| Generate Help | 587.74 μs | 92.82 ns | 1.263 | 325.14 KB | 672 B | 4.572 |
-| Error Unknown Option | 76.55 μs | 1.62 μs | 14.6 | 101.7 KB | 3.18 KB | 17.7 |
-| Error Missing Required Value | 48.49 μs | 1.46 μs | 17.4 | 64.78 KB | 3.41 KB | 23 |
-| Error Invalid Type | 34.86 μs | 1.85 μs | 23 | 39.81 KB | 1.89 KB | 21.9 |
-| Error Missing Required Argument | 34.14 μs | 1.64 μs | 21.9 | 41.83 KB | 2.45 KB | 24.3 |
+| Parse Option Value | 75.64 μs | 60.33 ns | 2.847 | 87.24 KB | 96 B | 3.665 |
+| Parse Positional Argument | 37.72 μs | 1.71 μs | 21.3 | 42.41 KB | 2.34 KB | 23.6 |
+| Parse Repeated Option | — | 3.11 μs | 0 | — | 5.26 KB | 0 |
+| Parse Switch | 157.02 μs | 112.13 ns | 2.684 | 189.26 KB | 144 B | 2.944 |
+| Bind Typed Model | 39.05 μs | 1.84 μs | 21.7 | 42.41 KB | 2.34 KB | 23.6 |
+| Generate Help | 686.8 μs | 114.38 ns | 1.296 | 325.11 KB | 672 B | 4.572 |
+| Error Unknown Option | 93.23 μs | 2.04 μs | 14.8 | 101.7 KB | 3.18 KB | 17.7 |
+| Error Missing Required Value | 59.95 μs | 1.77 μs | 17.2 | 64.78 KB | 3.41 KB | 23 |
+| Error Invalid Type | 45.01 μs | 2.53 μs | 23.7 | 39.81 KB | 1.89 KB | 21.9 |
+| Error Missing Required Argument | 42.5 μs | 1.97 μs | 21.6 | 41.83 KB | 2.45 KB | 24.3 |
 
-#### 9. Typin — 223 of 2000
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Parse Option Value | 107.01 μs | 48.39 ns | 2.148 | 103.3 KB | 96 B | 3.368 |
-| Parse Positional Argument | 99.89 μs | 1.49 μs | 12.2 | 100.29 KB | 2.34 KB | 15.3 |
-| Parse Repeated Option | 113.18 μs | 2.59 μs | 15.1 | 108.84 KB | 5.26 KB | 22 |
-| Parse Switch | 197.95 μs | 96.64 ns | 2.221 | 206.93 KB | 144 B | 2.816 |
-| Bind Typed Model | 101.68 μs | 1.53 μs | 12.3 | 100.29 KB | 2.34 KB | 15.3 |
-| Generate Help | 118.25 μs | 92.82 ns | 2.817 | 117.36 KB | 672 B | 7.609 |
-| Error Unknown Option | 122.07 μs | 1.62 μs | 11.5 | 112.37 KB | 3.18 KB | 16.9 |
-| Error Missing Required Value | 124.24 μs | 1.46 μs | 10.8 | 111.91 KB | 3.41 KB | 17.5 |
-| Error Invalid Type | 122.44 μs | 1.85 μs | 12.3 | 110.46 KB | 1.89 KB | 13.2 |
-| Error Missing Required Argument | 114.23 μs | 1.64 μs | 12 | 108.04 KB | 2.45 KB | 15.1 |
-
-#### 10. CliFx — 206 of 2000
+#### 9. Typin — 222 of 2000
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Parse Option Value | 21.79 μs | 48.39 ns | 4.761 | 52.79 KB | 96 B | 4.711 |
-| Parse Positional Argument | 21.79 μs | 1.49 μs | 26.1 | 51.59 KB | 2.34 KB | 21.4 |
-| Parse Repeated Option | 22.65 μs | 2.59 μs | 33.8 | 54.76 KB | 5.26 KB | 31 |
-| Parse Switch | 43.29 μs | 96.64 ns | 4.749 | 106.06 KB | 144 B | 3.933 |
-| Bind Typed Model | 21.13 μs | 1.53 μs | 26.9 | 51.59 KB | 2.34 KB | 21.4 |
-| Generate Help | 1.68 ms | 92.82 ns | 0.747 | 10.34 MB | 672 B | 0.801 |
-| Error Unknown Option | 695.86 μs | 1.62 μs | 4.83 | 2.87 MB | 3.18 KB | 3.3 |
-| Error Missing Required Value | 460.9 μs | 1.46 μs | 5.629 | 3.95 MB | 3.41 KB | 2.91 |
-| Error Invalid Type | 3.51 ms | 1.85 μs | 2.295 | 19.5 MB | 1.89 KB | 0.979 |
-| Error Missing Required Argument | 1.43 ms | 1.64 μs | 3.39 | 7.49 MB | 2.45 KB | 1.797 |
+| Parse Option Value | 123.24 μs | 60.33 ns | 2.231 | 103.31 KB | 96 B | 3.368 |
+| Parse Positional Argument | 117.78 μs | 1.71 μs | 12.1 | 100.3 KB | 2.34 KB | 15.3 |
+| Parse Repeated Option | 132.78 μs | 3.11 μs | 15.3 | 108.87 KB | 5.26 KB | 22 |
+| Parse Switch | 246.49 μs | 112.13 ns | 2.142 | 206.94 KB | 144 B | 2.815 |
+| Bind Typed Model | 127.48 μs | 1.84 μs | 12 | 100.31 KB | 2.34 KB | 15.3 |
+| Generate Help | 138.09 μs | 114.38 ns | 2.891 | 117.37 KB | 672 B | 7.609 |
+| Error Unknown Option | 164.06 μs | 2.04 μs | 11.2 | 112.39 KB | 3.18 KB | 16.9 |
+| Error Missing Required Value | 154.26 μs | 1.77 μs | 10.7 | 111.92 KB | 3.41 KB | 17.5 |
+| Error Invalid Type | 160.97 μs | 2.53 μs | 12.5 | 110.47 KB | 1.89 KB | 13.2 |
+| Error Missing Required Argument | 143 μs | 1.97 μs | 11.8 | 108.05 KB | 2.45 KB | 15.1 |
 
-#### 11. Cocona — 84 of 2000
+#### 10. CliFx — 205 of 2000
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Parse Option Value | 765.13 μs | 48.39 ns | 0.803 | 299.06 KB | 96 B | 1.979 |
-| Parse Positional Argument | 816.07 μs | 1.49 μs | 4.27 | 295.94 KB | 2.34 KB | 8.929 |
-| Parse Repeated Option | 806.29 μs | 2.59 μs | 5.671 | 299.59 KB | 5.26 KB | 13.3 |
-| Parse Switch | 1.53 ms | 96.64 ns | 0.8 | 598.1 KB | 144 B | 1.656 |
-| Bind Typed Model | 818.26 μs | 1.53 μs | 4.323 | 296.2 KB | 2.34 KB | 8.925 |
-| Generate Help | 807.86 μs | 92.82 ns | 1.078 | 315.08 KB | 672 B | 4.644 |
-| Error Unknown Option | 1.67 ms | 1.62 μs | 3.116 | 1.14 MB | 3.18 KB | 5.249 |
-| Error Missing Required Value | 2.34 ms | 1.46 μs | 2.496 | 1.78 MB | 3.41 KB | 4.336 |
-| Error Invalid Type | 2.64 ms | 1.85 μs | 2.647 | 1.9 MB | 1.89 KB | 3.137 |
-| Error Missing Required Argument | 2.31 ms | 1.64 μs | 2.668 | 1.58 MB | 2.45 KB | 3.908 |
+| Parse Option Value | 25.14 μs | 60.33 ns | 4.939 | 52.79 KB | 96 B | 4.711 |
+| Parse Positional Argument | 24.99 μs | 1.71 μs | 26.2 | 51.59 KB | 2.34 KB | 21.4 |
+| Parse Repeated Option | 26.25 μs | 3.11 μs | 34.4 | 54.76 KB | 5.26 KB | 31 |
+| Parse Switch | 54.76 μs | 112.13 ns | 4.545 | 106.06 KB | 144 B | 3.933 |
+| Bind Typed Model | 26.4 μs | 1.84 μs | 26.4 | 51.59 KB | 2.34 KB | 21.4 |
+| Generate Help | 1.33 ms | 114.38 ns | 0.932 | 12.94 MB | 672 B | 0.716 |
+| Error Unknown Option | 631.21 μs | 2.04 μs | 5.69 | 4.46 MB | 3.18 KB | 2.65 |
+| Error Missing Required Value | 862.09 μs | 1.77 μs | 4.536 | 4.24 MB | 3.41 KB | 2.812 |
+| Error Invalid Type | 6.77 ms | 2.53 μs | 1.932 | 22.81 MB | 1.89 KB | 0.905 |
+| Error Missing Required Argument | 1.26 ms | 1.97 μs | 3.962 | 6.66 MB | 2.45 KB | 1.905 |
+
+#### 11. Cocona — 86 of 2000
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Parse Option Value | 916.25 μs | 60.33 ns | 0.818 | 299.25 KB | 96 B | 1.979 |
+| Parse Positional Argument | 951.58 μs | 1.71 μs | 4.245 | 296.37 KB | 2.34 KB | 8.922 |
+| Parse Repeated Option | 929.46 μs | 3.11 μs | 5.787 | 299.81 KB | 5.26 KB | 13.3 |
+| Parse Switch | 1.91 ms | 112.13 ns | 0.769 | 598.5 KB | 144 B | 1.656 |
+| Bind Typed Model | 1.02 ms | 1.84 μs | 4.237 | 296.37 KB | 2.34 KB | 8.922 |
+| Generate Help | 1.04 ms | 114.38 ns | 1.052 | 315.7 KB | 672 B | 4.64 |
+| Error Unknown Option | 1.91 ms | 2.04 μs | 3.272 | 968.57 KB | 3.18 KB | 5.751 |
+| Error Missing Required Value | 2.59 ms | 1.77 μs | 2.617 | 1.39 MB | 3.41 KB | 4.906 |
+| Error Invalid Type | 3.24 ms | 2.53 μs | 2.795 | 1.63 MB | 1.89 KB | 3.386 |
+| Error Missing Required Argument | 2.62 ms | 1.97 μs | 2.744 | 1.39 MB | 2.45 KB | 4.169 |
 
 </details>
 

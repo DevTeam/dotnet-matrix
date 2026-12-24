@@ -1,0 +1,2956 @@
+// Validating benchmarks:
+// ***** BenchmarkRunner: Start   *****
+// ***** Found 33 benchmark(s) in total *****
+// ***** Building 1 exe(s) in Parallel: Start   *****
+// start dotnet restore gen.csproj /p:ArtifactsPath=/home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/a /p:MatrixMode=Benchmark /p:BenchmarkDotNetGatherReferences=true --nodeReuse:false /p:UseSharedCompilation=false /p:Deterministic=true /p:Optimize=true in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1
+// command took 2.96 sec and exited with 0
+// start dotnet build gen.csproj -f net11.0 -c Release /p:ArtifactsPath=/home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/a /p:MatrixMode=Benchmark /p:BenchmarkDotNetGatherReferences=true --no-restore --nodeReuse:false /p:UseSharedCompilation=false /p:Deterministic=true /p:Optimize=true in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1
+// command took 13.83 sec and exited with 0
+// start dotnet build gen.csproj -f net11.0 -c Release /p:ArtifactsPath=/home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/a /p:MatrixMode=Benchmark --nodeReuse:false /p:UseSharedCompilation=false /p:Deterministic=true /p:Optimize=true in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1
+// command took 6.12 sec and exited with 0
+// ***** Done, took 00:00:23 (23.06 sec)   *****
+// Found 6 benchmarks:
+//   FormulaCachedValue.ClosedXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   FormulaCachedValue.ExcelDataReader: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   FormulaCachedValue.MiniExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   FormulaCachedValue.Npoi: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   FormulaCachedValue.OpenXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   FormulaCachedValue.SylvanDataExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+// **************************
+// Benchmark: FormulaCachedValue.ClosedXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 32855 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.FormulaCachedValue.ClosedXml --job Quick --diagnoserRunMode 3 --benchmarkId 0 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 417293852.00 ns, 417.2939 ms/op
+WorkloadJitting  2: 1 op, 104979082.00 ns, 104.9791 ms/op
+WorkloadJitting  3: 30 op, 1371196333.00 ns, 45.7065 ms/op
+WorkloadJitting  4: 30 op, 823446808.00 ns, 27.4482 ms/op
+WorkloadJitting  5: 1 op, 25996460.00 ns, 25.9965 ms/op
+
+WorkloadPilot    1: 1 op, 25479395.00 ns, 25.4794 ms/op
+
+WorkloadPilot    1: 2 op, 59784423.00 ns, 29.8922 ms/op
+WorkloadPilot    2: 8 op, 208021355.00 ns, 26.0027 ms/op
+WorkloadPilot    3: 10 op, 261058163.00 ns, 26.1058 ms/op
+
+WorkloadWarmup   1: 10 op, 270012324.00 ns, 27.0012 ms/op
+WorkloadWarmup   2: 10 op, 263407097.00 ns, 26.3407 ms/op
+WorkloadWarmup   3: 10 op, 277510634.00 ns, 27.7511 ms/op
+WorkloadWarmup   4: 10 op, 260164826.00 ns, 26.0165 ms/op
+WorkloadWarmup   5: 10 op, 262626410.00 ns, 26.2626 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 10 op, 318462150.00 ns, 31.8462 ms/op
+WorkloadActual   2: 10 op, 309584537.00 ns, 30.9585 ms/op
+WorkloadActual   3: 10 op, 264728104.00 ns, 26.4728 ms/op
+WorkloadActual   4: 10 op, 270985484.00 ns, 27.0985 ms/op
+WorkloadActual   5: 10 op, 278544241.00 ns, 27.8544 ms/op
+WorkloadActual   6: 10 op, 264670415.00 ns, 26.4670 ms/op
+WorkloadActual   7: 10 op, 261634107.00 ns, 26.1634 ms/op
+WorkloadActual   8: 10 op, 260899816.00 ns, 26.0900 ms/op
+WorkloadActual   9: 10 op, 259354951.00 ns, 25.9355 ms/op
+WorkloadActual  10: 10 op, 258116410.00 ns, 25.8116 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 10 op, 289550437.00 ns, 28.9550 ms/op
+WorkloadResult   1: 10 op, 264728104.00 ns, 26.4728 ms/op
+WorkloadResult   2: 10 op, 270985484.00 ns, 27.0985 ms/op
+WorkloadResult   3: 10 op, 278544241.00 ns, 27.8544 ms/op
+WorkloadResult   4: 10 op, 264670415.00 ns, 26.4670 ms/op
+WorkloadResult   5: 10 op, 261634107.00 ns, 26.1634 ms/op
+WorkloadResult   6: 10 op, 260899816.00 ns, 26.0900 ms/op
+WorkloadResult   7: 10 op, 259354951.00 ns, 25.9355 ms/op
+WorkloadResult   8: 10 op, 258116410.00 ns, 25.8116 ms/op
+// GC:  5 3 0 95045824 10
+
+// AfterAll
+// Benchmark Process 4774 has exited with code 0.
+
+Mean = 26.487 ms, StdErr = 0.242 ms (0.91%), N = 8, StdDev = 0.683 ms
+Min = 25.812 ms, Q1 = 26.051 ms, Median = 26.315 ms, Q3 = 26.629 ms, Max = 27.854 ms
+IQR = 0.578 ms, LowerFence = 25.185 ms, UpperFence = 27.496 ms
+ConfidenceInterval = [25.180 ms; 27.793 ms] (CI 99.9%), Margin = 1.306 ms (4.93% of Mean)
+Skewness = 0.87, Kurtosis = 2.28, MValue = 2
+
+// ** Remained 32 (97.0 %) benchmark(s) to run. Estimated finish 2026-12-24 13:58 (0h 5m from now) **
+// **************************
+// Benchmark: FormulaCachedValue.ExcelDataReader: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 36877 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.FormulaCachedValue.ExcelDataReader --job Quick --diagnoserRunMode 3 --benchmarkId 1 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 48971369.00 ns, 48.9714 ms/op
+WorkloadJitting  2: 30 op, 401146545.00 ns, 13.3716 ms/op
+WorkloadJitting  3: 30 op, 118726818.00 ns, 3.9576 ms/op
+WorkloadJitting  4: 1 op, 3520572.00 ns, 3.5206 ms/op
+
+WorkloadPilot    1: 1 op, 3396731.00 ns, 3.3967 ms/op
+
+WorkloadPilot    1: 16 op, 55802442.00 ns, 3.4877 ms/op
+WorkloadPilot    2: 80 op, 269288161.00 ns, 3.3661 ms/op
+
+WorkloadWarmup   1: 80 op, 268678926.00 ns, 3.3585 ms/op
+WorkloadWarmup   2: 80 op, 266878224.00 ns, 3.3360 ms/op
+WorkloadWarmup   3: 80 op, 265960607.00 ns, 3.3245 ms/op
+WorkloadWarmup   4: 80 op, 267569871.00 ns, 3.3446 ms/op
+WorkloadWarmup   5: 80 op, 265829081.00 ns, 3.3229 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 80 op, 265566451.00 ns, 3.3196 ms/op
+WorkloadActual   2: 80 op, 265875518.00 ns, 3.3234 ms/op
+WorkloadActual   3: 80 op, 268511098.00 ns, 3.3564 ms/op
+WorkloadActual   4: 80 op, 270388834.00 ns, 3.3799 ms/op
+WorkloadActual   5: 80 op, 267191365.00 ns, 3.3399 ms/op
+WorkloadActual   6: 80 op, 266347619.00 ns, 3.3293 ms/op
+WorkloadActual   7: 80 op, 275153303.00 ns, 3.4394 ms/op
+WorkloadActual   8: 80 op, 271500289.00 ns, 3.3938 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 80 op, 268046370.00 ns, 3.3506 ms/op
+WorkloadResult   1: 80 op, 265566451.00 ns, 3.3196 ms/op
+WorkloadResult   2: 80 op, 265875518.00 ns, 3.3234 ms/op
+WorkloadResult   3: 80 op, 268511098.00 ns, 3.3564 ms/op
+WorkloadResult   4: 80 op, 270388834.00 ns, 3.3799 ms/op
+WorkloadResult   5: 80 op, 267191365.00 ns, 3.3399 ms/op
+WorkloadResult   6: 80 op, 266347619.00 ns, 3.3293 ms/op
+WorkloadResult   7: 80 op, 275153303.00 ns, 3.4394 ms/op
+WorkloadResult   8: 80 op, 271500289.00 ns, 3.3938 ms/op
+// GC:  5 1 0 90686720 80
+
+// AfterAll
+// Benchmark Process 4796 has exited with code 0.
+
+Mean = 3.360 ms, StdErr = 0.015 ms (0.44%), N = 8, StdDev = 0.042 ms
+Min = 3.320 ms, Q1 = 3.328 ms, Median = 3.348 ms, Q3 = 3.383 ms, Max = 3.439 ms
+IQR = 0.055 ms, LowerFence = 3.245 ms, UpperFence = 3.467 ms
+ConfidenceInterval = [3.280 ms; 3.440 ms] (CI 99.9%), Margin = 0.080 ms (2.37% of Mean)
+Skewness = 0.67, Kurtosis = 1.92, MValue = 2
+
+// ** Remained 31 (93.9 %) benchmark(s) to run. Estimated finish 2026-12-24 13:57 (0h 4m from now) **
+// **************************
+// Benchmark: FormulaCachedValue.MiniExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 40521 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.FormulaCachedValue.MiniExcel --job Quick --diagnoserRunMode 3 --benchmarkId 2 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 34262793.00 ns, 34.2628 ms/op
+WorkloadJitting  2: 30 op, 84377700.00 ns, 2.8126 ms/op
+WorkloadJitting  3: 30 op, 64122025.00 ns, 2.1374 ms/op
+WorkloadJitting  4: 1 op, 1294136.00 ns, 1.2941 ms/op
+
+WorkloadPilot    1: 1 op, 1065178.00 ns, 1.0652 ms/op
+
+WorkloadPilot    1: 16 op, 18129225.00 ns, 1.1331 ms/op
+WorkloadPilot    2: 224 op, 218886917.00 ns, 977.1737 us/op
+WorkloadPilot    3: 256 op, 251553139.00 ns, 982.6294 us/op
+
+WorkloadWarmup   1: 256 op, 251818752.00 ns, 983.6670 us/op
+WorkloadWarmup   2: 256 op, 250528805.00 ns, 978.6281 us/op
+WorkloadWarmup   3: 256 op, 251349577.00 ns, 981.8343 us/op
+WorkloadWarmup   4: 256 op, 251050539.00 ns, 980.6662 us/op
+WorkloadWarmup   5: 256 op, 251780140.00 ns, 983.5162 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 256 op, 252742345.00 ns, 987.2748 us/op
+WorkloadActual   2: 256 op, 250528044.00 ns, 978.6252 us/op
+WorkloadActual   3: 256 op, 249049665.00 ns, 972.8503 us/op
+WorkloadActual   4: 256 op, 261228119.00 ns, 1.0204 ms/op
+WorkloadActual   5: 256 op, 254555198.00 ns, 994.3562 us/op
+WorkloadActual   6: 256 op, 252515762.00 ns, 986.3897 us/op
+WorkloadActual   7: 256 op, 249758868.00 ns, 975.6206 us/op
+WorkloadActual   8: 256 op, 253973663.00 ns, 992.0846 us/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 256 op, 264765338.00 ns, 1.0342 ms/op
+WorkloadResult   1: 256 op, 252742345.00 ns, 987.2748 us/op
+WorkloadResult   2: 256 op, 250528044.00 ns, 978.6252 us/op
+WorkloadResult   3: 256 op, 249049665.00 ns, 972.8503 us/op
+WorkloadResult   4: 256 op, 254555198.00 ns, 994.3562 us/op
+WorkloadResult   5: 256 op, 252515762.00 ns, 986.3897 us/op
+WorkloadResult   6: 256 op, 249758868.00 ns, 975.6206 us/op
+WorkloadResult   7: 256 op, 253973663.00 ns, 992.0846 us/op
+// GC:  18 11 0 313808040 256
+
+// AfterAll
+// Benchmark Process 4811 has exited with code 0.
+
+Mean = 983.886 μs, StdErr = 3.133 μs (0.32%), N = 7, StdDev = 8.290 μs
+Min = 972.850 μs, Q1 = 977.123 μs, Median = 986.390 μs, Q3 = 989.680 μs, Max = 994.356 μs
+IQR = 12.557 μs, LowerFence = 958.288 μs, UpperFence = 1,008.515 μs
+ConfidenceInterval = [965.214 μs; 1,002.558 μs] (CI 99.9%), Margin = 18.672 μs (1.90% of Mean)
+Skewness = -0.08, Kurtosis = 1.12, MValue = 2
+
+// ** Remained 30 (90.9 %) benchmark(s) to run. Estimated finish 2026-12-24 13:57 (0h 3m from now) **
+// **************************
+// Benchmark: FormulaCachedValue.Npoi: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 39381 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.FormulaCachedValue.Npoi --job Quick --diagnoserRunMode 3 --benchmarkId 3 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 131198841.00 ns, 131.1988 ms/op
+WorkloadJitting  2: 30 op, 163919879.00 ns, 5.4640 ms/op
+WorkloadJitting  3: 30 op, 91718404.00 ns, 3.0573 ms/op
+WorkloadJitting  4: 1 op, 2815415.00 ns, 2.8154 ms/op
+
+WorkloadPilot    1: 1 op, 2164260.00 ns, 2.1643 ms/op
+
+WorkloadPilot    1: 16 op, 33500266.00 ns, 2.0938 ms/op
+WorkloadPilot    2: 128 op, 264469487.00 ns, 2.0662 ms/op
+
+WorkloadWarmup   1: 128 op, 261676914.00 ns, 2.0444 ms/op
+WorkloadWarmup   2: 128 op, 255838404.00 ns, 1.9987 ms/op
+WorkloadWarmup   3: 128 op, 259343468.00 ns, 2.0261 ms/op
+WorkloadWarmup   4: 128 op, 257856983.00 ns, 2.0145 ms/op
+WorkloadWarmup   5: 128 op, 258720208.00 ns, 2.0213 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 128 op, 258208638.00 ns, 2.0173 ms/op
+WorkloadActual   2: 128 op, 264575907.00 ns, 2.0670 ms/op
+WorkloadActual   3: 128 op, 258046646.00 ns, 2.0160 ms/op
+WorkloadActual   4: 128 op, 261329260.00 ns, 2.0416 ms/op
+WorkloadActual   5: 128 op, 261846695.00 ns, 2.0457 ms/op
+WorkloadActual   6: 128 op, 264729964.00 ns, 2.0682 ms/op
+WorkloadActual   7: 128 op, 259997355.00 ns, 2.0312 ms/op
+WorkloadActual   8: 128 op, 260715144.00 ns, 2.0368 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 128 op, 268951828.00 ns, 2.1012 ms/op
+WorkloadResult   1: 128 op, 258208638.00 ns, 2.0173 ms/op
+WorkloadResult   2: 128 op, 264575907.00 ns, 2.0670 ms/op
+WorkloadResult   3: 128 op, 258046646.00 ns, 2.0160 ms/op
+WorkloadResult   4: 128 op, 261329260.00 ns, 2.0416 ms/op
+WorkloadResult   5: 128 op, 261846695.00 ns, 2.0457 ms/op
+WorkloadResult   6: 128 op, 264729964.00 ns, 2.0682 ms/op
+WorkloadResult   7: 128 op, 259997355.00 ns, 2.0312 ms/op
+WorkloadResult   8: 128 op, 260715144.00 ns, 2.0368 ms/op
+// GC:  36 36 36 157555936 128
+
+// AfterAll
+// Benchmark Process 4828 has exited with code 0.
+
+Mean = 2.040 ms, StdErr = 0.007 ms (0.34%), N = 8, StdDev = 0.020 ms
+Min = 2.016 ms, Q1 = 2.028 ms, Median = 2.039 ms, Q3 = 2.051 ms, Max = 2.068 ms
+IQR = 0.023 ms, LowerFence = 1.993 ms, UpperFence = 2.086 ms
+ConfidenceInterval = [2.003 ms; 2.078 ms] (CI 99.9%), Margin = 0.038 ms (1.85% of Mean)
+Skewness = 0.19, Kurtosis = 1.42, MValue = 2
+
+// ** Remained 29 (87.9 %) benchmark(s) to run. Estimated finish 2026-12-24 13:57 (0h 3m from now) **
+// **************************
+// Benchmark: FormulaCachedValue.OpenXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 45507 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.FormulaCachedValue.OpenXml --job Quick --diagnoserRunMode 3 --benchmarkId 4 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 41036629.00 ns, 41.0366 ms/op
+WorkloadJitting  2: 30 op, 63905701.00 ns, 2.1302 ms/op
+WorkloadJitting  3: 30 op, 38413403.00 ns, 1.2804 ms/op
+WorkloadJitting  4: 1 op, 2352301.00 ns, 2.3523 ms/op
+
+WorkloadPilot    1: 1 op, 1019643.00 ns, 1.0196 ms/op
+
+WorkloadPilot    1: 16 op, 12915939.00 ns, 807.2462 us/op
+WorkloadPilot    2: 320 op, 257563302.00 ns, 804.8853 us/op
+
+WorkloadWarmup   1: 320 op, 219027155.00 ns, 684.4599 us/op
+WorkloadWarmup   2: 320 op, 239274842.00 ns, 747.7339 us/op
+WorkloadWarmup   3: 320 op, 212776538.00 ns, 664.9267 us/op
+WorkloadWarmup   4: 320 op, 203318593.00 ns, 635.3706 us/op
+WorkloadWarmup   5: 320 op, 202901225.00 ns, 634.0663 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 320 op, 221047994.00 ns, 690.7750 us/op
+WorkloadActual   2: 320 op, 208525495.00 ns, 651.6422 us/op
+WorkloadActual   3: 320 op, 229219364.00 ns, 716.3105 us/op
+WorkloadActual   4: 320 op, 237484239.00 ns, 742.1382 us/op
+WorkloadActual   5: 320 op, 215225709.00 ns, 672.5803 us/op
+WorkloadActual   6: 320 op, 200160106.00 ns, 625.5003 us/op
+WorkloadActual   7: 320 op, 212159118.00 ns, 662.9972 us/op
+WorkloadActual   8: 320 op, 209172929.00 ns, 653.6654 us/op
+WorkloadActual   9: 320 op, 221808695.00 ns, 693.1522 us/op
+WorkloadActual  10: 320 op, 218563119.00 ns, 683.0097 us/op
+WorkloadActual  11: 320 op, 209284965.00 ns, 654.0155 us/op
+WorkloadActual  12: 320 op, 220095417.00 ns, 687.7982 us/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 320 op, 225424801.00 ns, 704.4525 us/op
+WorkloadResult   1: 320 op, 221047994.00 ns, 690.7750 us/op
+WorkloadResult   2: 320 op, 208525495.00 ns, 651.6422 us/op
+WorkloadResult   3: 320 op, 229219364.00 ns, 716.3105 us/op
+WorkloadResult   4: 320 op, 237484239.00 ns, 742.1382 us/op
+WorkloadResult   5: 320 op, 215225709.00 ns, 672.5803 us/op
+WorkloadResult   6: 320 op, 200160106.00 ns, 625.5003 us/op
+WorkloadResult   7: 320 op, 212159118.00 ns, 662.9972 us/op
+WorkloadResult   8: 320 op, 209172929.00 ns, 653.6654 us/op
+WorkloadResult   9: 320 op, 221808695.00 ns, 693.1522 us/op
+WorkloadResult  10: 320 op, 218563119.00 ns, 683.0097 us/op
+WorkloadResult  11: 320 op, 209284965.00 ns, 654.0155 us/op
+WorkloadResult  12: 320 op, 220095417.00 ns, 687.7982 us/op
+// GC:  4 0 0 75430600 320
+
+// AfterAll
+// Benchmark Process 4846 has exited with code 0.
+
+Mean = 677.799 μs, StdErr = 9.115 μs (1.34%), N = 12, StdDev = 31.576 μs
+Min = 625.500 μs, Q1 = 653.928 μs, Median = 677.795 μs, Q3 = 691.369 μs, Max = 742.138 μs
+IQR = 37.441 μs, LowerFence = 597.766 μs, UpperFence = 747.531 μs
+ConfidenceInterval = [637.354 μs; 718.243 μs] (CI 99.9%), Margin = 40.444 μs (5.97% of Mean)
+Skewness = 0.37, Kurtosis = 2.35, MValue = 2
+
+// ** Remained 28 (84.8 %) benchmark(s) to run. Estimated finish 2026-12-24 13:57 (0h 3m from now) **
+// **************************
+// Benchmark: FormulaCachedValue.SylvanDataExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 41669 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.FormulaCachedValue.SylvanDataExcel --job Quick --diagnoserRunMode 3 --benchmarkId 5 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 21134304.00 ns, 21.1343 ms/op
+WorkloadJitting  2: 30 op, 15862434.00 ns, 528.7478 us/op
+WorkloadJitting  3: 30 op, 16944574.00 ns, 564.8191 us/op
+WorkloadJitting  4: 1 op, 655444.00 ns, 655.4440 us/op
+
+WorkloadPilot    1: 1 op, 327141.00 ns, 327.1410 us/op
+
+WorkloadPilot    1: 16 op, 5797450.00 ns, 362.3406 us/op
+WorkloadPilot    2: 704 op, 194099740.00 ns, 275.7099 us/op
+WorkloadPilot    3: 912 op, 250759464.00 ns, 274.9556 us/op
+
+WorkloadWarmup   1: 912 op, 264197765.00 ns, 289.6905 us/op
+WorkloadWarmup   2: 912 op, 257893528.00 ns, 282.7780 us/op
+WorkloadWarmup   3: 912 op, 252543233.00 ns, 276.9114 us/op
+WorkloadWarmup   4: 912 op, 251521647.00 ns, 275.7913 us/op
+WorkloadWarmup   5: 912 op, 253054056.00 ns, 277.4716 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 912 op, 261977581.00 ns, 287.2561 us/op
+WorkloadActual   2: 912 op, 254980272.00 ns, 279.5836 us/op
+WorkloadActual   3: 912 op, 251099028.00 ns, 275.3279 us/op
+WorkloadActual   4: 912 op, 253577523.00 ns, 278.0455 us/op
+WorkloadActual   5: 912 op, 246272800.00 ns, 270.0360 us/op
+WorkloadActual   6: 912 op, 257546381.00 ns, 282.3973 us/op
+WorkloadActual   7: 912 op, 258068425.00 ns, 282.9698 us/op
+WorkloadActual   8: 912 op, 259475611.00 ns, 284.5127 us/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 912 op, 251388117.00 ns, 275.6449 us/op
+WorkloadResult   1: 912 op, 261977581.00 ns, 287.2561 us/op
+WorkloadResult   2: 912 op, 254980272.00 ns, 279.5836 us/op
+WorkloadResult   3: 912 op, 251099028.00 ns, 275.3279 us/op
+WorkloadResult   4: 912 op, 253577523.00 ns, 278.0455 us/op
+WorkloadResult   5: 912 op, 246272800.00 ns, 270.0360 us/op
+WorkloadResult   6: 912 op, 257546381.00 ns, 282.3973 us/op
+WorkloadResult   7: 912 op, 258068425.00 ns, 282.9698 us/op
+WorkloadResult   8: 912 op, 259475611.00 ns, 284.5127 us/op
+// GC:  75 75 75 460894960 912
+
+// AfterAll
+// Benchmark Process 4866 has exited with code 0.
+
+Mean = 280.016 μs, StdErr = 1.949 μs (0.70%), N = 8, StdDev = 5.512 μs
+Min = 270.036 μs, Q1 = 277.366 μs, Median = 280.990 μs, Q3 = 283.356 μs, Max = 287.256 μs
+IQR = 5.989 μs, LowerFence = 268.382 μs, UpperFence = 292.340 μs
+ConfidenceInterval = [269.477 μs; 290.555 μs] (CI 99.9%), Margin = 10.539 μs (3.76% of Mean)
+Skewness = -0.44, Kurtosis = 1.85, MValue = 2
+
+// ** Remained 27 (81.8 %) benchmark(s) to run. Estimated finish 2026-12-24 13:56 (0h 3m from now) **
+// ***** BenchmarkRunner: Finish  *****
+
+// * Export *
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.FormulaCachedValue-report.csv
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.FormulaCachedValue-report-github.md
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.FormulaCachedValue-report.html
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.FormulaCachedValue-report-full.json
+
+// * Detailed results *
+FormulaCachedValue.SylvanDataExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 280.016 μs, StdErr = 1.949 μs (0.70%), N = 8, StdDev = 5.512 μs
+Min = 270.036 μs, Q1 = 277.366 μs, Median = 280.990 μs, Q3 = 283.356 μs, Max = 287.256 μs
+IQR = 5.989 μs, LowerFence = 268.382 μs, UpperFence = 292.340 μs
+ConfidenceInterval = [269.477 μs; 290.555 μs] (CI 99.9%), Margin = 10.539 μs (3.76% of Mean)
+Skewness = -0.44, Kurtosis = 1.85, MValue = 2
+-------------------- Histogram --------------------
+[269.065 μs ; 277.662 μs) | @@
+[277.662 μs ; 284.896 μs) | @@@@@
+[284.896 μs ; 290.873 μs) | @
+---------------------------------------------------
+
+FormulaCachedValue.OpenXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 677.799 μs, StdErr = 9.115 μs (1.34%), N = 12, StdDev = 31.576 μs
+Min = 625.500 μs, Q1 = 653.928 μs, Median = 677.795 μs, Q3 = 691.369 μs, Max = 742.138 μs
+IQR = 37.441 μs, LowerFence = 597.766 μs, UpperFence = 747.531 μs
+ConfidenceInterval = [637.354 μs; 718.243 μs] (CI 99.9%), Margin = 40.444 μs (5.97% of Mean)
+Skewness = 0.37, Kurtosis = 2.35, MValue = 2
+-------------------- Histogram --------------------
+[607.398 μs ; 643.603 μs) | @
+[643.603 μs ; 687.822 μs) | @@@@@@@
+[687.822 μs ; 721.645 μs) | @@@
+[721.645 μs ; 760.241 μs) | @
+---------------------------------------------------
+
+FormulaCachedValue.MiniExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 983.886 μs, StdErr = 3.133 μs (0.32%), N = 7, StdDev = 8.290 μs
+Min = 972.850 μs, Q1 = 977.123 μs, Median = 986.390 μs, Q3 = 989.680 μs, Max = 994.356 μs
+IQR = 12.557 μs, LowerFence = 958.288 μs, UpperFence = 1,008.515 μs
+ConfidenceInterval = [965.214 μs; 1,002.558 μs] (CI 99.9%), Margin = 18.672 μs (1.90% of Mean)
+Skewness = -0.08, Kurtosis = 1.12, MValue = 2
+-------------------- Histogram --------------------
+[967.162 μs ; 1,000.044 μs) | @@@@@@@
+---------------------------------------------------
+
+FormulaCachedValue.Npoi: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 2.040 ms, StdErr = 0.007 ms (0.34%), N = 8, StdDev = 0.020 ms
+Min = 2.016 ms, Q1 = 2.028 ms, Median = 2.039 ms, Q3 = 2.051 ms, Max = 2.068 ms
+IQR = 0.023 ms, LowerFence = 1.993 ms, UpperFence = 2.086 ms
+ConfidenceInterval = [2.003 ms; 2.078 ms] (CI 99.9%), Margin = 0.038 ms (1.85% of Mean)
+Skewness = 0.19, Kurtosis = 1.42, MValue = 2
+-------------------- Histogram --------------------
+[2.009 ms ; 2.081 ms) | @@@@@@@@
+---------------------------------------------------
+
+FormulaCachedValue.ExcelDataReader: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 3.360 ms, StdErr = 0.015 ms (0.44%), N = 8, StdDev = 0.042 ms
+Min = 3.320 ms, Q1 = 3.328 ms, Median = 3.348 ms, Q3 = 3.383 ms, Max = 3.439 ms
+IQR = 0.055 ms, LowerFence = 3.245 ms, UpperFence = 3.467 ms
+ConfidenceInterval = [3.280 ms; 3.440 ms] (CI 99.9%), Margin = 0.080 ms (2.37% of Mean)
+Skewness = 0.67, Kurtosis = 1.92, MValue = 2
+-------------------- Histogram --------------------
+[3.305 ms ; 3.467 ms) | @@@@@@@@
+---------------------------------------------------
+
+FormulaCachedValue.ClosedXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 26.487 ms, StdErr = 0.242 ms (0.91%), N = 8, StdDev = 0.683 ms
+Min = 25.812 ms, Q1 = 26.051 ms, Median = 26.315 ms, Q3 = 26.629 ms, Max = 27.854 ms
+IQR = 0.578 ms, LowerFence = 25.185 ms, UpperFence = 27.496 ms
+ConfidenceInterval = [25.180 ms; 27.793 ms] (CI 99.9%), Margin = 1.306 ms (4.93% of Mean)
+Skewness = 0.87, Kurtosis = 2.28, MValue = 2
+-------------------- Histogram --------------------
+[25.694 ms ; 26.591 ms) | @@@@@@
+[26.591 ms ; 27.925 ms) | @@
+---------------------------------------------------
+
+// * Summary *
+
+BenchmarkDotNet v0.16.0-preview.2, Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)
+AMD EPYC 7763 3.24GHz, 1 CPU, 4 logical and 2 physical cores
+Memory: 15.61 GB Total, 0.79 GB Available
+.NET SDK 11.0.101
+  [Host] : .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+  Quick  : .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+
+Job=Quick  MaxRelativeError=0.05  Arguments=/p:MatrixMode=Benchmark  
+IterationTime=250ms  MaxIterationCount=12  MaxWarmupIterationCount=5  
+MinIterationCount=8  MinWarmupIterationCount=3  
+
+| Method          | Mean        | Error       | StdDev    | Gen0     | Gen1     | Gen2     | Allocated  |
+|---------------- |------------:|------------:|----------:|---------:|---------:|---------:|-----------:|
+| SylvanDataExcel |    280.0 μs |    10.54 μs |   5.51 μs |  82.2368 |  82.2368 |  82.2368 |  493.52 KB |
+| OpenXml         |    677.8 μs |    40.44 μs |  31.58 μs |  12.5000 |        - |        - |   230.2 KB |
+| MiniExcel       |    983.9 μs |    18.67 μs |   8.29 μs |  70.3125 |  42.9688 |        - | 1197.08 KB |
+| Npoi            |  2,040.5 μs |    37.82 μs |  19.78 μs | 281.2500 | 281.2500 | 281.2500 | 1202.06 KB |
+| ExcelDataReader |  3,360.2 μs |    79.71 μs |  41.69 μs |  62.5000 |  12.5000 |        - | 1107.02 KB |
+| ClosedXml       | 26,486.7 μs | 1,306.20 μs | 683.17 μs | 500.0000 | 300.0000 |        - | 9281.82 KB |
+
+// * Hints *
+Outliers
+  FormulaCachedValue.MiniExcel: Quick -> 1 outlier  was  removed (1.02 ms)
+  FormulaCachedValue.ClosedXml: Quick -> 2 outliers were removed (30.96 ms, 31.85 ms)
+
+// * Legends *
+  Mean      : Arithmetic mean of all measurements
+  Error     : Half of 99.9% confidence interval
+  StdDev    : Standard deviation of all measurements
+  Gen0      : GC Generation 0 collects per 1000 operations
+  Gen1      : GC Generation 1 collects per 1000 operations
+  Gen2      : GC Generation 2 collects per 1000 operations
+  Allocated : Allocated memory per single operation (managed only, inclusive, 1KB = 1024B)
+  1 μs      : 1 Microsecond (0.000001 sec)
+
+// * Diagnostic Output - MemoryDiagnoser *
+
+
+// ***** BenchmarkRunner: End *****
+Run time: 00:00:41 (41.5 sec), executed benchmarks: 6
+
+// Found 3 benchmarks:
+//   ReadCell.ClosedXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   ReadCell.Npoi: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   ReadCell.OpenXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+// **************************
+// Benchmark: ReadCell.ClosedXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 43311 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.ReadCell.ClosedXml --job Quick --diagnoserRunMode 3 --benchmarkId 6 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 424049574.00 ns, 424.0496 ms/op
+WorkloadJitting  2: 1 op, 125431915.00 ns, 125.4319 ms/op
+WorkloadJitting  3: 30 op, 1529691489.00 ns, 50.9897 ms/op
+WorkloadJitting  4: 30 op, 786370251.00 ns, 26.2123 ms/op
+WorkloadJitting  5: 1 op, 26776659.00 ns, 26.7767 ms/op
+
+WorkloadPilot    1: 1 op, 32393808.00 ns, 32.3938 ms/op
+
+WorkloadPilot    1: 2 op, 53672646.00 ns, 26.8363 ms/op
+WorkloadPilot    2: 9 op, 222957750.00 ns, 24.7731 ms/op
+
+WorkloadWarmup   1: 9 op, 225237705.00 ns, 25.0264 ms/op
+WorkloadWarmup   2: 9 op, 225320279.00 ns, 25.0356 ms/op
+WorkloadWarmup   3: 9 op, 224409109.00 ns, 24.9343 ms/op
+WorkloadWarmup   4: 9 op, 235962211.00 ns, 26.2180 ms/op
+WorkloadWarmup   5: 9 op, 223893898.00 ns, 24.8771 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 9 op, 226852021.00 ns, 25.2058 ms/op
+WorkloadActual   2: 9 op, 225509523.00 ns, 25.0566 ms/op
+WorkloadActual   3: 9 op, 261280580.00 ns, 29.0312 ms/op
+WorkloadActual   4: 9 op, 224520424.00 ns, 24.9467 ms/op
+WorkloadActual   5: 9 op, 223604768.00 ns, 24.8450 ms/op
+WorkloadActual   6: 9 op, 225790386.00 ns, 25.0878 ms/op
+WorkloadActual   7: 9 op, 233009984.00 ns, 25.8900 ms/op
+WorkloadActual   8: 9 op, 224584687.00 ns, 24.9539 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 9 op, 226723319.00 ns, 25.1915 ms/op
+WorkloadResult   1: 9 op, 226852021.00 ns, 25.2058 ms/op
+WorkloadResult   2: 9 op, 225509523.00 ns, 25.0566 ms/op
+WorkloadResult   3: 9 op, 224520424.00 ns, 24.9467 ms/op
+WorkloadResult   4: 9 op, 223604768.00 ns, 24.8450 ms/op
+WorkloadResult   5: 9 op, 225790386.00 ns, 25.0878 ms/op
+WorkloadResult   6: 9 op, 233009984.00 ns, 25.8900 ms/op
+WorkloadResult   7: 9 op, 224584687.00 ns, 24.9539 ms/op
+// GC:  4 3 0 85541592 9
+
+// AfterAll
+// Benchmark Process 4885 has exited with code 0.
+
+Mean = 25.141 ms, StdErr = 0.132 ms (0.53%), N = 7, StdDev = 0.350 ms
+Min = 24.845 ms, Q1 = 24.950 ms, Median = 25.057 ms, Q3 = 25.147 ms, Max = 25.890 ms
+IQR = 0.197 ms, LowerFence = 24.656 ms, UpperFence = 25.442 ms
+ConfidenceInterval = [24.352 ms; 25.929 ms] (CI 99.9%), Margin = 0.789 ms (3.14% of Mean)
+Skewness = 1.27, Kurtosis = 3.09, MValue = 2
+
+// ** Remained 26 (78.8 %) benchmark(s) to run. Estimated finish 2026-12-24 13:57 (0h 3m from now) **
+// **************************
+// Benchmark: ReadCell.Npoi: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 37607 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.ReadCell.Npoi --job Quick --diagnoserRunMode 3 --benchmarkId 7 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 160461311.00 ns, 160.4613 ms/op
+WorkloadJitting  2: 30 op, 1299455635.00 ns, 43.3152 ms/op
+WorkloadJitting  3: 30 op, 504088325.00 ns, 16.8029 ms/op
+WorkloadJitting  4: 1 op, 11803337.00 ns, 11.8033 ms/op
+
+WorkloadPilot    1: 1 op, 11708519.00 ns, 11.7085 ms/op
+
+WorkloadPilot    1: 16 op, 247973266.00 ns, 15.4983 ms/op
+
+WorkloadWarmup   1: 16 op, 250854446.00 ns, 15.6784 ms/op
+WorkloadWarmup   2: 16 op, 246607697.00 ns, 15.4130 ms/op
+WorkloadWarmup   3: 16 op, 249102315.00 ns, 15.5689 ms/op
+WorkloadWarmup   4: 16 op, 252472787.00 ns, 15.7795 ms/op
+WorkloadWarmup   5: 16 op, 247797078.00 ns, 15.4873 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 16 op, 243464008.00 ns, 15.2165 ms/op
+WorkloadActual   2: 16 op, 245670017.00 ns, 15.3544 ms/op
+WorkloadActual   3: 16 op, 251337678.00 ns, 15.7086 ms/op
+WorkloadActual   4: 16 op, 266003810.00 ns, 16.6252 ms/op
+WorkloadActual   5: 16 op, 244789973.00 ns, 15.2994 ms/op
+WorkloadActual   6: 16 op, 244932779.00 ns, 15.3083 ms/op
+WorkloadActual   7: 16 op, 245944376.00 ns, 15.3715 ms/op
+WorkloadActual   8: 16 op, 249867083.00 ns, 15.6167 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 16 op, 249833661.00 ns, 15.6146 ms/op
+WorkloadResult   1: 16 op, 243464008.00 ns, 15.2165 ms/op
+WorkloadResult   2: 16 op, 245670017.00 ns, 15.3544 ms/op
+WorkloadResult   3: 16 op, 251337678.00 ns, 15.7086 ms/op
+WorkloadResult   4: 16 op, 244789973.00 ns, 15.2994 ms/op
+WorkloadResult   5: 16 op, 244932779.00 ns, 15.3083 ms/op
+WorkloadResult   6: 16 op, 245944376.00 ns, 15.3715 ms/op
+WorkloadResult   7: 16 op, 249867083.00 ns, 15.6167 ms/op
+// GC:  10 7 4 183622832 16
+
+// AfterAll
+// Benchmark Process 4902 has exited with code 0.
+
+Mean = 15.411 ms, StdErr = 0.068 ms (0.44%), N = 7, StdDev = 0.181 ms
+Min = 15.217 ms, Q1 = 15.304 ms, Median = 15.354 ms, Q3 = 15.494 ms, Max = 15.709 ms
+IQR = 0.190 ms, LowerFence = 15.018 ms, UpperFence = 15.780 ms
+ConfidenceInterval = [15.003 ms; 15.818 ms] (CI 99.9%), Margin = 0.408 ms (2.64% of Mean)
+Skewness = 0.61, Kurtosis = 1.51, MValue = 2
+
+// ** Remained 25 (75.8 %) benchmark(s) to run. Estimated finish 2026-12-24 13:57 (0h 2m from now) **
+// **************************
+// Benchmark: ReadCell.OpenXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 43175 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.ReadCell.OpenXml --job Quick --diagnoserRunMode 3 --benchmarkId 8 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 119794090.00 ns, 119.7941 ms/op
+WorkloadJitting  2: 30 op, 1033723074.00 ns, 34.4574 ms/op
+WorkloadJitting  3: 30 op, 501374194.00 ns, 16.7125 ms/op
+WorkloadJitting  4: 1 op, 16570794.00 ns, 16.5708 ms/op
+
+WorkloadPilot    1: 1 op, 15698194.00 ns, 15.6982 ms/op
+
+WorkloadPilot    1: 16 op, 265750836.00 ns, 16.6094 ms/op
+
+WorkloadWarmup   1: 16 op, 258870494.00 ns, 16.1794 ms/op
+WorkloadWarmup   2: 16 op, 260999828.00 ns, 16.3125 ms/op
+WorkloadWarmup   3: 16 op, 274980209.00 ns, 17.1863 ms/op
+WorkloadWarmup   4: 16 op, 260603623.00 ns, 16.2877 ms/op
+WorkloadWarmup   5: 16 op, 271960751.00 ns, 16.9975 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 16 op, 265482437.00 ns, 16.5927 ms/op
+WorkloadActual   2: 16 op, 259317723.00 ns, 16.2074 ms/op
+WorkloadActual   3: 16 op, 262732819.00 ns, 16.4208 ms/op
+WorkloadActual   4: 16 op, 259359225.00 ns, 16.2100 ms/op
+WorkloadActual   5: 16 op, 259482601.00 ns, 16.2177 ms/op
+WorkloadActual   6: 16 op, 262720223.00 ns, 16.4200 ms/op
+WorkloadActual   7: 16 op, 261237245.00 ns, 16.3273 ms/op
+WorkloadActual   8: 16 op, 260369396.00 ns, 16.2731 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 16 op, 273125331.00 ns, 17.0703 ms/op
+WorkloadResult   1: 16 op, 265482437.00 ns, 16.5927 ms/op
+WorkloadResult   2: 16 op, 259317723.00 ns, 16.2074 ms/op
+WorkloadResult   3: 16 op, 262732819.00 ns, 16.4208 ms/op
+WorkloadResult   4: 16 op, 259359225.00 ns, 16.2100 ms/op
+WorkloadResult   5: 16 op, 259482601.00 ns, 16.2177 ms/op
+WorkloadResult   6: 16 op, 262720223.00 ns, 16.4200 ms/op
+WorkloadResult   7: 16 op, 261237245.00 ns, 16.3273 ms/op
+WorkloadResult   8: 16 op, 260369396.00 ns, 16.2731 ms/op
+// GC:  5 3 0 87250280 16
+
+// AfterAll
+// Benchmark Process 4921 has exited with code 0.
+
+Mean = 16.334 ms, StdErr = 0.048 ms (0.30%), N = 8, StdDev = 0.137 ms
+Min = 16.207 ms, Q1 = 16.216 ms, Median = 16.300 ms, Q3 = 16.420 ms, Max = 16.593 ms
+IQR = 0.204 ms, LowerFence = 15.909 ms, UpperFence = 16.727 ms
+ConfidenceInterval = [16.072 ms; 16.595 ms] (CI 99.9%), Margin = 0.261 ms (1.60% of Mean)
+Skewness = 0.64, Kurtosis = 1.9, MValue = 2
+
+// ** Remained 24 (72.7 %) benchmark(s) to run. Estimated finish 2026-12-24 13:57 (0h 2m from now) **
+// ***** BenchmarkRunner: Finish  *****
+
+// * Export *
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.ReadCell-report.csv
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.ReadCell-report-github.md
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.ReadCell-report.html
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.ReadCell-report-full.json
+
+// * Detailed results *
+ReadCell.Npoi: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 15.411 ms, StdErr = 0.068 ms (0.44%), N = 7, StdDev = 0.181 ms
+Min = 15.217 ms, Q1 = 15.304 ms, Median = 15.354 ms, Q3 = 15.494 ms, Max = 15.709 ms
+IQR = 0.190 ms, LowerFence = 15.018 ms, UpperFence = 15.780 ms
+ConfidenceInterval = [15.003 ms; 15.818 ms] (CI 99.9%), Margin = 0.408 ms (2.64% of Mean)
+Skewness = 0.61, Kurtosis = 1.51, MValue = 2
+-------------------- Histogram --------------------
+[15.141 ms ; 15.506 ms) | @@@@@
+[15.506 ms ; 15.833 ms) | @@
+---------------------------------------------------
+
+ReadCell.OpenXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 16.334 ms, StdErr = 0.048 ms (0.30%), N = 8, StdDev = 0.137 ms
+Min = 16.207 ms, Q1 = 16.216 ms, Median = 16.300 ms, Q3 = 16.420 ms, Max = 16.593 ms
+IQR = 0.204 ms, LowerFence = 15.909 ms, UpperFence = 16.727 ms
+ConfidenceInterval = [16.072 ms; 16.595 ms] (CI 99.9%), Margin = 0.261 ms (1.60% of Mean)
+Skewness = 0.64, Kurtosis = 1.9, MValue = 2
+-------------------- Histogram --------------------
+[16.118 ms ; 16.682 ms) | @@@@@@@@
+---------------------------------------------------
+
+ReadCell.ClosedXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 25.141 ms, StdErr = 0.132 ms (0.53%), N = 7, StdDev = 0.350 ms
+Min = 24.845 ms, Q1 = 24.950 ms, Median = 25.057 ms, Q3 = 25.147 ms, Max = 25.890 ms
+IQR = 0.197 ms, LowerFence = 24.656 ms, UpperFence = 25.442 ms
+ConfidenceInterval = [24.352 ms; 25.929 ms] (CI 99.9%), Margin = 0.789 ms (3.14% of Mean)
+Skewness = 1.27, Kurtosis = 3.09, MValue = 2
+-------------------- Histogram --------------------
+[24.775 ms ; 26.130 ms) | @@@@@@@
+---------------------------------------------------
+
+// * Summary *
+
+BenchmarkDotNet v0.16.0-preview.2, Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)
+AMD EPYC 7763 3.24GHz, 1 CPU, 4 logical and 2 physical cores
+Memory: 15.61 GB Total, 0.79 GB Available
+.NET SDK 11.0.101
+  [Host] : .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+  Quick  : .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+
+Job=Quick  MaxRelativeError=0.05  Arguments=/p:MatrixMode=Benchmark  
+IterationTime=250ms  MaxIterationCount=12  MaxWarmupIterationCount=5  
+MinIterationCount=8  MinWarmupIterationCount=3  
+
+| Method    | Mean     | Error    | StdDev   | Gen0     | Gen1     | Gen2     | Allocated |
+|---------- |---------:|---------:|---------:|---------:|---------:|---------:|----------:|
+| Npoi      | 15.41 ms | 0.408 ms | 0.181 ms | 625.0000 | 437.5000 | 250.0000 |  10.94 MB |
+| OpenXml   | 16.33 ms | 0.261 ms | 0.137 ms | 312.5000 | 187.5000 |        - |    5.2 MB |
+| ClosedXml | 25.14 ms | 0.789 ms | 0.350 ms | 444.4444 | 333.3333 |        - |   9.06 MB |
+
+// * Hints *
+Outliers
+  ReadCell.Npoi: Quick      -> 1 outlier  was  removed (16.63 ms)
+  ReadCell.ClosedXml: Quick -> 1 outlier  was  removed (29.03 ms)
+
+// * Legends *
+  Mean      : Arithmetic mean of all measurements
+  Error     : Half of 99.9% confidence interval
+  StdDev    : Standard deviation of all measurements
+  Gen0      : GC Generation 0 collects per 1000 operations
+  Gen1      : GC Generation 1 collects per 1000 operations
+  Gen2      : GC Generation 2 collects per 1000 operations
+  Allocated : Allocated memory per single operation (managed only, inclusive, 1KB = 1024B)
+  1 ms      : 1 Millisecond (0.001 sec)
+
+// * Diagnostic Output - MemoryDiagnoser *
+
+
+// ***** BenchmarkRunner: End *****
+Run time: 00:00:22 (22.46 sec), executed benchmarks: 3
+
+// Found 6 benchmarks:
+//   ReadRange.ClosedXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   ReadRange.ExcelDataReader: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   ReadRange.MiniExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   ReadRange.Npoi: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   ReadRange.OpenXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   ReadRange.SylvanDataExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+// **************************
+// Benchmark: ReadRange.ClosedXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 38967 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.ReadRange.ClosedXml --job Quick --diagnoserRunMode 3 --benchmarkId 9 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 429396401.00 ns, 429.3964 ms/op
+WorkloadJitting  2: 1 op, 110826630.00 ns, 110.8266 ms/op
+WorkloadJitting  3: 30 op, 1756319420.00 ns, 58.5440 ms/op
+WorkloadJitting  4: 30 op, 850384696.00 ns, 28.3462 ms/op
+WorkloadJitting  5: 1 op, 26123646.00 ns, 26.1236 ms/op
+
+WorkloadPilot    1: 1 op, 25395838.00 ns, 25.3958 ms/op
+
+WorkloadPilot    1: 2 op, 56406997.00 ns, 28.2035 ms/op
+WorkloadPilot    2: 9 op, 241552586.00 ns, 26.8392 ms/op
+
+WorkloadWarmup   1: 9 op, 252540399.00 ns, 28.0600 ms/op
+WorkloadWarmup   2: 9 op, 240517757.00 ns, 26.7242 ms/op
+WorkloadWarmup   3: 9 op, 239113113.00 ns, 26.5681 ms/op
+WorkloadWarmup   4: 9 op, 238153298.00 ns, 26.4615 ms/op
+WorkloadWarmup   5: 9 op, 255280222.00 ns, 28.3645 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 9 op, 242701073.00 ns, 26.9668 ms/op
+WorkloadActual   2: 9 op, 240961063.00 ns, 26.7735 ms/op
+WorkloadActual   3: 9 op, 241180148.00 ns, 26.7978 ms/op
+WorkloadActual   4: 9 op, 241199191.00 ns, 26.7999 ms/op
+WorkloadActual   5: 9 op, 245045739.00 ns, 27.2273 ms/op
+WorkloadActual   6: 9 op, 239399574.00 ns, 26.6000 ms/op
+WorkloadActual   7: 9 op, 239351413.00 ns, 26.5946 ms/op
+WorkloadActual   8: 9 op, 239546247.00 ns, 26.6162 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 9 op, 243833134.00 ns, 27.0926 ms/op
+WorkloadResult   1: 9 op, 242701073.00 ns, 26.9668 ms/op
+WorkloadResult   2: 9 op, 240961063.00 ns, 26.7735 ms/op
+WorkloadResult   3: 9 op, 241180148.00 ns, 26.7978 ms/op
+WorkloadResult   4: 9 op, 241199191.00 ns, 26.7999 ms/op
+WorkloadResult   5: 9 op, 239399574.00 ns, 26.6000 ms/op
+WorkloadResult   6: 9 op, 239351413.00 ns, 26.5946 ms/op
+WorkloadResult   7: 9 op, 239546247.00 ns, 26.6162 ms/op
+// GC:  5 3 0 89860288 9
+
+// AfterAll
+// Benchmark Process 4939 has exited with code 0.
+
+Mean = 26.736 ms, StdErr = 0.052 ms (0.20%), N = 7, StdDev = 0.139 ms
+Min = 26.595 ms, Q1 = 26.608 ms, Median = 26.773 ms, Q3 = 26.799 ms, Max = 26.967 ms
+IQR = 0.191 ms, LowerFence = 26.322 ms, UpperFence = 27.085 ms
+ConfidenceInterval = [26.423 ms; 27.048 ms] (CI 99.9%), Margin = 0.312 ms (1.17% of Mean)
+Skewness = 0.32, Kurtosis = 1.48, MValue = 2
+
+// ** Remained 23 (69.7 %) benchmark(s) to run. Estimated finish 2026-12-24 13:57 (0h 2m from now) **
+// **************************
+// Benchmark: ReadRange.ExcelDataReader: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 46403 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.ReadRange.ExcelDataReader --job Quick --diagnoserRunMode 3 --benchmarkId 10 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 62481872.00 ns, 62.4819 ms/op
+WorkloadJitting  2: 30 op, 682991970.00 ns, 22.7664 ms/op
+WorkloadJitting  3: 30 op, 280222117.00 ns, 9.3407 ms/op
+WorkloadJitting  4: 1 op, 8391224.00 ns, 8.3912 ms/op
+
+WorkloadPilot    1: 1 op, 8272493.00 ns, 8.2725 ms/op
+
+WorkloadPilot    1: 16 op, 133693416.00 ns, 8.3558 ms/op
+WorkloadPilot    2: 32 op, 261945912.00 ns, 8.1858 ms/op
+
+WorkloadWarmup   1: 32 op, 263358617.00 ns, 8.2300 ms/op
+WorkloadWarmup   2: 32 op, 264354294.00 ns, 8.2611 ms/op
+WorkloadWarmup   3: 32 op, 263459626.00 ns, 8.2331 ms/op
+WorkloadWarmup   4: 32 op, 263855073.00 ns, 8.2455 ms/op
+WorkloadWarmup   5: 32 op, 264607327.00 ns, 8.2690 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 32 op, 265127587.00 ns, 8.2852 ms/op
+WorkloadActual   2: 32 op, 262595122.00 ns, 8.2061 ms/op
+WorkloadActual   3: 32 op, 262630939.00 ns, 8.2072 ms/op
+WorkloadActual   4: 32 op, 272718819.00 ns, 8.5225 ms/op
+WorkloadActual   5: 32 op, 262722841.00 ns, 8.2101 ms/op
+WorkloadActual   6: 32 op, 261789369.00 ns, 8.1809 ms/op
+WorkloadActual   7: 32 op, 265346005.00 ns, 8.2921 ms/op
+WorkloadActual   8: 32 op, 261798527.00 ns, 8.1812 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 32 op, 262146046.00 ns, 8.1921 ms/op
+WorkloadResult   1: 32 op, 265127587.00 ns, 8.2852 ms/op
+WorkloadResult   2: 32 op, 262595122.00 ns, 8.2061 ms/op
+WorkloadResult   3: 32 op, 262630939.00 ns, 8.2072 ms/op
+WorkloadResult   4: 32 op, 262722841.00 ns, 8.2101 ms/op
+WorkloadResult   5: 32 op, 261789369.00 ns, 8.1809 ms/op
+WorkloadResult   6: 32 op, 265346005.00 ns, 8.2921 ms/op
+WorkloadResult   7: 32 op, 261798527.00 ns, 8.1812 ms/op
+// GC:  5 2 0 86972672 32
+
+// AfterAll
+// Benchmark Process 4962 has exited with code 0.
+
+Mean = 8.223 ms, StdErr = 0.017 ms (0.21%), N = 7, StdDev = 0.046 ms
+Min = 8.181 ms, Q1 = 8.194 ms, Median = 8.207 ms, Q3 = 8.248 ms, Max = 8.292 ms
+IQR = 0.054 ms, LowerFence = 8.113 ms, UpperFence = 8.329 ms
+ConfidenceInterval = [8.119 ms; 8.328 ms] (CI 99.9%), Margin = 0.104 ms (1.27% of Mean)
+Skewness = 0.58, Kurtosis = 1.36, MValue = 2
+
+// ** Remained 22 (66.7 %) benchmark(s) to run. Estimated finish 2026-12-24 13:57 (0h 2m from now) **
+// **************************
+// Benchmark: ReadRange.MiniExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 43447 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.ReadRange.MiniExcel --job Quick --diagnoserRunMode 3 --benchmarkId 11 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 113262841.00 ns, 113.2628 ms/op
+WorkloadJitting  2: 30 op, 1147062388.00 ns, 38.2354 ms/op
+WorkloadJitting  3: 30 op, 603215047.00 ns, 20.1072 ms/op
+WorkloadJitting  4: 1 op, 18759511.00 ns, 18.7595 ms/op
+
+WorkloadPilot    1: 1 op, 17541179.00 ns, 17.5412 ms/op
+
+WorkloadPilot    1: 2 op, 34357124.00 ns, 17.1786 ms/op
+WorkloadPilot    2: 15 op, 262973166.00 ns, 17.5315 ms/op
+
+WorkloadWarmup   1: 15 op, 260123029.00 ns, 17.3415 ms/op
+WorkloadWarmup   2: 15 op, 259927884.00 ns, 17.3285 ms/op
+WorkloadWarmup   3: 15 op, 263605356.00 ns, 17.5737 ms/op
+WorkloadWarmup   4: 15 op, 259165772.00 ns, 17.2777 ms/op
+WorkloadWarmup   5: 15 op, 259519252.00 ns, 17.3013 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 15 op, 258601189.00 ns, 17.2401 ms/op
+WorkloadActual   2: 15 op, 265857267.00 ns, 17.7238 ms/op
+WorkloadActual   3: 15 op, 261929489.00 ns, 17.4620 ms/op
+WorkloadActual   4: 15 op, 259525914.00 ns, 17.3017 ms/op
+WorkloadActual   5: 15 op, 259522928.00 ns, 17.3015 ms/op
+WorkloadActual   6: 15 op, 275974605.00 ns, 18.3983 ms/op
+WorkloadActual   7: 15 op, 261288363.00 ns, 17.4192 ms/op
+WorkloadActual   8: 15 op, 261101614.00 ns, 17.4068 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 15 op, 265836510.00 ns, 17.7224 ms/op
+WorkloadResult   1: 15 op, 258601189.00 ns, 17.2401 ms/op
+WorkloadResult   2: 15 op, 265857267.00 ns, 17.7238 ms/op
+WorkloadResult   3: 15 op, 261929489.00 ns, 17.4620 ms/op
+WorkloadResult   4: 15 op, 259525914.00 ns, 17.3017 ms/op
+WorkloadResult   5: 15 op, 259522928.00 ns, 17.3015 ms/op
+WorkloadResult   6: 15 op, 261288363.00 ns, 17.4192 ms/op
+WorkloadResult   7: 15 op, 261101614.00 ns, 17.4068 ms/op
+// GC:  3 2 0 63068536 15
+
+// AfterAll
+// Benchmark Process 4977 has exited with code 0.
+
+Mean = 17.408 ms, StdErr = 0.060 ms (0.35%), N = 7, StdDev = 0.160 ms
+Min = 17.240 ms, Q1 = 17.302 ms, Median = 17.407 ms, Q3 = 17.441 ms, Max = 17.724 ms
+IQR = 0.139 ms, LowerFence = 17.093 ms, UpperFence = 17.649 ms
+ConfidenceInterval = [17.048 ms; 17.768 ms] (CI 99.9%), Margin = 0.360 ms (2.07% of Mean)
+Skewness = 0.86, Kurtosis = 2.4, MValue = 2
+
+// ** Remained 21 (63.6 %) benchmark(s) to run. Estimated finish 2026-12-24 13:57 (0h 2m from now) **
+// **************************
+// Benchmark: ReadRange.Npoi: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 40069 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.ReadRange.Npoi --job Quick --diagnoserRunMode 3 --benchmarkId 12 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 172391819.00 ns, 172.3918 ms/op
+WorkloadJitting  2: 1 op, 44906417.00 ns, 44.9064 ms/op
+WorkloadJitting  3: 30 op, 1334633004.00 ns, 44.4878 ms/op
+WorkloadJitting  4: 30 op, 723661100.00 ns, 24.1220 ms/op
+WorkloadJitting  5: 1 op, 14119164.00 ns, 14.1192 ms/op
+
+WorkloadPilot    1: 1 op, 13942694.00 ns, 13.9427 ms/op
+
+WorkloadPilot    1: 16 op, 331750135.00 ns, 20.7344 ms/op
+
+WorkloadWarmup   1: 16 op, 320264401.00 ns, 20.0165 ms/op
+WorkloadWarmup   2: 16 op, 322140891.00 ns, 20.1338 ms/op
+WorkloadWarmup   3: 16 op, 332077016.00 ns, 20.7548 ms/op
+WorkloadWarmup   4: 16 op, 319756834.00 ns, 19.9848 ms/op
+WorkloadWarmup   5: 16 op, 319702283.00 ns, 19.9814 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 16 op, 326033022.00 ns, 20.3771 ms/op
+WorkloadActual   2: 16 op, 320874579.00 ns, 20.0547 ms/op
+WorkloadActual   3: 16 op, 322527933.00 ns, 20.1580 ms/op
+WorkloadActual   4: 16 op, 326440161.00 ns, 20.4025 ms/op
+WorkloadActual   5: 16 op, 316853168.00 ns, 19.8033 ms/op
+WorkloadActual   6: 16 op, 326770517.00 ns, 20.4232 ms/op
+WorkloadActual   7: 16 op, 330290403.00 ns, 20.6432 ms/op
+WorkloadActual   8: 16 op, 325582371.00 ns, 20.3489 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 16 op, 324467201.00 ns, 20.2792 ms/op
+WorkloadResult   1: 16 op, 326033022.00 ns, 20.3771 ms/op
+WorkloadResult   2: 16 op, 320874579.00 ns, 20.0547 ms/op
+WorkloadResult   3: 16 op, 322527933.00 ns, 20.1580 ms/op
+WorkloadResult   4: 16 op, 326440161.00 ns, 20.4025 ms/op
+WorkloadResult   5: 16 op, 316853168.00 ns, 19.8033 ms/op
+WorkloadResult   6: 16 op, 326770517.00 ns, 20.4232 ms/op
+WorkloadResult   7: 16 op, 330290403.00 ns, 20.6432 ms/op
+WorkloadResult   8: 16 op, 325582371.00 ns, 20.3489 ms/op
+// GC:  13 8 4 201814496 16
+
+// AfterAll
+// Benchmark Process 4997 has exited with code 0.
+
+Mean = 20.276 ms, StdErr = 0.092 ms (0.45%), N = 8, StdDev = 0.260 ms
+Min = 19.803 ms, Q1 = 20.132 ms, Median = 20.363 ms, Q3 = 20.408 ms, Max = 20.643 ms
+IQR = 0.276 ms, LowerFence = 19.719 ms, UpperFence = 20.821 ms
+ConfidenceInterval = [19.779 ms; 20.774 ms] (CI 99.9%), Margin = 0.498 ms (2.45% of Mean)
+Skewness = -0.44, Kurtosis = 1.95, MValue = 2
+
+// ** Remained 20 (60.6 %) benchmark(s) to run. Estimated finish 2026-12-24 13:57 (0h 2m from now) **
+// **************************
+// Benchmark: ReadRange.OpenXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 43973 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.ReadRange.OpenXml --job Quick --diagnoserRunMode 3 --benchmarkId 13 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 315578982.00 ns, 315.5790 ms/op
+WorkloadJitting  2: 1 op, 180532981.00 ns, 180.5330 ms/op
+
+WorkloadWarmup   1: 1 op, 178151809.00 ns, 178.1518 ms/op
+WorkloadWarmup   2: 1 op, 55326995.00 ns, 55.3270 ms/op
+WorkloadWarmup   3: 1 op, 43109826.00 ns, 43.1098 ms/op
+WorkloadWarmup   4: 1 op, 45175169.00 ns, 45.1752 ms/op
+WorkloadWarmup   5: 1 op, 43691601.00 ns, 43.6916 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 1 op, 44322939.00 ns, 44.3229 ms/op
+WorkloadActual   2: 1 op, 44158492.00 ns, 44.1585 ms/op
+WorkloadActual   3: 1 op, 43120756.00 ns, 43.1208 ms/op
+WorkloadActual   4: 1 op, 43437968.00 ns, 43.4380 ms/op
+WorkloadActual   5: 1 op, 42616195.00 ns, 42.6162 ms/op
+WorkloadActual   6: 1 op, 48606038.00 ns, 48.6060 ms/op
+WorkloadActual   7: 1 op, 45065954.00 ns, 45.0660 ms/op
+WorkloadActual   8: 1 op, 43041558.00 ns, 43.0416 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 1 op, 43350135.00 ns, 43.3501 ms/op
+WorkloadResult   1: 1 op, 44322939.00 ns, 44.3229 ms/op
+WorkloadResult   2: 1 op, 44158492.00 ns, 44.1585 ms/op
+WorkloadResult   3: 1 op, 43120756.00 ns, 43.1208 ms/op
+WorkloadResult   4: 1 op, 43437968.00 ns, 43.4380 ms/op
+WorkloadResult   5: 1 op, 42616195.00 ns, 42.6162 ms/op
+WorkloadResult   6: 1 op, 45065954.00 ns, 45.0660 ms/op
+WorkloadResult   7: 1 op, 43041558.00 ns, 43.0416 ms/op
+// GC:  0 0 0 8820424 1
+
+// AfterAll
+// Benchmark Process 5018 has exited with code 0.
+
+Mean = 43.681 ms, StdErr = 0.326 ms (0.75%), N = 7, StdDev = 0.864 ms
+Min = 42.616 ms, Q1 = 43.081 ms, Median = 43.438 ms, Q3 = 44.241 ms, Max = 45.066 ms
+IQR = 1.160 ms, LowerFence = 41.342 ms, UpperFence = 45.980 ms
+ConfidenceInterval = [41.736 ms; 45.625 ms] (CI 99.9%), Margin = 1.945 ms (4.45% of Mean)
+Skewness = 0.31, Kurtosis = 1.4, MValue = 2
+
+// ** Remained 19 (57.6 %) benchmark(s) to run. Estimated finish 2026-12-24 13:56 (0h 2m from now) **
+// **************************
+// Benchmark: ReadRange.SylvanDataExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 43795 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.ReadRange.SylvanDataExcel --job Quick --diagnoserRunMode 3 --benchmarkId 14 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 46508556.00 ns, 46.5086 ms/op
+WorkloadJitting  2: 30 op, 638307740.00 ns, 21.2769 ms/op
+WorkloadJitting  3: 30 op, 139463077.00 ns, 4.6488 ms/op
+WorkloadJitting  4: 1 op, 4544994.00 ns, 4.5450 ms/op
+
+WorkloadPilot    1: 1 op, 4299747.00 ns, 4.2997 ms/op
+
+WorkloadPilot    1: 16 op, 67094051.00 ns, 4.1934 ms/op
+WorkloadPilot    2: 64 op, 272768603.00 ns, 4.2620 ms/op
+
+WorkloadWarmup   1: 64 op, 271956379.00 ns, 4.2493 ms/op
+WorkloadWarmup   2: 64 op, 270188633.00 ns, 4.2217 ms/op
+WorkloadWarmup   3: 64 op, 271269858.00 ns, 4.2386 ms/op
+WorkloadWarmup   4: 64 op, 270130354.00 ns, 4.2208 ms/op
+WorkloadWarmup   5: 64 op, 271194166.00 ns, 4.2374 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 64 op, 272986429.00 ns, 4.2654 ms/op
+WorkloadActual   2: 64 op, 268735353.00 ns, 4.1990 ms/op
+WorkloadActual   3: 64 op, 272115855.00 ns, 4.2518 ms/op
+WorkloadActual   4: 64 op, 269841254.00 ns, 4.2163 ms/op
+WorkloadActual   5: 64 op, 270695767.00 ns, 4.2296 ms/op
+WorkloadActual   6: 64 op, 269373322.00 ns, 4.2090 ms/op
+WorkloadActual   7: 64 op, 272295180.00 ns, 4.2546 ms/op
+WorkloadActual   8: 64 op, 269602123.00 ns, 4.2125 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 64 op, 270655030.00 ns, 4.2290 ms/op
+WorkloadResult   1: 64 op, 272986429.00 ns, 4.2654 ms/op
+WorkloadResult   2: 64 op, 268735353.00 ns, 4.1990 ms/op
+WorkloadResult   3: 64 op, 272115855.00 ns, 4.2518 ms/op
+WorkloadResult   4: 64 op, 269841254.00 ns, 4.2163 ms/op
+WorkloadResult   5: 64 op, 270695767.00 ns, 4.2296 ms/op
+WorkloadResult   6: 64 op, 269373322.00 ns, 4.2090 ms/op
+WorkloadResult   7: 64 op, 272295180.00 ns, 4.2546 ms/op
+WorkloadResult   8: 64 op, 269602123.00 ns, 4.2125 ms/op
+// GC:  2 2 2 45631312 64
+
+// AfterAll
+// Benchmark Process 5035 has exited with code 0.
+
+Mean = 4.230 ms, StdErr = 0.009 ms (0.21%), N = 8, StdDev = 0.025 ms
+Min = 4.199 ms, Q1 = 4.212 ms, Median = 4.223 ms, Q3 = 4.253 ms, Max = 4.265 ms
+IQR = 0.041 ms, LowerFence = 4.150 ms, UpperFence = 4.314 ms
+ConfidenceInterval = [4.183 ms; 4.277 ms] (CI 99.9%), Margin = 0.047 ms (1.11% of Mean)
+Skewness = 0.21, Kurtosis = 1.17, MValue = 2
+
+// ** Remained 18 (54.5 %) benchmark(s) to run. Estimated finish 2026-12-24 13:56 (0h 2m from now) **
+// ***** BenchmarkRunner: Finish  *****
+
+// * Export *
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.ReadRange-report.csv
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.ReadRange-report-github.md
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.ReadRange-report.html
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.ReadRange-report-full.json
+
+// * Detailed results *
+ReadRange.SylvanDataExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 4.230 ms, StdErr = 0.009 ms (0.21%), N = 8, StdDev = 0.025 ms
+Min = 4.199 ms, Q1 = 4.212 ms, Median = 4.223 ms, Q3 = 4.253 ms, Max = 4.265 ms
+IQR = 0.041 ms, LowerFence = 4.150 ms, UpperFence = 4.314 ms
+ConfidenceInterval = [4.183 ms; 4.277 ms] (CI 99.9%), Margin = 0.047 ms (1.11% of Mean)
+Skewness = 0.21, Kurtosis = 1.17, MValue = 2
+-------------------- Histogram --------------------
+[4.183 ms ; 4.282 ms) | @@@@@@@@
+---------------------------------------------------
+
+ReadRange.ExcelDataReader: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 8.223 ms, StdErr = 0.017 ms (0.21%), N = 7, StdDev = 0.046 ms
+Min = 8.181 ms, Q1 = 8.194 ms, Median = 8.207 ms, Q3 = 8.248 ms, Max = 8.292 ms
+IQR = 0.054 ms, LowerFence = 8.113 ms, UpperFence = 8.329 ms
+ConfidenceInterval = [8.119 ms; 8.328 ms] (CI 99.9%), Margin = 0.104 ms (1.27% of Mean)
+Skewness = 0.58, Kurtosis = 1.36, MValue = 2
+-------------------- Histogram --------------------
+[8.149 ms ; 8.324 ms) | @@@@@@@
+---------------------------------------------------
+
+ReadRange.MiniExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 17.408 ms, StdErr = 0.060 ms (0.35%), N = 7, StdDev = 0.160 ms
+Min = 17.240 ms, Q1 = 17.302 ms, Median = 17.407 ms, Q3 = 17.441 ms, Max = 17.724 ms
+IQR = 0.139 ms, LowerFence = 17.093 ms, UpperFence = 17.649 ms
+ConfidenceInterval = [17.048 ms; 17.768 ms] (CI 99.9%), Margin = 0.360 ms (2.07% of Mean)
+Skewness = 0.86, Kurtosis = 2.4, MValue = 2
+-------------------- Histogram --------------------
+[17.208 ms ; 17.834 ms) | @@@@@@@
+---------------------------------------------------
+
+ReadRange.Npoi: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 20.276 ms, StdErr = 0.092 ms (0.45%), N = 8, StdDev = 0.260 ms
+Min = 19.803 ms, Q1 = 20.132 ms, Median = 20.363 ms, Q3 = 20.408 ms, Max = 20.643 ms
+IQR = 0.276 ms, LowerFence = 19.719 ms, UpperFence = 20.821 ms
+ConfidenceInterval = [19.779 ms; 20.774 ms] (CI 99.9%), Margin = 0.498 ms (2.45% of Mean)
+Skewness = -0.44, Kurtosis = 1.95, MValue = 2
+-------------------- Histogram --------------------
+[19.730 ms ; 20.814 ms) | @@@@@@@@
+---------------------------------------------------
+
+ReadRange.ClosedXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 26.736 ms, StdErr = 0.052 ms (0.20%), N = 7, StdDev = 0.139 ms
+Min = 26.595 ms, Q1 = 26.608 ms, Median = 26.773 ms, Q3 = 26.799 ms, Max = 26.967 ms
+IQR = 0.191 ms, LowerFence = 26.322 ms, UpperFence = 27.085 ms
+ConfidenceInterval = [26.423 ms; 27.048 ms] (CI 99.9%), Margin = 0.312 ms (1.17% of Mean)
+Skewness = 0.32, Kurtosis = 1.48, MValue = 2
+-------------------- Histogram --------------------
+[26.499 ms ; 27.062 ms) | @@@@@@@
+---------------------------------------------------
+
+ReadRange.OpenXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 43.681 ms, StdErr = 0.326 ms (0.75%), N = 7, StdDev = 0.864 ms
+Min = 42.616 ms, Q1 = 43.081 ms, Median = 43.438 ms, Q3 = 44.241 ms, Max = 45.066 ms
+IQR = 1.160 ms, LowerFence = 41.342 ms, UpperFence = 45.980 ms
+ConfidenceInterval = [41.736 ms; 45.625 ms] (CI 99.9%), Margin = 1.945 ms (4.45% of Mean)
+Skewness = 0.31, Kurtosis = 1.4, MValue = 2
+-------------------- Histogram --------------------
+[42.435 ms ; 43.620 ms) | @@@@
+[43.620 ms ; 45.205 ms) | @@@
+---------------------------------------------------
+
+// * Summary *
+
+BenchmarkDotNet v0.16.0-preview.2, Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)
+AMD EPYC 7763 3.24GHz, 1 CPU, 4 logical and 2 physical cores
+Memory: 15.61 GB Total, 0.79 GB Available
+.NET SDK 11.0.101
+  [Host] : .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+  Quick  : .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+
+Job=Quick  MaxRelativeError=0.05  Arguments=/p:MatrixMode=Benchmark  
+IterationTime=250ms  MaxIterationCount=12  MaxWarmupIterationCount=5  
+MinIterationCount=8  MinWarmupIterationCount=3  
+
+| Method          | Mean      | Error     | StdDev    | Gen0     | Gen1     | Gen2     | Allocated   |
+|---------------- |----------:|----------:|----------:|---------:|---------:|---------:|------------:|
+| SylvanDataExcel |  4.230 ms | 0.0470 ms | 0.0246 ms |  31.2500 |  31.2500 |  31.2500 |   696.28 KB |
+| ExcelDataReader |  8.223 ms | 0.1043 ms | 0.0463 ms | 156.2500 |  62.5000 |        - |   2654.2 KB |
+| MiniExcel       | 17.408 ms | 0.3604 ms | 0.1600 ms | 200.0000 | 133.3333 |        - |  4106.02 KB |
+| Npoi            | 20.276 ms | 0.4977 ms | 0.2603 ms | 812.5000 | 500.0000 | 250.0000 | 12317.78 KB |
+| ClosedXml       | 26.736 ms | 0.3124 ms | 0.1387 ms | 555.5556 | 333.3333 |        - |  9750.46 KB |
+| OpenXml         | 43.681 ms | 1.9448 ms | 0.8635 ms |        - |        - |        - |   8613.7 KB |
+
+// * Warnings *
+MinIterationTime
+  ReadRange.OpenXml: Quick -> The minimum observed iteration time is 42.616ms which is very small. It's recommended to increase it to at least 100ms using more operations.
+
+// * Hints *
+Outliers
+  ReadRange.ExcelDataReader: Quick -> 1 outlier  was  removed (8.52 ms)
+  ReadRange.MiniExcel: Quick       -> 1 outlier  was  removed (18.40 ms)
+  ReadRange.ClosedXml: Quick       -> 1 outlier  was  removed (27.23 ms)
+  ReadRange.OpenXml: Quick         -> 1 outlier  was  removed (48.61 ms)
+
+// * Legends *
+  Mean      : Arithmetic mean of all measurements
+  Error     : Half of 99.9% confidence interval
+  StdDev    : Standard deviation of all measurements
+  Gen0      : GC Generation 0 collects per 1000 operations
+  Gen1      : GC Generation 1 collects per 1000 operations
+  Gen2      : GC Generation 2 collects per 1000 operations
+  Allocated : Allocated memory per single operation (managed only, inclusive, 1KB = 1024B)
+  1 ms      : 1 Millisecond (0.001 sec)
+
+// * Diagnostic Output - MemoryDiagnoser *
+
+
+// ***** BenchmarkRunner: End *****
+Run time: 00:00:38 (38.98 sec), executed benchmarks: 6
+
+// Found 6 benchmarks:
+//   SheetList.ClosedXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   SheetList.ExcelDataReader: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   SheetList.MiniExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   SheetList.Npoi: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   SheetList.OpenXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   SheetList.SylvanDataExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+// **************************
+// Benchmark: SheetList.ClosedXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 38895 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.SheetList.ClosedXml --job Quick --diagnoserRunMode 3 --benchmarkId 15 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 496036772.00 ns, 496.0368 ms/op
+WorkloadJitting  2: 1 op, 119932297.00 ns, 119.9323 ms/op
+WorkloadJitting  3: 30 op, 1367693163.00 ns, 45.5898 ms/op
+WorkloadJitting  4: 30 op, 811547242.00 ns, 27.0516 ms/op
+WorkloadJitting  5: 1 op, 26130315.00 ns, 26.1303 ms/op
+
+WorkloadPilot    1: 1 op, 24837372.00 ns, 24.8374 ms/op
+
+WorkloadPilot    1: 2 op, 54815237.00 ns, 27.4076 ms/op
+WorkloadPilot    2: 9 op, 234603667.00 ns, 26.0671 ms/op
+
+WorkloadWarmup   1: 9 op, 230403371.00 ns, 25.6004 ms/op
+WorkloadWarmup   2: 9 op, 240908337.00 ns, 26.7676 ms/op
+WorkloadWarmup   3: 9 op, 230757444.00 ns, 25.6397 ms/op
+WorkloadWarmup   4: 9 op, 247326557.00 ns, 27.4807 ms/op
+WorkloadWarmup   5: 9 op, 225495901.00 ns, 25.0551 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 9 op, 234954548.00 ns, 26.1061 ms/op
+WorkloadActual   2: 9 op, 228639320.00 ns, 25.4044 ms/op
+WorkloadActual   3: 9 op, 230799397.00 ns, 25.6444 ms/op
+WorkloadActual   4: 9 op, 227279035.00 ns, 25.2532 ms/op
+WorkloadActual   5: 9 op, 230336824.00 ns, 25.5930 ms/op
+WorkloadActual   6: 9 op, 232146889.00 ns, 25.7941 ms/op
+WorkloadActual   7: 9 op, 230802914.00 ns, 25.6448 ms/op
+WorkloadActual   8: 9 op, 231827940.00 ns, 25.7587 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 9 op, 235071023.00 ns, 26.1190 ms/op
+WorkloadResult   1: 9 op, 228639320.00 ns, 25.4044 ms/op
+WorkloadResult   2: 9 op, 230799397.00 ns, 25.6444 ms/op
+WorkloadResult   3: 9 op, 227279035.00 ns, 25.2532 ms/op
+WorkloadResult   4: 9 op, 230336824.00 ns, 25.5930 ms/op
+WorkloadResult   5: 9 op, 232146889.00 ns, 25.7941 ms/op
+WorkloadResult   6: 9 op, 230802914.00 ns, 25.6448 ms/op
+WorkloadResult   7: 9 op, 231827940.00 ns, 25.7587 ms/op
+// GC:  4 3 0 85540824 9
+
+// AfterAll
+// Benchmark Process 5051 has exited with code 0.
+
+Mean = 25.585 ms, StdErr = 0.073 ms (0.29%), N = 7, StdDev = 0.193 ms
+Min = 25.253 ms, Q1 = 25.499 ms, Median = 25.644 ms, Q3 = 25.702 ms, Max = 25.794 ms
+IQR = 0.203 ms, LowerFence = 25.194 ms, UpperFence = 26.006 ms
+ConfidenceInterval = [25.150 ms; 26.020 ms] (CI 99.9%), Margin = 0.435 ms (1.70% of Mean)
+Skewness = -0.54, Kurtosis = 1.64, MValue = 2
+
+// ** Remained 17 (51.5 %) benchmark(s) to run. Estimated finish 2026-12-24 13:56 (0h 1m from now) **
+// **************************
+// Benchmark: SheetList.ExcelDataReader: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 34049 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.SheetList.ExcelDataReader --job Quick --diagnoserRunMode 3 --benchmarkId 16 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 42257419.00 ns, 42.2574 ms/op
+WorkloadJitting  2: 30 op, 427365126.00 ns, 14.2455 ms/op
+WorkloadJitting  3: 30 op, 123898005.00 ns, 4.1299 ms/op
+WorkloadJitting  4: 1 op, 3631154.00 ns, 3.6312 ms/op
+
+WorkloadPilot    1: 1 op, 3624060.00 ns, 3.6241 ms/op
+
+WorkloadPilot    1: 16 op, 60156819.00 ns, 3.7598 ms/op
+WorkloadPilot    2: 80 op, 283007795.00 ns, 3.5376 ms/op
+
+WorkloadWarmup   1: 80 op, 281494442.00 ns, 3.5187 ms/op
+WorkloadWarmup   2: 80 op, 282321781.00 ns, 3.5290 ms/op
+WorkloadWarmup   3: 80 op, 288360105.00 ns, 3.6045 ms/op
+WorkloadWarmup   4: 80 op, 283926472.00 ns, 3.5491 ms/op
+WorkloadWarmup   5: 80 op, 282476870.00 ns, 3.5310 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 80 op, 281334570.00 ns, 3.5167 ms/op
+WorkloadActual   2: 80 op, 282424873.00 ns, 3.5303 ms/op
+WorkloadActual   3: 80 op, 284198879.00 ns, 3.5525 ms/op
+WorkloadActual   4: 80 op, 279110816.00 ns, 3.4889 ms/op
+WorkloadActual   5: 80 op, 278549480.00 ns, 3.4819 ms/op
+WorkloadActual   6: 80 op, 280691822.00 ns, 3.5086 ms/op
+WorkloadActual   7: 80 op, 279027591.00 ns, 3.4878 ms/op
+WorkloadActual   8: 80 op, 279296732.00 ns, 3.4912 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 80 op, 294782716.00 ns, 3.6848 ms/op
+WorkloadResult   1: 80 op, 281334570.00 ns, 3.5167 ms/op
+WorkloadResult   2: 80 op, 282424873.00 ns, 3.5303 ms/op
+WorkloadResult   3: 80 op, 284198879.00 ns, 3.5525 ms/op
+WorkloadResult   4: 80 op, 279110816.00 ns, 3.4889 ms/op
+WorkloadResult   5: 80 op, 278549480.00 ns, 3.4819 ms/op
+WorkloadResult   6: 80 op, 280691822.00 ns, 3.5086 ms/op
+WorkloadResult   7: 80 op, 279027591.00 ns, 3.4878 ms/op
+WorkloadResult   8: 80 op, 279296732.00 ns, 3.4912 ms/op
+// GC:  5 1 0 90613120 80
+
+// AfterAll
+// Benchmark Process 5069 has exited with code 0.
+
+Mean = 3.507 ms, StdErr = 0.009 ms (0.25%), N = 8, StdDev = 0.025 ms
+Min = 3.482 ms, Q1 = 3.489 ms, Median = 3.500 ms, Q3 = 3.520 ms, Max = 3.552 ms
+IQR = 0.031 ms, LowerFence = 3.441 ms, UpperFence = 3.567 ms
+ConfidenceInterval = [3.460 ms; 3.555 ms] (CI 99.9%), Margin = 0.047 ms (1.35% of Mean)
+Skewness = 0.59, Kurtosis = 1.74, MValue = 2
+
+// ** Remained 16 (48.5 %) benchmark(s) to run. Estimated finish 2026-12-24 13:56 (0h 1m from now) **
+// **************************
+// Benchmark: SheetList.MiniExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 38793 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.SheetList.MiniExcel --job Quick --diagnoserRunMode 3 --benchmarkId 17 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 19393092.00 ns, 19.3931 ms/op
+WorkloadJitting  2: 30 op, 80079434.00 ns, 2.6693 ms/op
+WorkloadJitting  3: 30 op, 60231043.00 ns, 2.0077 ms/op
+WorkloadJitting  4: 1 op, 1005606.00 ns, 1.0056 ms/op
+
+WorkloadPilot    1: 1 op, 935224.00 ns, 935.2240 us/op
+
+WorkloadPilot    1: 16 op, 16604311.00 ns, 1.0378 ms/op
+WorkloadPilot    2: 256 op, 235548564.00 ns, 920.1116 us/op
+WorkloadPilot    3: 272 op, 257443393.00 ns, 946.4831 us/op
+
+WorkloadWarmup   1: 272 op, 254012804.00 ns, 933.8706 us/op
+WorkloadWarmup   2: 272 op, 250231612.00 ns, 919.9692 us/op
+WorkloadWarmup   3: 272 op, 253626444.00 ns, 932.4502 us/op
+WorkloadWarmup   4: 272 op, 250871114.00 ns, 922.3203 us/op
+WorkloadWarmup   5: 272 op, 254300582.00 ns, 934.9286 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 272 op, 250082724.00 ns, 919.4218 us/op
+WorkloadActual   2: 272 op, 250785835.00 ns, 922.0067 us/op
+WorkloadActual   3: 272 op, 254587897.00 ns, 935.9849 us/op
+WorkloadActual   4: 272 op, 269059108.00 ns, 989.1879 us/op
+WorkloadActual   5: 272 op, 254542579.00 ns, 935.8183 us/op
+WorkloadActual   6: 272 op, 258589037.00 ns, 950.6950 us/op
+WorkloadActual   7: 272 op, 250008550.00 ns, 919.1491 us/op
+WorkloadActual   8: 272 op, 254521668.00 ns, 935.7414 us/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 272 op, 253813227.00 ns, 933.1369 us/op
+WorkloadResult   1: 272 op, 250082724.00 ns, 919.4218 us/op
+WorkloadResult   2: 272 op, 250785835.00 ns, 922.0067 us/op
+WorkloadResult   3: 272 op, 254587897.00 ns, 935.9849 us/op
+WorkloadResult   4: 272 op, 254542579.00 ns, 935.8183 us/op
+WorkloadResult   5: 272 op, 258589037.00 ns, 950.6950 us/op
+WorkloadResult   6: 272 op, 250008550.00 ns, 919.1491 us/op
+WorkloadResult   7: 272 op, 254521668.00 ns, 935.7414 us/op
+// GC:  16 6 0 278652032 272
+
+// AfterAll
+// Benchmark Process 5083 has exited with code 0.
+
+Mean = 931.260 μs, StdErr = 4.401 μs (0.47%), N = 7, StdDev = 11.643 μs
+Min = 919.149 μs, Q1 = 920.714 μs, Median = 935.741 μs, Q3 = 935.902 μs, Max = 950.695 μs
+IQR = 15.187 μs, LowerFence = 897.933 μs, UpperFence = 958.683 μs
+ConfidenceInterval = [905.037 μs; 957.482 μs] (CI 99.9%), Margin = 26.222 μs (2.82% of Mean)
+Skewness = 0.31, Kurtosis = 1.5, MValue = 2
+
+// ** Remained 15 (45.5 %) benchmark(s) to run. Estimated finish 2026-12-24 13:56 (0h 1m from now) **
+// **************************
+// Benchmark: SheetList.Npoi: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 36457 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.SheetList.Npoi --job Quick --diagnoserRunMode 3 --benchmarkId 18 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 111027962.00 ns, 111.0280 ms/op
+WorkloadJitting  2: 30 op, 169735880.00 ns, 5.6579 ms/op
+WorkloadJitting  3: 30 op, 93095505.00 ns, 3.1032 ms/op
+WorkloadJitting  4: 1 op, 2777049.00 ns, 2.7770 ms/op
+
+WorkloadPilot    1: 1 op, 2056315.00 ns, 2.0563 ms/op
+
+WorkloadPilot    1: 16 op, 32422513.00 ns, 2.0264 ms/op
+WorkloadPilot    2: 128 op, 282149307.00 ns, 2.2043 ms/op
+
+WorkloadWarmup   1: 128 op, 271243374.00 ns, 2.1191 ms/op
+WorkloadWarmup   2: 128 op, 262287432.00 ns, 2.0491 ms/op
+WorkloadWarmup   3: 128 op, 275039469.00 ns, 2.1487 ms/op
+WorkloadWarmup   4: 128 op, 293167670.00 ns, 2.2904 ms/op
+WorkloadWarmup   5: 128 op, 262563237.00 ns, 2.0513 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 128 op, 254686034.00 ns, 1.9897 ms/op
+WorkloadActual   2: 128 op, 260853307.00 ns, 2.0379 ms/op
+WorkloadActual   3: 128 op, 273012295.00 ns, 2.1329 ms/op
+WorkloadActual   4: 128 op, 257400537.00 ns, 2.0109 ms/op
+WorkloadActual   5: 128 op, 259933752.00 ns, 2.0307 ms/op
+WorkloadActual   6: 128 op, 258998197.00 ns, 2.0234 ms/op
+WorkloadActual   7: 128 op, 268404501.00 ns, 2.0969 ms/op
+WorkloadActual   8: 128 op, 258153772.00 ns, 2.0168 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 128 op, 256767216.00 ns, 2.0060 ms/op
+WorkloadResult   1: 128 op, 254686034.00 ns, 1.9897 ms/op
+WorkloadResult   2: 128 op, 260853307.00 ns, 2.0379 ms/op
+WorkloadResult   3: 128 op, 257400537.00 ns, 2.0109 ms/op
+WorkloadResult   4: 128 op, 259933752.00 ns, 2.0307 ms/op
+WorkloadResult   5: 128 op, 258998197.00 ns, 2.0234 ms/op
+WorkloadResult   6: 128 op, 268404501.00 ns, 2.0969 ms/op
+WorkloadResult   7: 128 op, 258153772.00 ns, 2.0168 ms/op
+// GC:  36 36 36 155313608 128
+
+// AfterAll
+// Benchmark Process 5122 has exited with code 0.
+
+Mean = 2.029 ms, StdErr = 0.013 ms (0.62%), N = 7, StdDev = 0.034 ms
+Min = 1.990 ms, Q1 = 2.014 ms, Median = 2.023 ms, Q3 = 2.034 ms, Max = 2.097 ms
+IQR = 0.020 ms, LowerFence = 1.983 ms, UpperFence = 2.065 ms
+ConfidenceInterval = [1.954 ms; 2.105 ms] (CI 99.9%), Margin = 0.075 ms (3.72% of Mean)
+Skewness = 0.89, Kurtosis = 2.64, MValue = 2
+
+// ** Remained 14 (42.4 %) benchmark(s) to run. Estimated finish 2026-12-24 13:56 (0h 1m from now) **
+// **************************
+// Benchmark: SheetList.OpenXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 37247 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.SheetList.OpenXml --job Quick --diagnoserRunMode 3 --benchmarkId 19 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 37563110.00 ns, 37.5631 ms/op
+WorkloadJitting  2: 30 op, 35902643.00 ns, 1.1968 ms/op
+WorkloadJitting  3: 30 op, 40321673.00 ns, 1.3441 ms/op
+WorkloadJitting  4: 1 op, 1974743.00 ns, 1.9747 ms/op
+
+WorkloadPilot    1: 1 op, 825169.00 ns, 825.1690 us/op
+
+WorkloadPilot    1: 16 op, 10528937.00 ns, 658.0586 us/op
+WorkloadPilot    2: 384 op, 254593427.00 ns, 663.0037 us/op
+
+WorkloadWarmup   1: 384 op, 235930823.00 ns, 614.4032 us/op
+WorkloadWarmup   2: 384 op, 245658910.00 ns, 639.7367 us/op
+WorkloadWarmup   3: 384 op, 231299503.00 ns, 602.3425 us/op
+WorkloadWarmup   4: 384 op, 229298707.00 ns, 597.1320 us/op
+WorkloadWarmup   5: 384 op, 228418394.00 ns, 594.8396 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 384 op, 226716637.00 ns, 590.4079 us/op
+WorkloadActual   2: 384 op, 223461371.00 ns, 581.9307 us/op
+WorkloadActual   3: 384 op, 247157613.00 ns, 643.6396 us/op
+WorkloadActual   4: 384 op, 249079639.00 ns, 648.6449 us/op
+WorkloadActual   5: 384 op, 238400820.00 ns, 620.8355 us/op
+WorkloadActual   6: 384 op, 251663084.00 ns, 655.3726 us/op
+WorkloadActual   7: 384 op, 229664384.00 ns, 598.0843 us/op
+WorkloadActual   8: 384 op, 236137232.00 ns, 614.9407 us/op
+WorkloadActual   9: 384 op, 241014885.00 ns, 627.6429 us/op
+WorkloadActual  10: 384 op, 229201732.00 ns, 596.8795 us/op
+WorkloadActual  11: 384 op, 225514320.00 ns, 587.2769 us/op
+WorkloadActual  12: 384 op, 235999239.00 ns, 614.5814 us/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 384 op, 237526269.00 ns, 618.5580 us/op
+WorkloadResult   1: 384 op, 226716637.00 ns, 590.4079 us/op
+WorkloadResult   2: 384 op, 223461371.00 ns, 581.9307 us/op
+WorkloadResult   3: 384 op, 247157613.00 ns, 643.6396 us/op
+WorkloadResult   4: 384 op, 249079639.00 ns, 648.6449 us/op
+WorkloadResult   5: 384 op, 238400820.00 ns, 620.8355 us/op
+WorkloadResult   6: 384 op, 251663084.00 ns, 655.3726 us/op
+WorkloadResult   7: 384 op, 229664384.00 ns, 598.0843 us/op
+WorkloadResult   8: 384 op, 236137232.00 ns, 614.9407 us/op
+WorkloadResult   9: 384 op, 241014885.00 ns, 627.6429 us/op
+WorkloadResult  10: 384 op, 229201732.00 ns, 596.8795 us/op
+WorkloadResult  11: 384 op, 225514320.00 ns, 587.2769 us/op
+WorkloadResult  12: 384 op, 235999239.00 ns, 614.5814 us/op
+// GC:  4 0 0 81714184 384
+
+// AfterAll
+// Benchmark Process 5151 has exited with code 0.
+
+Mean = 615.020 μs, StdErr = 7.208 μs (1.17%), N = 12, StdDev = 24.968 μs
+Min = 581.931 μs, Q1 = 595.262 μs, Median = 614.761 μs, Q3 = 631.642 μs, Max = 655.373 μs
+IQR = 36.380 μs, LowerFence = 540.691 μs, UpperFence = 686.213 μs
+ConfidenceInterval = [583.039 μs; 647.000 μs] (CI 99.9%), Margin = 31.981 μs (5.20% of Mean)
+Skewness = 0.25, Kurtosis = 1.5, MValue = 2
+
+// ** Remained 13 (39.4 %) benchmark(s) to run. Estimated finish 2026-12-24 13:56 (0h 1m from now) **
+// **************************
+// Benchmark: SheetList.SylvanDataExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 35567 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.SheetList.SylvanDataExcel --job Quick --diagnoserRunMode 3 --benchmarkId 20 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 29691649.00 ns, 29.6916 ms/op
+WorkloadJitting  2: 30 op, 13484580.00 ns, 449.4860 us/op
+WorkloadJitting  3: 30 op, 14036367.00 ns, 467.8789 us/op
+WorkloadJitting  4: 1 op, 762562.00 ns, 762.5620 us/op
+
+WorkloadPilot    1: 1 op, 308726.00 ns, 308.7260 us/op
+
+WorkloadPilot    1: 16 op, 3869764.00 ns, 241.8603 us/op
+WorkloadPilot    2: 1040 op, 246989387.00 ns, 237.4898 us/op
+WorkloadPilot    3: 1056 op, 247535693.00 ns, 234.4088 us/op
+WorkloadPilot    4: 1072 op, 252340202.00 ns, 235.3920 us/op
+
+WorkloadWarmup   1: 1072 op, 256134065.00 ns, 238.9310 us/op
+WorkloadWarmup   2: 1072 op, 255548273.00 ns, 238.3846 us/op
+WorkloadWarmup   3: 1072 op, 251107534.00 ns, 234.2421 us/op
+WorkloadWarmup   4: 1072 op, 246562520.00 ns, 230.0024 us/op
+WorkloadWarmup   5: 1072 op, 245731791.00 ns, 229.2274 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 1072 op, 247203145.00 ns, 230.5999 us/op
+WorkloadActual   2: 1072 op, 249311164.00 ns, 232.5664 us/op
+WorkloadActual   3: 1072 op, 272720352.00 ns, 254.4033 us/op
+WorkloadActual   4: 1072 op, 259683644.00 ns, 242.2422 us/op
+WorkloadActual   5: 1072 op, 258446015.00 ns, 241.0877 us/op
+WorkloadActual   6: 1072 op, 253934755.00 ns, 236.8794 us/op
+WorkloadActual   7: 1072 op, 269191197.00 ns, 251.1112 us/op
+WorkloadActual   8: 1072 op, 261566623.00 ns, 243.9987 us/op
+WorkloadActual   9: 1072 op, 258969311.00 ns, 241.5758 us/op
+WorkloadActual  10: 1072 op, 246056742.00 ns, 229.5305 us/op
+WorkloadActual  11: 1072 op, 248444525.00 ns, 231.7580 us/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 1072 op, 264093653.00 ns, 246.3560 us/op
+WorkloadResult   1: 1072 op, 247203145.00 ns, 230.5999 us/op
+WorkloadResult   2: 1072 op, 249311164.00 ns, 232.5664 us/op
+WorkloadResult   3: 1072 op, 272720352.00 ns, 254.4033 us/op
+WorkloadResult   4: 1072 op, 259683644.00 ns, 242.2422 us/op
+WorkloadResult   5: 1072 op, 258446015.00 ns, 241.0877 us/op
+WorkloadResult   6: 1072 op, 253934755.00 ns, 236.8794 us/op
+WorkloadResult   7: 1072 op, 269191197.00 ns, 251.1112 us/op
+WorkloadResult   8: 1072 op, 261566623.00 ns, 243.9987 us/op
+WorkloadResult   9: 1072 op, 258969311.00 ns, 241.5758 us/op
+WorkloadResult  10: 1072 op, 246056742.00 ns, 229.5305 us/op
+WorkloadResult  11: 1072 op, 248444525.00 ns, 231.7580 us/op
+// GC:  44 44 44 326248368 1072
+
+// AfterAll
+// Benchmark Process 5169 has exited with code 0.
+
+Mean = 239.614 μs, StdErr = 2.495 μs (1.04%), N = 11, StdDev = 8.276 μs
+Min = 229.531 μs, Q1 = 232.162 μs, Median = 241.088 μs, Q3 = 243.120 μs, Max = 254.403 μs
+IQR = 10.958 μs, LowerFence = 215.725 μs, UpperFence = 259.558 μs
+ConfidenceInterval = [228.169 μs; 251.059 μs] (CI 99.9%), Margin = 11.445 μs (4.78% of Mean)
+Skewness = 0.36, Kurtosis = 1.73, MValue = 2
+
+// ** Remained 12 (36.4 %) benchmark(s) to run. Estimated finish 2026-12-24 13:56 (0h 1m from now) **
+// ***** BenchmarkRunner: Finish  *****
+
+// * Export *
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.SheetList-report.csv
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.SheetList-report-github.md
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.SheetList-report.html
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.SheetList-report-full.json
+
+// * Detailed results *
+SheetList.SylvanDataExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 239.614 μs, StdErr = 2.495 μs (1.04%), N = 11, StdDev = 8.276 μs
+Min = 229.531 μs, Q1 = 232.162 μs, Median = 241.088 μs, Q3 = 243.120 μs, Max = 254.403 μs
+IQR = 10.958 μs, LowerFence = 215.725 μs, UpperFence = 259.558 μs
+ConfidenceInterval = [228.169 μs; 251.059 μs] (CI 99.9%), Margin = 11.445 μs (4.78% of Mean)
+Skewness = 0.36, Kurtosis = 1.73, MValue = 2
+-------------------- Histogram --------------------
+[224.647 μs ; 235.555 μs) | @@@@
+[235.555 μs ; 247.873 μs) | @@@@@
+[247.873 μs ; 259.287 μs) | @@
+---------------------------------------------------
+
+SheetList.OpenXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 615.020 μs, StdErr = 7.208 μs (1.17%), N = 12, StdDev = 24.968 μs
+Min = 581.931 μs, Q1 = 595.262 μs, Median = 614.761 μs, Q3 = 631.642 μs, Max = 655.373 μs
+IQR = 36.380 μs, LowerFence = 540.691 μs, UpperFence = 686.213 μs
+ConfidenceInterval = [583.039 μs; 647.000 μs] (CI 99.9%), Margin = 31.981 μs (5.20% of Mean)
+Skewness = 0.25, Kurtosis = 1.5, MValue = 2
+-------------------- Histogram --------------------
+[567.617 μs ; 586.795 μs) | @
+[586.795 μs ; 615.423 μs) | @@@@@@
+[615.423 μs ; 655.822 μs) | @@@@@
+---------------------------------------------------
+
+SheetList.MiniExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 931.260 μs, StdErr = 4.401 μs (0.47%), N = 7, StdDev = 11.643 μs
+Min = 919.149 μs, Q1 = 920.714 μs, Median = 935.741 μs, Q3 = 935.902 μs, Max = 950.695 μs
+IQR = 15.187 μs, LowerFence = 897.933 μs, UpperFence = 958.683 μs
+ConfidenceInterval = [905.037 μs; 957.482 μs] (CI 99.9%), Margin = 26.222 μs (2.82% of Mean)
+Skewness = 0.31, Kurtosis = 1.5, MValue = 2
+-------------------- Histogram --------------------
+[911.161 μs ; 938.286 μs) | @@@@@@
+[938.286 μs ; 958.683 μs) | @
+---------------------------------------------------
+
+SheetList.Npoi: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 2.029 ms, StdErr = 0.013 ms (0.62%), N = 7, StdDev = 0.034 ms
+Min = 1.990 ms, Q1 = 2.014 ms, Median = 2.023 ms, Q3 = 2.034 ms, Max = 2.097 ms
+IQR = 0.020 ms, LowerFence = 1.983 ms, UpperFence = 2.065 ms
+ConfidenceInterval = [1.954 ms; 2.105 ms] (CI 99.9%), Margin = 0.075 ms (3.72% of Mean)
+Skewness = 0.89, Kurtosis = 2.64, MValue = 2
+-------------------- Histogram --------------------
+[1.967 ms ; 2.047 ms) | @@@@@@
+[2.047 ms ; 2.120 ms) | @
+---------------------------------------------------
+
+SheetList.ExcelDataReader: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 3.507 ms, StdErr = 0.009 ms (0.25%), N = 8, StdDev = 0.025 ms
+Min = 3.482 ms, Q1 = 3.489 ms, Median = 3.500 ms, Q3 = 3.520 ms, Max = 3.552 ms
+IQR = 0.031 ms, LowerFence = 3.441 ms, UpperFence = 3.567 ms
+ConfidenceInterval = [3.460 ms; 3.555 ms] (CI 99.9%), Margin = 0.047 ms (1.35% of Mean)
+Skewness = 0.59, Kurtosis = 1.74, MValue = 2
+-------------------- Histogram --------------------
+[3.466 ms ; 3.569 ms) | @@@@@@@@
+---------------------------------------------------
+
+SheetList.ClosedXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 25.585 ms, StdErr = 0.073 ms (0.29%), N = 7, StdDev = 0.193 ms
+Min = 25.253 ms, Q1 = 25.499 ms, Median = 25.644 ms, Q3 = 25.702 ms, Max = 25.794 ms
+IQR = 0.203 ms, LowerFence = 25.194 ms, UpperFence = 26.006 ms
+ConfidenceInterval = [25.150 ms; 26.020 ms] (CI 99.9%), Margin = 0.435 ms (1.70% of Mean)
+Skewness = -0.54, Kurtosis = 1.64, MValue = 2
+-------------------- Histogram --------------------
+[25.121 ms ; 25.927 ms) | @@@@@@@
+---------------------------------------------------
+
+// * Summary *
+
+BenchmarkDotNet v0.16.0-preview.2, Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)
+AMD EPYC 7763 3.24GHz, 1 CPU, 4 logical and 2 physical cores
+Memory: 15.61 GB Total, 0.79 GB Available
+.NET SDK 11.0.101
+  [Host] : .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+  Quick  : .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+
+Job=Quick  MaxRelativeError=0.05  Arguments=/p:MatrixMode=Benchmark  
+IterationTime=250ms  MaxIterationCount=12  MaxWarmupIterationCount=5  
+MinIterationCount=8  MinWarmupIterationCount=3  
+
+| Method          | Mean        | Error     | StdDev    | Gen0     | Gen1     | Gen2     | Allocated  |
+|---------------- |------------:|----------:|----------:|---------:|---------:|---------:|-----------:|
+| SylvanDataExcel |    239.6 μs |  11.45 μs |   8.28 μs |  41.0448 |  41.0448 |  41.0448 |   297.2 KB |
+| OpenXml         |    615.0 μs |  31.98 μs |  24.97 μs |  10.4167 |        - |        - |  207.81 KB |
+| MiniExcel       |    931.3 μs |  26.22 μs |  11.64 μs |  58.8235 |  22.0588 |        - | 1000.45 KB |
+| Npoi            |  2,029.5 μs |  75.48 μs |  33.52 μs | 281.2500 | 281.2500 | 281.2500 | 1184.95 KB |
+| ExcelDataReader |  3,507.2 μs |  47.30 μs |  24.74 μs |  62.5000 |  12.5000 |        - | 1106.12 KB |
+| ClosedXml       | 25,584.6 μs | 434.92 μs | 193.11 μs | 444.4444 | 333.3333 |        - | 9281.77 KB |
+
+// * Hints *
+Outliers
+  SheetList.MiniExcel: Quick -> 1 outlier  was  removed (989.19 μs)
+  SheetList.Npoi: Quick      -> 1 outlier  was  removed (2.13 ms)
+  SheetList.ClosedXml: Quick -> 1 outlier  was  removed (26.11 ms)
+
+// * Legends *
+  Mean      : Arithmetic mean of all measurements
+  Error     : Half of 99.9% confidence interval
+  StdDev    : Standard deviation of all measurements
+  Gen0      : GC Generation 0 collects per 1000 operations
+  Gen1      : GC Generation 1 collects per 1000 operations
+  Gen2      : GC Generation 2 collects per 1000 operations
+  Allocated : Allocated memory per single operation (managed only, inclusive, 1KB = 1024B)
+  1 μs      : 1 Microsecond (0.000001 sec)
+
+// * Diagnostic Output - MemoryDiagnoser *
+
+
+// ***** BenchmarkRunner: End *****
+Run time: 00:00:41 (41.14 sec), executed benchmarks: 6
+
+// Found 6 benchmarks:
+//   StreamRows.ClosedXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   StreamRows.ExcelDataReader: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   StreamRows.MiniExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   StreamRows.Npoi: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   StreamRows.OpenXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   StreamRows.SylvanDataExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+// **************************
+// Benchmark: StreamRows.ClosedXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 35735 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.StreamRows.ClosedXml --job Quick --diagnoserRunMode 3 --benchmarkId 21 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 412365417.00 ns, 412.3654 ms/op
+WorkloadJitting  2: 1 op, 105728816.00 ns, 105.7288 ms/op
+WorkloadJitting  3: 30 op, 1364148763.00 ns, 45.4716 ms/op
+WorkloadJitting  4: 30 op, 849931468.00 ns, 28.3310 ms/op
+WorkloadJitting  5: 1 op, 26289992.00 ns, 26.2900 ms/op
+
+WorkloadPilot    1: 1 op, 25914832.00 ns, 25.9148 ms/op
+
+WorkloadPilot    1: 2 op, 56572519.00 ns, 28.2863 ms/op
+WorkloadPilot    2: 9 op, 245483204.00 ns, 27.2759 ms/op
+
+WorkloadWarmup   1: 9 op, 252194254.00 ns, 28.0216 ms/op
+WorkloadWarmup   2: 9 op, 237917471.00 ns, 26.4353 ms/op
+WorkloadWarmup   3: 9 op, 247634373.00 ns, 27.5149 ms/op
+WorkloadWarmup   4: 9 op, 238569657.00 ns, 26.5077 ms/op
+WorkloadWarmup   5: 9 op, 242006707.00 ns, 26.8896 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 9 op, 244287012.00 ns, 27.1430 ms/op
+WorkloadActual   2: 9 op, 238507852.00 ns, 26.5009 ms/op
+WorkloadActual   3: 9 op, 239530348.00 ns, 26.6145 ms/op
+WorkloadActual   4: 9 op, 240451507.00 ns, 26.7168 ms/op
+WorkloadActual   5: 9 op, 240742830.00 ns, 26.7492 ms/op
+WorkloadActual   6: 9 op, 239069118.00 ns, 26.5632 ms/op
+WorkloadActual   7: 9 op, 248514635.00 ns, 27.6127 ms/op
+WorkloadActual   8: 9 op, 241050954.00 ns, 26.7834 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 9 op, 238613078.00 ns, 26.5126 ms/op
+WorkloadResult   1: 9 op, 244287012.00 ns, 27.1430 ms/op
+WorkloadResult   2: 9 op, 238507852.00 ns, 26.5009 ms/op
+WorkloadResult   3: 9 op, 239530348.00 ns, 26.6145 ms/op
+WorkloadResult   4: 9 op, 240451507.00 ns, 26.7168 ms/op
+WorkloadResult   5: 9 op, 240742830.00 ns, 26.7492 ms/op
+WorkloadResult   6: 9 op, 239069118.00 ns, 26.5632 ms/op
+WorkloadResult   7: 9 op, 241050954.00 ns, 26.7834 ms/op
+// GC:  5 3 0 86548936 9
+
+// AfterAll
+// Benchmark Process 5188 has exited with code 0.
+
+Mean = 26.724 ms, StdErr = 0.080 ms (0.30%), N = 7, StdDev = 0.211 ms
+Min = 26.501 ms, Q1 = 26.589 ms, Median = 26.717 ms, Q3 = 26.766 ms, Max = 27.143 ms
+IQR = 0.177 ms, LowerFence = 26.323 ms, UpperFence = 27.033 ms
+ConfidenceInterval = [26.249 ms; 27.200 ms] (CI 99.9%), Margin = 0.475 ms (1.78% of Mean)
+Skewness = 0.86, Kurtosis = 2.45, MValue = 2
+
+// ** Remained 11 (33.3 %) benchmark(s) to run. Estimated finish 2026-12-24 13:56 (0h 1m from now) **
+// **************************
+// Benchmark: StreamRows.ExcelDataReader: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 32935 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.StreamRows.ExcelDataReader --job Quick --diagnoserRunMode 3 --benchmarkId 22 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 66579022.00 ns, 66.5790 ms/op
+WorkloadJitting  2: 30 op, 656521034.00 ns, 21.8840 ms/op
+WorkloadJitting  3: 30 op, 266819297.00 ns, 8.8940 ms/op
+WorkloadJitting  4: 1 op, 8234290.00 ns, 8.2343 ms/op
+
+WorkloadPilot    1: 1 op, 8473665.00 ns, 8.4737 ms/op
+
+WorkloadPilot    1: 16 op, 135431235.00 ns, 8.4645 ms/op
+WorkloadPilot    2: 32 op, 266529580.00 ns, 8.3290 ms/op
+
+WorkloadWarmup   1: 32 op, 264402786.00 ns, 8.2626 ms/op
+WorkloadWarmup   2: 32 op, 274849703.00 ns, 8.5891 ms/op
+WorkloadWarmup   3: 32 op, 267308620.00 ns, 8.3534 ms/op
+WorkloadWarmup   4: 32 op, 266302194.00 ns, 8.3219 ms/op
+WorkloadWarmup   5: 32 op, 266923261.00 ns, 8.3414 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 32 op, 268903029.00 ns, 8.4032 ms/op
+WorkloadActual   2: 32 op, 266735020.00 ns, 8.3355 ms/op
+WorkloadActual   3: 32 op, 264757316.00 ns, 8.2737 ms/op
+WorkloadActual   4: 32 op, 274689379.00 ns, 8.5840 ms/op
+WorkloadActual   5: 32 op, 266354912.00 ns, 8.3236 ms/op
+WorkloadActual   6: 32 op, 266203995.00 ns, 8.3189 ms/op
+WorkloadActual   7: 32 op, 266786330.00 ns, 8.3371 ms/op
+WorkloadActual   8: 32 op, 268794376.00 ns, 8.3998 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 32 op, 265239726.00 ns, 8.2887 ms/op
+WorkloadResult   1: 32 op, 268903029.00 ns, 8.4032 ms/op
+WorkloadResult   2: 32 op, 266735020.00 ns, 8.3355 ms/op
+WorkloadResult   3: 32 op, 264757316.00 ns, 8.2737 ms/op
+WorkloadResult   4: 32 op, 266354912.00 ns, 8.3236 ms/op
+WorkloadResult   5: 32 op, 266203995.00 ns, 8.3189 ms/op
+WorkloadResult   6: 32 op, 266786330.00 ns, 8.3371 ms/op
+WorkloadResult   7: 32 op, 268794376.00 ns, 8.3998 ms/op
+// GC:  5 2 0 84154880 32
+
+// AfterAll
+// Benchmark Process 5212 has exited with code 0.
+
+Mean = 8.342 ms, StdErr = 0.017 ms (0.21%), N = 7, StdDev = 0.046 ms
+Min = 8.274 ms, Q1 = 8.321 ms, Median = 8.335 ms, Q3 = 8.368 ms, Max = 8.403 ms
+IQR = 0.047 ms, LowerFence = 8.250 ms, UpperFence = 8.439 ms
+ConfidenceInterval = [8.238 ms; 8.445 ms] (CI 99.9%), Margin = 0.104 ms (1.24% of Mean)
+Skewness = 0.14, Kurtosis = 1.52, MValue = 2
+
+// ** Remained 10 (30.3 %) benchmark(s) to run. Estimated finish 2026-12-24 13:56 (0h 1m from now) **
+// **************************
+// Benchmark: StreamRows.MiniExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 37927 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.StreamRows.MiniExcel --job Quick --diagnoserRunMode 3 --benchmarkId 23 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 62806756.00 ns, 62.8068 ms/op
+WorkloadJitting  2: 30 op, 719604606.00 ns, 23.9868 ms/op
+WorkloadJitting  3: 30 op, 364216495.00 ns, 12.1405 ms/op
+WorkloadJitting  4: 1 op, 10350543.00 ns, 10.3505 ms/op
+
+WorkloadPilot    1: 1 op, 10234335.00 ns, 10.2343 ms/op
+
+WorkloadPilot    1: 16 op, 166990054.00 ns, 10.4369 ms/op
+WorkloadPilot    2: 32 op, 330883372.00 ns, 10.3401 ms/op
+
+WorkloadWarmup   1: 32 op, 345116536.00 ns, 10.7849 ms/op
+WorkloadWarmup   2: 32 op, 334273677.00 ns, 10.4461 ms/op
+WorkloadWarmup   3: 32 op, 332043936.00 ns, 10.3764 ms/op
+WorkloadWarmup   4: 32 op, 340409644.00 ns, 10.6378 ms/op
+WorkloadWarmup   5: 32 op, 338343743.00 ns, 10.5732 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 32 op, 333773992.00 ns, 10.4304 ms/op
+WorkloadActual   2: 32 op, 331277747.00 ns, 10.3524 ms/op
+WorkloadActual   3: 32 op, 334016905.00 ns, 10.4380 ms/op
+WorkloadActual   4: 32 op, 337468782.00 ns, 10.5459 ms/op
+WorkloadActual   5: 32 op, 338249687.00 ns, 10.5703 ms/op
+WorkloadActual   6: 32 op, 331125443.00 ns, 10.3477 ms/op
+WorkloadActual   7: 32 op, 334338154.00 ns, 10.4481 ms/op
+WorkloadActual   8: 32 op, 332081156.00 ns, 10.3775 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 32 op, 334078399.00 ns, 10.4399 ms/op
+WorkloadResult   1: 32 op, 333773992.00 ns, 10.4304 ms/op
+WorkloadResult   2: 32 op, 331277747.00 ns, 10.3524 ms/op
+WorkloadResult   3: 32 op, 334016905.00 ns, 10.4380 ms/op
+WorkloadResult   4: 32 op, 337468782.00 ns, 10.5459 ms/op
+WorkloadResult   5: 32 op, 338249687.00 ns, 10.5703 ms/op
+WorkloadResult   6: 32 op, 331125443.00 ns, 10.3477 ms/op
+WorkloadResult   7: 32 op, 334338154.00 ns, 10.4481 ms/op
+WorkloadResult   8: 32 op, 332081156.00 ns, 10.3775 ms/op
+// GC:  6 4 0 114029872 32
+
+// AfterAll
+// Benchmark Process 5233 has exited with code 0.
+
+Mean = 10.439 ms, StdErr = 0.029 ms (0.28%), N = 8, StdDev = 0.083 ms
+Min = 10.348 ms, Q1 = 10.371 ms, Median = 10.434 ms, Q3 = 10.473 ms, Max = 10.570 ms
+IQR = 0.101 ms, LowerFence = 10.219 ms, UpperFence = 10.624 ms
+ConfidenceInterval = [10.280 ms; 10.598 ms] (CI 99.9%), Margin = 0.159 ms (1.52% of Mean)
+Skewness = 0.41, Kurtosis = 1.49, MValue = 2
+
+// ** Remained 9 (27.3 %) benchmark(s) to run. Estimated finish 2026-12-24 13:56 (0h 1m from now) **
+// **************************
+// Benchmark: StreamRows.Npoi: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 45511 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.StreamRows.Npoi --job Quick --diagnoserRunMode 3 --benchmarkId 24 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 162578548.00 ns, 162.5785 ms/op
+WorkloadJitting  2: 30 op, 1315939238.00 ns, 43.8646 ms/op
+WorkloadJitting  3: 30 op, 503345999.00 ns, 16.7782 ms/op
+WorkloadJitting  4: 1 op, 11645725.00 ns, 11.6457 ms/op
+
+WorkloadPilot    1: 1 op, 12142671.00 ns, 12.1427 ms/op
+
+WorkloadPilot    1: 16 op, 243357986.00 ns, 15.2099 ms/op
+
+WorkloadWarmup   1: 16 op, 251764613.00 ns, 15.7353 ms/op
+WorkloadWarmup   2: 16 op, 251227250.00 ns, 15.7017 ms/op
+WorkloadWarmup   3: 16 op, 255888735.00 ns, 15.9930 ms/op
+WorkloadWarmup   4: 16 op, 250248277.00 ns, 15.6405 ms/op
+WorkloadWarmup   5: 16 op, 252434791.00 ns, 15.7772 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 16 op, 243451474.00 ns, 15.2157 ms/op
+WorkloadActual   2: 16 op, 253300985.00 ns, 15.8313 ms/op
+WorkloadActual   3: 16 op, 249083587.00 ns, 15.5677 ms/op
+WorkloadActual   4: 16 op, 240067880.00 ns, 15.0042 ms/op
+WorkloadActual   5: 16 op, 245626507.00 ns, 15.3517 ms/op
+WorkloadActual   6: 16 op, 242207903.00 ns, 15.1380 ms/op
+WorkloadActual   7: 16 op, 245241126.00 ns, 15.3276 ms/op
+WorkloadActual   8: 16 op, 247522340.00 ns, 15.4701 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 16 op, 247216801.00 ns, 15.4511 ms/op
+WorkloadResult   1: 16 op, 243451474.00 ns, 15.2157 ms/op
+WorkloadResult   2: 16 op, 253300985.00 ns, 15.8313 ms/op
+WorkloadResult   3: 16 op, 249083587.00 ns, 15.5677 ms/op
+WorkloadResult   4: 16 op, 240067880.00 ns, 15.0042 ms/op
+WorkloadResult   5: 16 op, 245626507.00 ns, 15.3517 ms/op
+WorkloadResult   6: 16 op, 242207903.00 ns, 15.1380 ms/op
+WorkloadResult   7: 16 op, 245241126.00 ns, 15.3276 ms/op
+WorkloadResult   8: 16 op, 247522340.00 ns, 15.4701 ms/op
+// GC:  10 7 4 183623600 16
+
+// AfterAll
+// Benchmark Process 5250 has exited with code 0.
+
+Mean = 15.363 ms, StdErr = 0.092 ms (0.60%), N = 8, StdDev = 0.261 ms
+Min = 15.004 ms, Q1 = 15.196 ms, Median = 15.340 ms, Q3 = 15.495 ms, Max = 15.831 ms
+IQR = 0.298 ms, LowerFence = 14.749 ms, UpperFence = 15.942 ms
+ConfidenceInterval = [14.865 ms; 15.861 ms] (CI 99.9%), Margin = 0.498 ms (3.24% of Mean)
+Skewness = 0.36, Kurtosis = 1.89, MValue = 2
+
+// ** Remained 8 (24.2 %) benchmark(s) to run. Estimated finish 2026-12-24 13:56 (0h 0m from now) **
+// **************************
+// Benchmark: StreamRows.OpenXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 39619 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.StreamRows.OpenXml --job Quick --diagnoserRunMode 3 --benchmarkId 25 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 109022913.00 ns, 109.0229 ms/op
+WorkloadJitting  2: 30 op, 992969168.00 ns, 33.0990 ms/op
+WorkloadJitting  3: 30 op, 434623897.00 ns, 14.4875 ms/op
+WorkloadJitting  4: 1 op, 14559306.00 ns, 14.5593 ms/op
+
+WorkloadPilot    1: 1 op, 15806021.00 ns, 15.8060 ms/op
+
+WorkloadPilot    1: 16 op, 220368084.00 ns, 13.7730 ms/op
+WorkloadPilot    2: 32 op, 447571037.00 ns, 13.9866 ms/op
+
+WorkloadWarmup   1: 32 op, 434926799.00 ns, 13.5915 ms/op
+WorkloadWarmup   2: 32 op, 435080490.00 ns, 13.5963 ms/op
+WorkloadWarmup   3: 32 op, 440088739.00 ns, 13.7528 ms/op
+WorkloadWarmup   4: 32 op, 432533753.00 ns, 13.5167 ms/op
+WorkloadWarmup   5: 32 op, 443204911.00 ns, 13.8502 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 32 op, 438513123.00 ns, 13.7035 ms/op
+WorkloadActual   2: 32 op, 432419410.00 ns, 13.5131 ms/op
+WorkloadActual   3: 32 op, 437639543.00 ns, 13.6762 ms/op
+WorkloadActual   4: 32 op, 436774718.00 ns, 13.6492 ms/op
+WorkloadActual   5: 32 op, 445722569.00 ns, 13.9288 ms/op
+WorkloadActual   6: 32 op, 438997195.00 ns, 13.7187 ms/op
+WorkloadActual   7: 32 op, 440809745.00 ns, 13.7753 ms/op
+WorkloadActual   8: 32 op, 437909587.00 ns, 13.6847 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 32 op, 440995460.00 ns, 13.7811 ms/op
+WorkloadResult   1: 32 op, 438513123.00 ns, 13.7035 ms/op
+WorkloadResult   2: 32 op, 432419410.00 ns, 13.5131 ms/op
+WorkloadResult   3: 32 op, 437639543.00 ns, 13.6762 ms/op
+WorkloadResult   4: 32 op, 436774718.00 ns, 13.6492 ms/op
+WorkloadResult   5: 32 op, 438997195.00 ns, 13.7187 ms/op
+WorkloadResult   6: 32 op, 440809745.00 ns, 13.7753 ms/op
+WorkloadResult   7: 32 op, 437909587.00 ns, 13.6847 ms/op
+// GC:  11 2 0 191631456 32
+
+// AfterAll
+// Benchmark Process 5266 has exited with code 0.
+
+Mean = 13.674 ms, StdErr = 0.031 ms (0.22%), N = 7, StdDev = 0.081 ms
+Min = 13.513 ms, Q1 = 13.663 ms, Median = 13.685 ms, Q3 = 13.711 ms, Max = 13.775 ms
+IQR = 0.048 ms, LowerFence = 13.590 ms, UpperFence = 13.784 ms
+ConfidenceInterval = [13.491 ms; 13.858 ms] (CI 99.9%), Margin = 0.183 ms (1.34% of Mean)
+Skewness = -0.81, Kurtosis = 2.56, MValue = 2
+
+// ** Remained 7 (21.2 %) benchmark(s) to run. Estimated finish 2026-12-24 13:57 (0h 0m from now) **
+// **************************
+// Benchmark: StreamRows.SylvanDataExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 44507 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.StreamRows.SylvanDataExcel --job Quick --diagnoserRunMode 3 --benchmarkId 26 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 40633419.00 ns, 40.6334 ms/op
+WorkloadJitting  2: 30 op, 372774700.00 ns, 12.4258 ms/op
+WorkloadJitting  3: 30 op, 97405191.00 ns, 3.2468 ms/op
+WorkloadJitting  4: 1 op, 3856870.00 ns, 3.8569 ms/op
+
+WorkloadPilot    1: 1 op, 3011496.00 ns, 3.0115 ms/op
+
+WorkloadPilot    1: 16 op, 47781328.00 ns, 2.9863 ms/op
+WorkloadPilot    2: 96 op, 308040043.00 ns, 3.2088 ms/op
+WorkloadPilot    3: 80 op, 248973028.00 ns, 3.1122 ms/op
+
+WorkloadWarmup   1: 80 op, 249974966.00 ns, 3.1247 ms/op
+WorkloadWarmup   2: 80 op, 254491376.00 ns, 3.1811 ms/op
+WorkloadWarmup   3: 80 op, 263431615.00 ns, 3.2929 ms/op
+WorkloadWarmup   4: 80 op, 240517068.00 ns, 3.0065 ms/op
+WorkloadWarmup   5: 80 op, 239257570.00 ns, 2.9907 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 80 op, 239471349.00 ns, 2.9934 ms/op
+WorkloadActual   2: 80 op, 248018636.00 ns, 3.1002 ms/op
+WorkloadActual   3: 80 op, 253643206.00 ns, 3.1705 ms/op
+WorkloadActual   4: 80 op, 239091010.00 ns, 2.9886 ms/op
+WorkloadActual   5: 80 op, 238691877.00 ns, 2.9836 ms/op
+WorkloadActual   6: 80 op, 238869267.00 ns, 2.9859 ms/op
+WorkloadActual   7: 80 op, 240003180.00 ns, 3.0000 ms/op
+WorkloadActual   8: 80 op, 238382831.00 ns, 2.9798 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 80 op, 237577540.00 ns, 2.9697 ms/op
+WorkloadResult   1: 80 op, 239471349.00 ns, 2.9934 ms/op
+WorkloadResult   2: 80 op, 239091010.00 ns, 2.9886 ms/op
+WorkloadResult   3: 80 op, 238691877.00 ns, 2.9836 ms/op
+WorkloadResult   4: 80 op, 238869267.00 ns, 2.9859 ms/op
+WorkloadResult   5: 80 op, 240003180.00 ns, 3.0000 ms/op
+WorkloadResult   6: 80 op, 238382831.00 ns, 2.9798 ms/op
+// GC:  3 3 3 24428368 80
+
+// AfterAll
+// Benchmark Process 5283 has exited with code 0.
+
+Mean = 2.989 ms, StdErr = 0.003 ms (0.10%), N = 6, StdDev = 0.007 ms
+Min = 2.980 ms, Q1 = 2.984 ms, Median = 2.987 ms, Q3 = 2.992 ms, Max = 3.000 ms
+IQR = 0.008 ms, LowerFence = 2.972 ms, UpperFence = 3.004 ms
+ConfidenceInterval = [2.968 ms; 3.009 ms] (CI 99.9%), Margin = 0.020 ms (0.68% of Mean)
+Skewness = 0.35, Kurtosis = 1.47, MValue = 2
+
+// ** Remained 6 (18.2 %) benchmark(s) to run. Estimated finish 2026-12-24 13:57 (0h 0m from now) **
+// ***** BenchmarkRunner: Finish  *****
+
+// * Export *
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.StreamRows-report.csv
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.StreamRows-report-github.md
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.StreamRows-report.html
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.StreamRows-report-full.json
+
+// * Detailed results *
+StreamRows.SylvanDataExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 2.989 ms, StdErr = 0.003 ms (0.10%), N = 6, StdDev = 0.007 ms
+Min = 2.980 ms, Q1 = 2.984 ms, Median = 2.987 ms, Q3 = 2.992 ms, Max = 3.000 ms
+IQR = 0.008 ms, LowerFence = 2.972 ms, UpperFence = 3.004 ms
+ConfidenceInterval = [2.968 ms; 3.009 ms] (CI 99.9%), Margin = 0.020 ms (0.68% of Mean)
+Skewness = 0.35, Kurtosis = 1.47, MValue = 2
+-------------------- Histogram --------------------
+[2.975 ms ; 3.005 ms) | @@@@@@
+---------------------------------------------------
+
+StreamRows.ExcelDataReader: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 8.342 ms, StdErr = 0.017 ms (0.21%), N = 7, StdDev = 0.046 ms
+Min = 8.274 ms, Q1 = 8.321 ms, Median = 8.335 ms, Q3 = 8.368 ms, Max = 8.403 ms
+IQR = 0.047 ms, LowerFence = 8.250 ms, UpperFence = 8.439 ms
+ConfidenceInterval = [8.238 ms; 8.445 ms] (CI 99.9%), Margin = 0.104 ms (1.24% of Mean)
+Skewness = 0.14, Kurtosis = 1.52, MValue = 2
+-------------------- Histogram --------------------
+[8.242 ms ; 8.411 ms) | @@@@@@@
+---------------------------------------------------
+
+StreamRows.MiniExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 10.439 ms, StdErr = 0.029 ms (0.28%), N = 8, StdDev = 0.083 ms
+Min = 10.348 ms, Q1 = 10.371 ms, Median = 10.434 ms, Q3 = 10.473 ms, Max = 10.570 ms
+IQR = 0.101 ms, LowerFence = 10.219 ms, UpperFence = 10.624 ms
+ConfidenceInterval = [10.280 ms; 10.598 ms] (CI 99.9%), Margin = 0.159 ms (1.52% of Mean)
+Skewness = 0.41, Kurtosis = 1.49, MValue = 2
+-------------------- Histogram --------------------
+[10.293 ms ; 10.625 ms) | @@@@@@@@
+---------------------------------------------------
+
+StreamRows.OpenXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 13.674 ms, StdErr = 0.031 ms (0.22%), N = 7, StdDev = 0.081 ms
+Min = 13.513 ms, Q1 = 13.663 ms, Median = 13.685 ms, Q3 = 13.711 ms, Max = 13.775 ms
+IQR = 0.048 ms, LowerFence = 13.590 ms, UpperFence = 13.784 ms
+ConfidenceInterval = [13.491 ms; 13.858 ms] (CI 99.9%), Margin = 0.183 ms (1.34% of Mean)
+Skewness = -0.81, Kurtosis = 2.56, MValue = 2
+-------------------- Histogram --------------------
+[13.457 ms ; 13.831 ms) | @@@@@@@
+---------------------------------------------------
+
+StreamRows.Npoi: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 15.363 ms, StdErr = 0.092 ms (0.60%), N = 8, StdDev = 0.261 ms
+Min = 15.004 ms, Q1 = 15.196 ms, Median = 15.340 ms, Q3 = 15.495 ms, Max = 15.831 ms
+IQR = 0.298 ms, LowerFence = 14.749 ms, UpperFence = 15.942 ms
+ConfidenceInterval = [14.865 ms; 15.861 ms] (CI 99.9%), Margin = 0.498 ms (3.24% of Mean)
+Skewness = 0.36, Kurtosis = 1.89, MValue = 2
+-------------------- Histogram --------------------
+[14.833 ms ; 15.475 ms) | @@@@@@
+[15.475 ms ; 15.870 ms) | @@
+---------------------------------------------------
+
+StreamRows.ClosedXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 26.724 ms, StdErr = 0.080 ms (0.30%), N = 7, StdDev = 0.211 ms
+Min = 26.501 ms, Q1 = 26.589 ms, Median = 26.717 ms, Q3 = 26.766 ms, Max = 27.143 ms
+IQR = 0.177 ms, LowerFence = 26.323 ms, UpperFence = 27.033 ms
+ConfidenceInterval = [26.249 ms; 27.200 ms] (CI 99.9%), Margin = 0.475 ms (1.78% of Mean)
+Skewness = 0.86, Kurtosis = 2.45, MValue = 2
+-------------------- Histogram --------------------
+[26.356 ms ; 27.288 ms) | @@@@@@@
+---------------------------------------------------
+
+// * Summary *
+
+BenchmarkDotNet v0.16.0-preview.2, Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)
+AMD EPYC 7763 3.24GHz, 1 CPU, 4 logical and 2 physical cores
+Memory: 15.61 GB Total, 0.79 GB Available
+.NET SDK 11.0.101
+  [Host] : .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+  Quick  : .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+
+Job=Quick  MaxRelativeError=0.05  Arguments=/p:MatrixMode=Benchmark  
+IterationTime=250ms  MaxIterationCount=12  MaxWarmupIterationCount=5  
+MinIterationCount=8  MinWarmupIterationCount=3  
+
+| Method          | Mean      | Error     | StdDev    | Gen0     | Gen1     | Gen2     | Allocated  |
+|---------------- |----------:|----------:|----------:|---------:|---------:|---------:|-----------:|
+| SylvanDataExcel |  2.989 ms | 0.0204 ms | 0.0073 ms |  37.5000 |  37.5000 |  37.5000 |   298.2 KB |
+| ExcelDataReader |  8.342 ms | 0.1036 ms | 0.0460 ms | 156.2500 |  62.5000 |        - |  2568.2 KB |
+| MiniExcel       | 10.439 ms | 0.1590 ms | 0.0832 ms | 187.5000 | 125.0000 |        - | 3479.92 KB |
+| OpenXml         | 13.674 ms | 0.1833 ms | 0.0814 ms | 343.7500 |  62.5000 |        - | 5848.13 KB |
+| Npoi            | 15.363 ms | 0.4981 ms | 0.2605 ms | 625.0000 | 437.5000 | 250.0000 | 11207.5 KB |
+| ClosedXml       | 26.724 ms | 0.4755 ms | 0.2111 ms | 555.5556 | 333.3333 |        - | 9391.16 KB |
+
+// * Hints *
+Outliers
+  StreamRows.SylvanDataExcel: Quick -> 2 outliers were removed (3.10 ms, 3.17 ms)
+  StreamRows.ExcelDataReader: Quick -> 1 outlier  was  removed (8.58 ms)
+  StreamRows.OpenXml: Quick         -> 1 outlier  was  removed, 2 outliers were detected (13.51 ms, 13.93 ms)
+  StreamRows.ClosedXml: Quick       -> 1 outlier  was  removed (27.61 ms)
+
+// * Legends *
+  Mean      : Arithmetic mean of all measurements
+  Error     : Half of 99.9% confidence interval
+  StdDev    : Standard deviation of all measurements
+  Gen0      : GC Generation 0 collects per 1000 operations
+  Gen1      : GC Generation 1 collects per 1000 operations
+  Gen2      : GC Generation 2 collects per 1000 operations
+  Allocated : Allocated memory per single operation (managed only, inclusive, 1KB = 1024B)
+  1 ms      : 1 Millisecond (0.001 sec)
+
+// * Diagnostic Output - MemoryDiagnoser *
+
+
+// ***** BenchmarkRunner: End *****
+Run time: 00:00:45 (45.23 sec), executed benchmarks: 6
+
+// Found 3 benchmarks:
+//   StreamWrite.MiniExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   StreamWrite.OpenXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   StreamWrite.SylvanDataExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+// **************************
+// Benchmark: StreamWrite.MiniExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 43681 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.StreamWrite.MiniExcel --job Quick --diagnoserRunMode 3 --benchmarkId 27 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 99343669.00 ns, 99.3437 ms/op
+WorkloadJitting  2: 30 op, 731127001.00 ns, 24.3709 ms/op
+WorkloadJitting  3: 30 op, 402065496.00 ns, 13.4022 ms/op
+WorkloadJitting  4: 1 op, 12689672.00 ns, 12.6897 ms/op
+
+WorkloadPilot    1: 1 op, 15079097.00 ns, 15.0791 ms/op
+
+WorkloadPilot    1: 16 op, 188364410.00 ns, 11.7728 ms/op
+WorkloadPilot    2: 32 op, 371335643.00 ns, 11.6042 ms/op
+
+WorkloadWarmup   1: 32 op, 372390521.00 ns, 11.6372 ms/op
+WorkloadWarmup   2: 32 op, 384370900.00 ns, 12.0116 ms/op
+WorkloadWarmup   3: 32 op, 377791634.00 ns, 11.8060 ms/op
+WorkloadWarmup   4: 32 op, 358253626.00 ns, 11.1954 ms/op
+WorkloadWarmup   5: 32 op, 385623590.00 ns, 12.0507 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 32 op, 375098448.00 ns, 11.7218 ms/op
+WorkloadActual   2: 32 op, 384359153.00 ns, 12.0112 ms/op
+WorkloadActual   3: 32 op, 375438570.00 ns, 11.7325 ms/op
+WorkloadActual   4: 32 op, 384574886.00 ns, 12.0180 ms/op
+WorkloadActual   5: 32 op, 362894674.00 ns, 11.3405 ms/op
+WorkloadActual   6: 32 op, 379710631.00 ns, 11.8660 ms/op
+WorkloadActual   7: 32 op, 406732216.00 ns, 12.7104 ms/op
+WorkloadActual   8: 32 op, 380540347.00 ns, 11.8919 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 32 op, 398994343.00 ns, 12.4686 ms/op
+WorkloadResult   1: 32 op, 375098448.00 ns, 11.7218 ms/op
+WorkloadResult   2: 32 op, 384359153.00 ns, 12.0112 ms/op
+WorkloadResult   3: 32 op, 375438570.00 ns, 11.7325 ms/op
+WorkloadResult   4: 32 op, 384574886.00 ns, 12.0180 ms/op
+WorkloadResult   5: 32 op, 362894674.00 ns, 11.3405 ms/op
+WorkloadResult   6: 32 op, 379710631.00 ns, 11.8660 ms/op
+WorkloadResult   7: 32 op, 380540347.00 ns, 11.8919 ms/op
+// GC:  42 37 36 563806736 32
+
+// AfterAll
+// Benchmark Process 5302 has exited with code 0.
+
+Mean = 11.797 ms, StdErr = 0.088 ms (0.75%), N = 7, StdDev = 0.233 ms
+Min = 11.340 ms, Q1 = 11.727 ms, Median = 11.866 ms, Q3 = 11.952 ms, Max = 12.018 ms
+IQR = 0.224 ms, LowerFence = 11.391 ms, UpperFence = 12.288 ms
+ConfidenceInterval = [11.272 ms; 12.323 ms] (CI 99.9%), Margin = 0.526 ms (4.45% of Mean)
+Skewness = -0.84, Kurtosis = 2.32, MValue = 2
+
+// ** Remained 5 (15.2 %) benchmark(s) to run. Estimated finish 2026-12-24 13:57 (0h 0m from now) **
+// **************************
+// Benchmark: StreamWrite.OpenXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 36109 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.StreamWrite.OpenXml --job Quick --diagnoserRunMode 3 --benchmarkId 28 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 94309057.00 ns, 94.3091 ms/op
+WorkloadJitting  2: 30 op, 719300364.00 ns, 23.9767 ms/op
+WorkloadJitting  3: 30 op, 532279068.00 ns, 17.7426 ms/op
+WorkloadJitting  4: 1 op, 15807302.00 ns, 15.8073 ms/op
+
+WorkloadPilot    1: 1 op, 15616025.00 ns, 15.6160 ms/op
+
+WorkloadPilot    1: 16 op, 265667780.00 ns, 16.6042 ms/op
+
+WorkloadWarmup   1: 16 op, 265275428.00 ns, 16.5797 ms/op
+WorkloadWarmup   2: 16 op, 261448532.00 ns, 16.3405 ms/op
+WorkloadWarmup   3: 16 op, 262051469.00 ns, 16.3782 ms/op
+WorkloadWarmup   4: 16 op, 267889553.00 ns, 16.7431 ms/op
+WorkloadWarmup   5: 16 op, 261128578.00 ns, 16.3205 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 16 op, 264140113.00 ns, 16.5088 ms/op
+WorkloadActual   2: 16 op, 259956302.00 ns, 16.2473 ms/op
+WorkloadActual   3: 16 op, 270097439.00 ns, 16.8811 ms/op
+WorkloadActual   4: 16 op, 260246984.00 ns, 16.2654 ms/op
+WorkloadActual   5: 16 op, 258246464.00 ns, 16.1404 ms/op
+WorkloadActual   6: 16 op, 260105180.00 ns, 16.2566 ms/op
+WorkloadActual   7: 16 op, 267191752.00 ns, 16.6995 ms/op
+WorkloadActual   8: 16 op, 260468917.00 ns, 16.2793 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 16 op, 262741136.00 ns, 16.4213 ms/op
+WorkloadResult   1: 16 op, 264140113.00 ns, 16.5088 ms/op
+WorkloadResult   2: 16 op, 259956302.00 ns, 16.2473 ms/op
+WorkloadResult   3: 16 op, 270097439.00 ns, 16.8811 ms/op
+WorkloadResult   4: 16 op, 260246984.00 ns, 16.2654 ms/op
+WorkloadResult   5: 16 op, 258246464.00 ns, 16.1404 ms/op
+WorkloadResult   6: 16 op, 260105180.00 ns, 16.2566 ms/op
+WorkloadResult   7: 16 op, 267191752.00 ns, 16.6995 ms/op
+WorkloadResult   8: 16 op, 260468917.00 ns, 16.2793 ms/op
+// GC:  9 6 6 147443880 16
+
+// AfterAll
+// Benchmark Process 5319 has exited with code 0.
+
+Mean = 16.410 ms, StdErr = 0.092 ms (0.56%), N = 8, StdDev = 0.261 ms
+Min = 16.140 ms, Q1 = 16.254 ms, Median = 16.272 ms, Q3 = 16.556 ms, Max = 16.881 ms
+IQR = 0.302 ms, LowerFence = 15.801 ms, UpperFence = 17.010 ms
+ConfidenceInterval = [15.911 ms; 16.908 ms] (CI 99.9%), Margin = 0.499 ms (3.04% of Mean)
+Skewness = 0.69, Kurtosis = 1.72, MValue = 2
+
+// ** Remained 4 (12.1 %) benchmark(s) to run. Estimated finish 2026-12-24 13:57 (0h 0m from now) **
+// **************************
+// Benchmark: StreamWrite.SylvanDataExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 36717 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.StreamWrite.SylvanDataExcel --job Quick --diagnoserRunMode 3 --benchmarkId 29 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 28537565.00 ns, 28.5376 ms/op
+WorkloadJitting  2: 30 op, 187184547.00 ns, 6.2395 ms/op
+WorkloadJitting  3: 30 op, 101050118.00 ns, 3.3683 ms/op
+WorkloadJitting  4: 1 op, 2623310.00 ns, 2.6233 ms/op
+
+WorkloadPilot    1: 1 op, 2916207.00 ns, 2.9162 ms/op
+
+WorkloadPilot    1: 16 op, 32083727.00 ns, 2.0052 ms/op
+WorkloadPilot    2: 128 op, 246739059.00 ns, 1.9276 ms/op
+WorkloadPilot    3: 144 op, 273083606.00 ns, 1.8964 ms/op
+
+WorkloadWarmup   1: 144 op, 272541236.00 ns, 1.8926 ms/op
+WorkloadWarmup   2: 144 op, 268428918.00 ns, 1.8641 ms/op
+WorkloadWarmup   3: 144 op, 266053460.00 ns, 1.8476 ms/op
+WorkloadWarmup   4: 144 op, 269440865.00 ns, 1.8711 ms/op
+WorkloadWarmup   5: 144 op, 269728612.00 ns, 1.8731 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 144 op, 270295368.00 ns, 1.8771 ms/op
+WorkloadActual   2: 144 op, 271764578.00 ns, 1.8873 ms/op
+WorkloadActual   3: 144 op, 283865018.00 ns, 1.9713 ms/op
+WorkloadActual   4: 144 op, 270186035.00 ns, 1.8763 ms/op
+WorkloadActual   5: 144 op, 267015392.00 ns, 1.8543 ms/op
+WorkloadActual   6: 144 op, 269995540.00 ns, 1.8750 ms/op
+WorkloadActual   7: 144 op, 268924153.00 ns, 1.8675 ms/op
+WorkloadActual   8: 144 op, 266287858.00 ns, 1.8492 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 144 op, 266159539.00 ns, 1.8483 ms/op
+WorkloadResult   1: 144 op, 270295368.00 ns, 1.8771 ms/op
+WorkloadResult   2: 144 op, 271764578.00 ns, 1.8873 ms/op
+WorkloadResult   3: 144 op, 270186035.00 ns, 1.8763 ms/op
+WorkloadResult   4: 144 op, 267015392.00 ns, 1.8543 ms/op
+WorkloadResult   5: 144 op, 269995540.00 ns, 1.8750 ms/op
+WorkloadResult   6: 144 op, 268924153.00 ns, 1.8675 ms/op
+WorkloadResult   7: 144 op, 266287858.00 ns, 1.8492 ms/op
+// GC:  11 11 11 151844352 144
+
+// AfterAll
+// Benchmark Process 5339 has exited with code 0.
+
+Mean = 1.870 ms, StdErr = 0.005 ms (0.27%), N = 7, StdDev = 0.014 ms
+Min = 1.849 ms, Q1 = 1.861 ms, Median = 1.875 ms, Q3 = 1.877 ms, Max = 1.887 ms
+IQR = 0.016 ms, LowerFence = 1.837 ms, UpperFence = 1.900 ms
+ConfidenceInterval = [1.839 ms; 1.900 ms] (CI 99.9%), Margin = 0.030 ms (1.63% of Mean)
+Skewness = -0.31, Kurtosis = 1.41, MValue = 2
+
+// ** Remained 3 (9.1 %) benchmark(s) to run. Estimated finish 2026-12-24 13:57 (0h 0m from now) **
+// ***** BenchmarkRunner: Finish  *****
+
+// * Export *
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.StreamWrite-report.csv
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.StreamWrite-report-github.md
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.StreamWrite-report.html
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.StreamWrite-report-full.json
+
+// * Detailed results *
+StreamWrite.SylvanDataExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 1.870 ms, StdErr = 0.005 ms (0.27%), N = 7, StdDev = 0.014 ms
+Min = 1.849 ms, Q1 = 1.861 ms, Median = 1.875 ms, Q3 = 1.877 ms, Max = 1.887 ms
+IQR = 0.016 ms, LowerFence = 1.837 ms, UpperFence = 1.900 ms
+ConfidenceInterval = [1.839 ms; 1.900 ms] (CI 99.9%), Margin = 0.030 ms (1.63% of Mean)
+Skewness = -0.31, Kurtosis = 1.41, MValue = 2
+-------------------- Histogram --------------------
+[1.840 ms ; 1.891 ms) | @@@@@@@
+---------------------------------------------------
+
+StreamWrite.MiniExcel: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 11.797 ms, StdErr = 0.088 ms (0.75%), N = 7, StdDev = 0.233 ms
+Min = 11.340 ms, Q1 = 11.727 ms, Median = 11.866 ms, Q3 = 11.952 ms, Max = 12.018 ms
+IQR = 0.224 ms, LowerFence = 11.391 ms, UpperFence = 12.288 ms
+ConfidenceInterval = [11.272 ms; 12.323 ms] (CI 99.9%), Margin = 0.526 ms (4.45% of Mean)
+Skewness = -0.84, Kurtosis = 2.32, MValue = 2
+-------------------- Histogram --------------------
+[11.180 ms ; 11.501 ms) | @
+[11.501 ms ; 12.030 ms) | @@@@@@
+---------------------------------------------------
+
+StreamWrite.OpenXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 16.410 ms, StdErr = 0.092 ms (0.56%), N = 8, StdDev = 0.261 ms
+Min = 16.140 ms, Q1 = 16.254 ms, Median = 16.272 ms, Q3 = 16.556 ms, Max = 16.881 ms
+IQR = 0.302 ms, LowerFence = 15.801 ms, UpperFence = 17.010 ms
+ConfidenceInterval = [15.911 ms; 16.908 ms] (CI 99.9%), Margin = 0.499 ms (3.04% of Mean)
+Skewness = 0.69, Kurtosis = 1.72, MValue = 2
+-------------------- Histogram --------------------
+[16.039 ms ; 16.381 ms) | @@@@@
+[16.381 ms ; 16.961 ms) | @@@
+---------------------------------------------------
+
+// * Summary *
+
+BenchmarkDotNet v0.16.0-preview.2, Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)
+AMD EPYC 7763 3.24GHz, 1 CPU, 4 logical and 2 physical cores
+Memory: 15.61 GB Total, 0.79 GB Available
+.NET SDK 11.0.101
+  [Host] : .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+  Quick  : .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+
+Job=Quick  MaxRelativeError=0.05  Arguments=/p:MatrixMode=Benchmark  
+IterationTime=250ms  MaxIterationCount=12  MaxWarmupIterationCount=5  
+MinIterationCount=8  MinWarmupIterationCount=3  
+
+| Method          | Mean      | Error     | StdDev    | Gen0      | Gen1      | Gen2      | Allocated |
+|---------------- |----------:|----------:|----------:|----------:|----------:|----------:|----------:|
+| SylvanDataExcel |  1.870 ms | 0.0304 ms | 0.0135 ms |   76.3889 |   76.3889 |   76.3889 |   1.01 MB |
+| MiniExcel       | 11.797 ms | 0.5256 ms | 0.2334 ms | 1312.5000 | 1156.2500 | 1125.0000 |   16.8 MB |
+| OpenXml         | 16.410 ms | 0.4987 ms | 0.2608 ms |  562.5000 |  375.0000 |  375.0000 |   8.79 MB |
+
+// * Hints *
+Outliers
+  StreamWrite.SylvanDataExcel: Quick -> 1 outlier  was  removed (1.97 ms)
+  StreamWrite.MiniExcel: Quick       -> 1 outlier  was  removed (12.71 ms)
+
+// * Legends *
+  Mean      : Arithmetic mean of all measurements
+  Error     : Half of 99.9% confidence interval
+  StdDev    : Standard deviation of all measurements
+  Gen0      : GC Generation 0 collects per 1000 operations
+  Gen1      : GC Generation 1 collects per 1000 operations
+  Gen2      : GC Generation 2 collects per 1000 operations
+  Allocated : Allocated memory per single operation (managed only, inclusive, 1KB = 1024B)
+  1 ms      : 1 Millisecond (0.001 sec)
+
+// * Diagnostic Output - MemoryDiagnoser *
+
+
+// ***** BenchmarkRunner: End *****
+Run time: 00:00:21 (21.7 sec), executed benchmarks: 3
+
+// Found 3 benchmarks:
+//   WriteSheet.ClosedXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   WriteSheet.Npoi: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+//   WriteSheet.OpenXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+// **************************
+// Benchmark: WriteSheet.ClosedXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 34617 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.WriteSheet.ClosedXml --job Quick --diagnoserRunMode 3 --benchmarkId 30 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 729753337.00 ns, 729.7533 ms/op
+WorkloadJitting  2: 1 op, 67320500.00 ns, 67.3205 ms/op
+WorkloadJitting  3: 30 op, 923141856.00 ns, 30.7714 ms/op
+WorkloadJitting  4: 30 op, 810713666.00 ns, 27.0238 ms/op
+WorkloadJitting  5: 1 op, 22772036.00 ns, 22.7720 ms/op
+
+WorkloadPilot    1: 1 op, 22243239.00 ns, 22.2432 ms/op
+
+WorkloadPilot    1: 2 op, 46990568.00 ns, 23.4953 ms/op
+WorkloadPilot    2: 11 op, 272725220.00 ns, 24.7932 ms/op
+
+WorkloadWarmup   1: 11 op, 250976614.00 ns, 22.8161 ms/op
+WorkloadWarmup   2: 11 op, 254292312.00 ns, 23.1175 ms/op
+WorkloadWarmup   3: 11 op, 253904633.00 ns, 23.0822 ms/op
+WorkloadWarmup   4: 11 op, 258784478.00 ns, 23.5259 ms/op
+WorkloadWarmup   5: 11 op, 264907973.00 ns, 24.0825 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 11 op, 256097001.00 ns, 23.2815 ms/op
+WorkloadActual   2: 11 op, 255335351.00 ns, 23.2123 ms/op
+WorkloadActual   3: 11 op, 262481544.00 ns, 23.8620 ms/op
+WorkloadActual   4: 11 op, 260485643.00 ns, 23.6805 ms/op
+WorkloadActual   5: 11 op, 259197602.00 ns, 23.5634 ms/op
+WorkloadActual   6: 11 op, 258522583.00 ns, 23.5021 ms/op
+WorkloadActual   7: 11 op, 257249039.00 ns, 23.3863 ms/op
+WorkloadActual   8: 11 op, 256757692.00 ns, 23.3416 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 11 op, 259084170.00 ns, 23.5531 ms/op
+WorkloadResult   1: 11 op, 256097001.00 ns, 23.2815 ms/op
+WorkloadResult   2: 11 op, 255335351.00 ns, 23.2123 ms/op
+WorkloadResult   3: 11 op, 262481544.00 ns, 23.8620 ms/op
+WorkloadResult   4: 11 op, 260485643.00 ns, 23.6805 ms/op
+WorkloadResult   5: 11 op, 259197602.00 ns, 23.5634 ms/op
+WorkloadResult   6: 11 op, 258522583.00 ns, 23.5021 ms/op
+WorkloadResult   7: 11 op, 257249039.00 ns, 23.3863 ms/op
+WorkloadResult   8: 11 op, 256757692.00 ns, 23.3416 ms/op
+// GC:  10 7 5 119323568 11
+
+// AfterAll
+// Benchmark Process 5355 has exited with code 0.
+
+Mean = 23.479 ms, StdErr = 0.077 ms (0.33%), N = 8, StdDev = 0.218 ms
+Min = 23.212 ms, Q1 = 23.327 ms, Median = 23.444 ms, Q3 = 23.593 ms, Max = 23.862 ms
+IQR = 0.266 ms, LowerFence = 22.927 ms, UpperFence = 23.992 ms
+ConfidenceInterval = [23.062 ms; 23.895 ms] (CI 99.9%), Margin = 0.417 ms (1.77% of Mean)
+Skewness = 0.42, Kurtosis = 1.68, MValue = 2
+
+// ** Remained 2 (6.1 %) benchmark(s) to run. Estimated finish 2026-12-24 13:57 (0h 0m from now) **
+// **************************
+// Benchmark: WriteSheet.Npoi: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 38713 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.WriteSheet.Npoi --job Quick --diagnoserRunMode 3 --benchmarkId 31 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 336181042.00 ns, 336.1810 ms/op
+WorkloadJitting  2: 1 op, 90844932.00 ns, 90.8449 ms/op
+WorkloadJitting  3: 30 op, 1938992299.00 ns, 64.6331 ms/op
+WorkloadJitting  4: 30 op, 977030396.00 ns, 32.5677 ms/op
+WorkloadJitting  5: 1 op, 28137937.00 ns, 28.1379 ms/op
+
+WorkloadPilot    1: 1 op, 29276220.00 ns, 29.2762 ms/op
+
+WorkloadPilot    1: 2 op, 60369337.00 ns, 30.1847 ms/op
+WorkloadPilot    2: 8 op, 248783807.00 ns, 31.0980 ms/op
+
+WorkloadWarmup   1: 8 op, 259940117.00 ns, 32.4925 ms/op
+WorkloadWarmup   2: 8 op, 247660393.00 ns, 30.9575 ms/op
+WorkloadWarmup   3: 8 op, 244474004.00 ns, 30.5593 ms/op
+WorkloadWarmup   4: 8 op, 256289501.00 ns, 32.0362 ms/op
+WorkloadWarmup   5: 8 op, 249202248.00 ns, 31.1503 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 8 op, 255921254.00 ns, 31.9902 ms/op
+WorkloadActual   2: 8 op, 251247892.00 ns, 31.4060 ms/op
+WorkloadActual   3: 8 op, 256190456.00 ns, 32.0238 ms/op
+WorkloadActual   4: 8 op, 253180761.00 ns, 31.6476 ms/op
+WorkloadActual   5: 8 op, 251205654.00 ns, 31.4007 ms/op
+WorkloadActual   6: 8 op, 250704519.00 ns, 31.3381 ms/op
+WorkloadActual   7: 8 op, 252037534.00 ns, 31.5047 ms/op
+WorkloadActual   8: 8 op, 248074466.00 ns, 31.0093 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 8 op, 253822461.00 ns, 31.7278 ms/op
+WorkloadResult   1: 8 op, 255921254.00 ns, 31.9902 ms/op
+WorkloadResult   2: 8 op, 251247892.00 ns, 31.4060 ms/op
+WorkloadResult   3: 8 op, 256190456.00 ns, 32.0238 ms/op
+WorkloadResult   4: 8 op, 253180761.00 ns, 31.6476 ms/op
+WorkloadResult   5: 8 op, 251205654.00 ns, 31.4007 ms/op
+WorkloadResult   6: 8 op, 250704519.00 ns, 31.3381 ms/op
+WorkloadResult   7: 8 op, 252037534.00 ns, 31.5047 ms/op
+WorkloadResult   8: 8 op, 248074466.00 ns, 31.0093 ms/op
+// GC:  7 5 2 111467296 8
+
+// AfterAll
+// Benchmark Process 5378 has exited with code 0.
+
+Mean = 31.540 ms, StdErr = 0.120 ms (0.38%), N = 8, StdDev = 0.340 ms
+Min = 31.009 ms, Q1 = 31.385 ms, Median = 31.455 ms, Q3 = 31.733 ms, Max = 32.024 ms
+IQR = 0.348 ms, LowerFence = 30.863 ms, UpperFence = 32.256 ms
+ConfidenceInterval = [30.890 ms; 32.190 ms] (CI 99.9%), Margin = 0.650 ms (2.06% of Mean)
+Skewness = 0.14, Kurtosis = 1.66, MValue = 2
+
+// ** Remained 1 (3.0 %) benchmark(s) to run. Estimated finish 2026-12-24 13:57 (0h 0m from now) **
+// **************************
+// Benchmark: WriteSheet.OpenXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Matrix.ExcelSpreadsheets-gen.dll --ipcPort 46731 --benchmarkName Matrix.ExcelSpreadsheets.Benchmarks.WriteSheet.OpenXml --job Quick --diagnoserRunMode 3 --benchmarkId 32 in /home/runner/work/dotnet-matrix/dotnet-matrix/src/Matrix.ExcelSpreadsheets/.bdn/1/b
+// Failed to set up high priority (Permission denied). In order to run benchmarks with high priority, make sure you have the right permissions.
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.16.0-preview.2
+// Runtime=.NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: Quick(MaxRelativeError=0.05, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+
+WorkloadJitting  1: 1 op, 95230377.00 ns, 95.2304 ms/op
+WorkloadJitting  2: 30 op, 865618321.00 ns, 28.8539 ms/op
+WorkloadJitting  3: 30 op, 630606838.00 ns, 21.0202 ms/op
+WorkloadJitting  4: 1 op, 17207118.00 ns, 17.2071 ms/op
+
+WorkloadPilot    1: 1 op, 17130434.00 ns, 17.1304 ms/op
+
+WorkloadPilot    1: 2 op, 36111108.00 ns, 18.0556 ms/op
+WorkloadPilot    2: 14 op, 276066648.00 ns, 19.7190 ms/op
+
+WorkloadWarmup   1: 14 op, 280677214.00 ns, 20.0484 ms/op
+WorkloadWarmup   2: 14 op, 294169363.00 ns, 21.0121 ms/op
+WorkloadWarmup   3: 14 op, 279713408.00 ns, 19.9795 ms/op
+WorkloadWarmup   4: 14 op, 280220412.00 ns, 20.0157 ms/op
+WorkloadWarmup   5: 14 op, 288524084.00 ns, 20.6089 ms/op
+
+// BeforeActualRun
+WorkloadActual   1: 14 op, 282080777.00 ns, 20.1486 ms/op
+WorkloadActual   2: 14 op, 285042444.00 ns, 20.3602 ms/op
+WorkloadActual   3: 14 op, 279247139.00 ns, 19.9462 ms/op
+WorkloadActual   4: 14 op, 283236517.00 ns, 20.2312 ms/op
+WorkloadActual   5: 14 op, 280679580.00 ns, 20.0485 ms/op
+WorkloadActual   6: 14 op, 283272915.00 ns, 20.2338 ms/op
+WorkloadActual   7: 14 op, 284894058.00 ns, 20.3496 ms/op
+WorkloadActual   8: 14 op, 279691949.00 ns, 19.9780 ms/op
+
+// AfterActualRun
+// BeforeExtraIteration
+// AfterExtraIteration
+WorkloadExtra    1: 14 op, 288023221.00 ns, 20.5731 ms/op
+WorkloadResult   1: 14 op, 282080777.00 ns, 20.1486 ms/op
+WorkloadResult   2: 14 op, 285042444.00 ns, 20.3602 ms/op
+WorkloadResult   3: 14 op, 279247139.00 ns, 19.9462 ms/op
+WorkloadResult   4: 14 op, 283236517.00 ns, 20.2312 ms/op
+WorkloadResult   5: 14 op, 280679580.00 ns, 20.0485 ms/op
+WorkloadResult   6: 14 op, 283272915.00 ns, 20.2338 ms/op
+WorkloadResult   7: 14 op, 284894058.00 ns, 20.3496 ms/op
+WorkloadResult   8: 14 op, 279691949.00 ns, 19.9780 ms/op
+// GC:  7 6 5 130818896 14
+
+// AfterAll
+// Benchmark Process 5396 has exited with code 0.
+
+Mean = 20.162 ms, StdErr = 0.056 ms (0.28%), N = 8, StdDev = 0.159 ms
+Min = 19.946 ms, Q1 = 20.031 ms, Median = 20.190 ms, Q3 = 20.263 ms, Max = 20.360 ms
+IQR = 0.232 ms, LowerFence = 19.683 ms, UpperFence = 20.610 ms
+ConfidenceInterval = [19.857 ms; 20.467 ms] (CI 99.9%), Margin = 0.305 ms (1.51% of Mean)
+Skewness = -0.08, Kurtosis = 1.22, MValue = 2
+
+// ** Remained 0 (0.0 %) benchmark(s) to run. Estimated finish 2026-12-24 13:57 (0h 0m from now) **
+// ***** BenchmarkRunner: Finish  *****
+
+// * Export *
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.WriteSheet-report.csv
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.WriteSheet-report-github.md
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.WriteSheet-report.html
+  tmp/dotnet-matrix/ExcelSpreadsheets/c63edd95d2734b87b87ccfadee15acf7/results/Matrix.ExcelSpreadsheets.Benchmarks.WriteSheet-report-full.json
+
+// * Detailed results *
+WriteSheet.OpenXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 20.162 ms, StdErr = 0.056 ms (0.28%), N = 8, StdDev = 0.159 ms
+Min = 19.946 ms, Q1 = 20.031 ms, Median = 20.190 ms, Q3 = 20.263 ms, Max = 20.360 ms
+IQR = 0.232 ms, LowerFence = 19.683 ms, UpperFence = 20.610 ms
+ConfidenceInterval = [19.857 ms; 20.467 ms] (CI 99.9%), Margin = 0.305 ms (1.51% of Mean)
+Skewness = -0.08, Kurtosis = 1.22, MValue = 2
+-------------------- Histogram --------------------
+[19.842 ms ; 20.465 ms) | @@@@@@@@
+---------------------------------------------------
+
+WriteSheet.ClosedXml: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 23.479 ms, StdErr = 0.077 ms (0.33%), N = 8, StdDev = 0.218 ms
+Min = 23.212 ms, Q1 = 23.327 ms, Median = 23.444 ms, Q3 = 23.593 ms, Max = 23.862 ms
+IQR = 0.266 ms, LowerFence = 22.927 ms, UpperFence = 23.992 ms
+ConfidenceInterval = [23.062 ms; 23.895 ms] (CI 99.9%), Margin = 0.417 ms (1.77% of Mean)
+Skewness = 0.42, Kurtosis = 1.68, MValue = 2
+-------------------- Histogram --------------------
+[23.188 ms ; 24.005 ms) | @@@@@@@@
+---------------------------------------------------
+
+WriteSheet.Npoi: Quick(MaxRelativeError=0.05, Arguments=/p:MatrixMode=Benchmark, IterationTime=250ms, MaxIterationCount=12, MaxWarmupIterationCount=5, MinIterationCount=8, MinWarmupIterationCount=3)
+Runtime = .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 31.540 ms, StdErr = 0.120 ms (0.38%), N = 8, StdDev = 0.340 ms
+Min = 31.009 ms, Q1 = 31.385 ms, Median = 31.455 ms, Q3 = 31.733 ms, Max = 32.024 ms
+IQR = 0.348 ms, LowerFence = 30.863 ms, UpperFence = 32.256 ms
+ConfidenceInterval = [30.890 ms; 32.190 ms] (CI 99.9%), Margin = 0.650 ms (2.06% of Mean)
+Skewness = 0.14, Kurtosis = 1.66, MValue = 2
+-------------------- Histogram --------------------
+[30.786 ms ; 32.247 ms) | @@@@@@@@
+---------------------------------------------------
+
+// * Summary *
+
+BenchmarkDotNet v0.16.0-preview.2, Linux Ubuntu 26.04.1 LTS (Resolute Raccoon)
+AMD EPYC 7763 3.24GHz, 1 CPU, 4 logical and 2 physical cores
+Memory: 15.61 GB Total, 0.79 GB Available
+.NET SDK 11.0.101
+  [Host] : .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+  Quick  : .NET 11.0.1 (11.0.1, 11.0.126.57004), X64 RyuJIT x86-64-v3
+
+Job=Quick  MaxRelativeError=0.05  Arguments=/p:MatrixMode=Benchmark  
+IterationTime=250ms  MaxIterationCount=12  MaxWarmupIterationCount=5  
+MinIterationCount=8  MinWarmupIterationCount=3  
+
+| Method    | Mean     | Error    | StdDev   | Gen0     | Gen1     | Gen2     | Allocated |
+|---------- |---------:|---------:|---------:|---------:|---------:|---------:|----------:|
+| OpenXml   | 20.16 ms | 0.305 ms | 0.159 ms | 500.0000 | 428.5714 | 357.1429 |   8.91 MB |
+| ClosedXml | 23.48 ms | 0.417 ms | 0.218 ms | 909.0909 | 636.3636 | 454.5455 |  10.35 MB |
+| Npoi      | 31.54 ms | 0.650 ms | 0.340 ms | 875.0000 | 625.0000 | 250.0000 |  13.29 MB |
+
+// * Legends *
+  Mean      : Arithmetic mean of all measurements
+  Error     : Half of 99.9% confidence interval
+  StdDev    : Standard deviation of all measurements
+  Gen0      : GC Generation 0 collects per 1000 operations
+  Gen1      : GC Generation 1 collects per 1000 operations
+  Gen2      : GC Generation 2 collects per 1000 operations
+  Allocated : Allocated memory per single operation (managed only, inclusive, 1KB = 1024B)
+  1 ms      : 1 Millisecond (0.001 sec)
+
+// * Diagnostic Output - MemoryDiagnoser *
+
+
+// ***** BenchmarkRunner: End *****
+Run time: 00:00:25 (25.38 sec), executed benchmarks: 3
+
+Global total time: 00:04:19 (259.71 sec), executed benchmarks: 33
+// * Artifacts cleanup *
+Artifacts cleanup is finished

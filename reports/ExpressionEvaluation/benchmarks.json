@@ -1,0 +1,328 @@
+{
+  "SchemaVersion": 2,
+  "ModuleId": "expression-evaluation",
+  "GeneratedAtUtc": "2026-12-24T13:55:25.474092+00:00",
+  "Environments": [
+    {
+      "Id": "b635126e7336",
+      "OperatingSystem": "Ubuntu 26.04.1 LTS",
+      "OsArchitecture": "X64",
+      "ProcessArchitecture": "X64",
+      "Framework": ".NET 11.0.1",
+      "RuntimeVersion": "11.0.1",
+      "RuntimeIdentifier": "linux-x64",
+      "DotNetSdkVersion": "11.0.101",
+      "Processor": "AMD EPYC 7763 64-Core Processor",
+      "LogicalCoreCount": 4,
+      "ServerGarbageCollector": false,
+      "StopwatchFrequency": 1000000000,
+      "BenchmarkTool": "BenchmarkDotNet",
+      "BenchmarkToolVersion": "0.16.0.0",
+      "Job": "Quick"
+    }
+  ],
+  "Libraries": [
+    {
+      "Id": "DynamicExpresso.Core",
+      "Name": "DynamicExpresso",
+      "Package": "DynamicExpresso.Core",
+      "Version": "2.19.6",
+      "Baseline": false
+    },
+    {
+      "Id": "Flee",
+      "Name": "Flee",
+      "Package": "Flee",
+      "Version": "2.0.0",
+      "Baseline": false
+    },
+    {
+      "Id": "Jace",
+      "Name": "Jace",
+      "Package": "Jace",
+      "Version": "1.0.0",
+      "Baseline": false
+    },
+    {
+      "Id": "NCalc",
+      "Name": "NCalc",
+      "Package": "NCalc",
+      "Version": "7.7.0",
+      "Baseline": false
+    }
+  ],
+  "Features": [
+    {
+      "Order": 1,
+      "Id": "CompileExpression",
+      "Name": "Compile Expression",
+      "Results": [
+        {
+          "LibraryId": "DynamicExpresso.Core",
+          "Successful": true,
+          "MeanNanoseconds": 108453.04613597973,
+          "StandardErrorNanoseconds": 446.02042085895084,
+          "AllocatedBytesPerOperation": 77438,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        },
+        {
+          "LibraryId": "Flee",
+          "Successful": true,
+          "MeanNanoseconds": 85154.32580236487,
+          "StandardErrorNanoseconds": 215.64168582412356,
+          "AllocatedBytesPerOperation": 58481,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        },
+        {
+          "LibraryId": "Jace",
+          "Successful": true,
+          "MeanNanoseconds": 31.861839503663163,
+          "StandardErrorNanoseconds": 0.1433939305004499,
+          "AllocatedBytesPerOperation": 120,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        },
+        {
+          "LibraryId": "NCalc",
+          "Successful": true,
+          "MeanNanoseconds": 22404.765818538403,
+          "StandardErrorNanoseconds": 55.624401324960694,
+          "AllocatedBytesPerOperation": 1440,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        }
+      ]
+    },
+    {
+      "Order": 2,
+      "Id": "EvaluateWithParameters",
+      "Name": "Evaluate With Parameters",
+      "Results": [
+        {
+          "LibraryId": "DynamicExpresso.Core",
+          "Successful": true,
+          "MeanNanoseconds": 121822.04969545959,
+          "StandardErrorNanoseconds": 288.7707490493029,
+          "AllocatedBytesPerOperation": 85209,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        },
+        {
+          "LibraryId": "Flee",
+          "Successful": true,
+          "MeanNanoseconds": 194483.69707031248,
+          "StandardErrorNanoseconds": 794.8386574292587,
+          "AllocatedBytesPerOperation": 71442,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        },
+        {
+          "LibraryId": "Jace",
+          "Successful": true,
+          "MeanNanoseconds": 743.4298248878569,
+          "StandardErrorNanoseconds": 7.209612285780501,
+          "AllocatedBytesPerOperation": 2232,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        },
+        {
+          "LibraryId": "NCalc",
+          "Successful": true,
+          "MeanNanoseconds": 481.9543900063473,
+          "StandardErrorNanoseconds": 1.2737405777081312,
+          "AllocatedBytesPerOperation": 656,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        }
+      ]
+    },
+    {
+      "Order": 3,
+      "Id": "ReEvaluateCachedDelegate",
+      "Name": "Re-evaluate Cached Delegate",
+      "Results": [
+        {
+          "LibraryId": "DynamicExpresso.Core",
+          "Successful": true,
+          "MeanNanoseconds": 2.8622730605528237,
+          "StandardErrorNanoseconds": 0.001591596642576712,
+          "AllocatedBytesPerOperation": 0,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        },
+        {
+          "LibraryId": "Flee",
+          "Successful": true,
+          "MeanNanoseconds": 42.37087405054342,
+          "StandardErrorNanoseconds": 0.06919749200601466,
+          "AllocatedBytesPerOperation": 0,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        },
+        {
+          "LibraryId": "Jace",
+          "Successful": true,
+          "MeanNanoseconds": 160.6324350137812,
+          "StandardErrorNanoseconds": 0.33764685317075777,
+          "AllocatedBytesPerOperation": 520,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        },
+        {
+          "LibraryId": "NCalc",
+          "Successful": true,
+          "MeanNanoseconds": 2.872212110563172,
+          "StandardErrorNanoseconds": 0.00797921899678641,
+          "AllocatedBytesPerOperation": 0,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        }
+      ]
+    },
+    {
+      "Order": 4,
+      "Id": "BooleanCondition",
+      "Name": "Boolean Condition",
+      "Results": [
+        {
+          "LibraryId": "DynamicExpresso.Core",
+          "Successful": true,
+          "MeanNanoseconds": 115678.94426207985,
+          "StandardErrorNanoseconds": 169.77604731783282,
+          "AllocatedBytesPerOperation": 34419,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        },
+        {
+          "LibraryId": "Flee",
+          "Successful": true,
+          "MeanNanoseconds": 181629.24515086206,
+          "StandardErrorNanoseconds": 325.5177283413645,
+          "AllocatedBytesPerOperation": 67411,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        },
+        {
+          "LibraryId": "Jace",
+          "Successful": true,
+          "MeanNanoseconds": 676.4386991714451,
+          "StandardErrorNanoseconds": 1.1684060128274052,
+          "AllocatedBytesPerOperation": 2232,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        },
+        {
+          "LibraryId": "NCalc",
+          "Successful": true,
+          "MeanNanoseconds": 296.43477861719026,
+          "StandardErrorNanoseconds": 2.2995964254452637,
+          "AllocatedBytesPerOperation": 536,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        }
+      ]
+    },
+    {
+      "Order": 5,
+      "Id": "CustomFunction",
+      "Name": "Custom Function",
+      "Results": [
+        {
+          "LibraryId": "DynamicExpresso.Core",
+          "Successful": true,
+          "MeanNanoseconds": 148660.74373525943,
+          "StandardErrorNanoseconds": 296.28483930766447,
+          "AllocatedBytesPerOperation": 7800,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        },
+        {
+          "LibraryId": "Flee",
+          "Successful": true,
+          "MeanNanoseconds": 128243.64794864228,
+          "StandardErrorNanoseconds": 204.12585649616773,
+          "AllocatedBytesPerOperation": 41806,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        },
+        {
+          "LibraryId": "Jace",
+          "Successful": true,
+          "MeanNanoseconds": 404.88750367856693,
+          "StandardErrorNanoseconds": 1.7949778640355942,
+          "AllocatedBytesPerOperation": 1320,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        },
+        {
+          "LibraryId": "NCalc",
+          "Successful": true,
+          "MeanNanoseconds": 238.09189305014678,
+          "StandardErrorNanoseconds": 0.45035262750045085,
+          "AllocatedBytesPerOperation": 872,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        }
+      ]
+    },
+    {
+      "Order": 6,
+      "Id": "SyntaxErrorHandling",
+      "Name": "Syntax Error Handling",
+      "Results": [
+        {
+          "LibraryId": "DynamicExpresso.Core",
+          "Successful": true,
+          "MeanNanoseconds": 6240.399646023554,
+          "StandardErrorNanoseconds": 4.425881208035209,
+          "AllocatedBytesPerOperation": 2080,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        },
+        {
+          "LibraryId": "Flee",
+          "Successful": true,
+          "MeanNanoseconds": 20711.859149442258,
+          "StandardErrorNanoseconds": 53.131520934109076,
+          "AllocatedBytesPerOperation": 36203,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        },
+        {
+          "LibraryId": "Jace",
+          "Successful": true,
+          "MeanNanoseconds": 5566.314674625586,
+          "StandardErrorNanoseconds": 35.179090703625846,
+          "AllocatedBytesPerOperation": 3304,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        },
+        {
+          "LibraryId": "NCalc",
+          "Successful": true,
+          "MeanNanoseconds": 6372.372365183645,
+          "StandardErrorNanoseconds": 6.901237851163004,
+          "AllocatedBytesPerOperation": 1448,
+          "EnvironmentId": "b635126e7336",
+          "EvidenceId": "51597647365-1-expression-evaluation-measured"
+        }
+      ]
+    }
+  ],
+  "Evidence": [
+    {
+      "Id": "51597647365-1-expression-evaluation-measured",
+      "Kind": "measured",
+      "GeneratedAtUtc": "2026-12-24T13:55:25.466586+00:00",
+      "CommitSha": "c91c11c066bb6fe862569b717e7777326272a2f1",
+      "WorkflowRunUrl": "https://github.com/DevTeam/dotnet-matrix/actions/runs/51597647365",
+      "Job": "Quick",
+      "EnvironmentId": "b635126e7336",
+      "ArchiveName": "matrix-reports",
+      "ManifestPath": "reports/ExpressionEvaluation/evidence/51597647365-1-expression-evaluation-measured/manifest.json",
+      "Repository": "DevTeam/dotnet-matrix"
+    }
+  ]
+}

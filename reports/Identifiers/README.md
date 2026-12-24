@@ -21,14 +21,14 @@ See [workflows/rating.md](../../workflows/rating.md).
 
 | # | Library | Scenarios | Time | Memory | Points | Group wins |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [**Ulid**](https://matrix.dev-team.org/?category=identifiers&library=Ulid) | 6/8 | 413 | 548 | 961 | gold in Generate, gold in Time, silver in Convert, bronze in Codec |
-| 2 | [**FlakeId**](https://matrix.dev-team.org/?category=identifiers&library=FlakeId) | 5/8 | 403 | 452 | 855 | gold in Convert, silver in Generate, bronze in Codec |
-| 3 | [**Medo.Uuid7**](https://matrix.dev-team.org/?category=identifiers&library=Medo.Uuid7) | 6/8 | 308 | 356 | 664 | silver in Time, bronze in Codec |
-| 4 | [**IdGen**](https://matrix.dev-team.org/?category=identifiers&library=IdGen) | 5/8 | 225 | 398 | 624 | bronze in Codec, bronze in Convert |
+| 1 | [**Ulid**](https://matrix.dev-team.org/?category=identifiers&library=Ulid) | 6/8 | 406 | 548 | 954 | gold in Generate, gold in Time, silver in Convert, bronze in Codec |
+| 2 | [**FlakeId**](https://matrix.dev-team.org/?category=identifiers&library=FlakeId) | 5/8 | 407 | 452 | 860 | gold in Convert, silver in Generate, bronze in Codec |
+| 3 | [**Medo.Uuid7**](https://matrix.dev-team.org/?category=identifiers&library=Medo.Uuid7) | 6/8 | 312 | 356 | 669 | silver in Time, bronze in Codec |
+| 4 | [**IdGen**](https://matrix.dev-team.org/?category=identifiers&library=IdGen) | 5/8 | 231 | 398 | 629 | bronze in Codec, bronze in Convert |
 | 5 | [**NUlid**](https://matrix.dev-team.org/?category=identifiers&library=NUlid) | 6/8 | 158 | 403 | 561 | bronze in Codec, bronze in Generate |
 | 6 | [**Hashids.net**](https://matrix.dev-team.org/?category=identifiers&library=Hashids.net) | 2/8 | 189 | 200 | 389 | gold in Codec |
-| 7 | [**KSUID**](https://matrix.dev-team.org/?category=identifiers&library=Ksuid) | 5/8 | 204 | 164 | 368 | bronze in Codec |
-| 8 | [**UUIDNext**](https://matrix.dev-team.org/?category=identifiers&library=UUIDNext) | 4/8 | 154 | 185 | 340 | bronze in Codec, bronze in Time |
+| 7 | [**KSUID**](https://matrix.dev-team.org/?category=identifiers&library=Ksuid) | 5/8 | 207 | 164 | 371 | bronze in Codec |
+| 8 | [**UUIDNext**](https://matrix.dev-team.org/?category=identifiers&library=UUIDNext) | 4/8 | 156 | 185 | 341 | bronze in Codec, bronze in Time |
 | 9 | [**Cuid.Net**](https://matrix.dev-team.org/?category=identifiers&library=Cuid.Net) | 3/8 | 105 | 125 | 230 | bronze in Codec |
 | 10 | [**Sqids**](https://matrix.dev-team.org/?category=identifiers&library=Sqids) | 2/8 | 126 | 101 | 227 | silver in Codec |
 | 11 | [**Nanoid**](https://matrix.dev-team.org/?category=identifiers&library=Nanoid) | 2/8 | 34 | 34 | 68 | bronze in Codec |
@@ -45,148 +45,148 @@ nothing for it. Add the two Points columns over every scenario and you get the
 rating above. The same breakdown appears as a hint on any points value in the
 [application](https://matrix.dev-team.org/?category=identifiers).
 
-#### 1. Ulid — 961 of 1600
+#### 1. Ulid — 954 of 1600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Generate One | 13.01 ns | 13.01 ns | 100 | 0 B | 0 B | 100 |
-| Generate Batch | 13.12 μs | 13.12 μs | 100 | 0 B | 0 B | 100 |
-| Format | 18.31 ns | 1.01 ns | 32.3 | 80 B | 0 B | 48 |
-| Parse | 11.75 ns | 1.22 ns | 41.7 | 0 B | 0 B | 100 |
+| Generate One | 13.83 ns | 13.83 ns | 100 | 0 B | 0 B | 100 |
+| Generate Batch | 13.96 μs | 13.96 μs | 100 | 0 B | 0 B | 100 |
+| Format | 20.72 ns | 1 ns | 30.4 | 80 B | 0 B | 48 |
+| Parse | 15 ns | 1.23 ns | 37.3 | 0 B | 0 B | 100 |
 | Extract Timestamp | 1.87 ns | 1 ns | 83.6 | 0 B | 0 B | 100 |
-| Encode Numbers | — | 881.51 ns | 0 | — | 48 B | 0 |
+| Encode Numbers | — | 879.99 ns | 0 | — | 48 B | 0 |
 | Decode Numbers | — | 1.4 μs | 0 | — | 56 B | 0 |
-| Sortable Order | 661.96 ns | 200.33 ns | 55.1 | 0 B | 0 B | 100 |
+| Sortable Order | 672.54 ns | 201.28 ns | 54.8 | 0 B | 0 B | 100 |
 
-#### 2. FlakeId — 855 of 1600
+#### 2. FlakeId — 860 of 1600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Generate One | 18.83 ns | 13.01 ns | 84.1 | 0 B | 0 B | 100 |
-| Generate Batch | 18.48 μs | 13.12 μs | 84.3 | 0 B | 0 B | 100 |
-| Format | 16.02 ns | 1.01 ns | 34.4 | 64 B | 0 B | 52.2 |
-| Parse | 1.22 ns | 1.22 ns | 100 | 0 B | 0 B | 100 |
+| Generate One | 18.81 ns | 13.83 ns | 86.5 | 0 B | 0 B | 100 |
+| Generate Batch | 18.57 μs | 13.96 μs | 86.7 | 0 B | 0 B | 100 |
+| Format | 16.26 ns | 1 ns | 34.1 | 64 B | 0 B | 52.2 |
+| Parse | 1.23 ns | 1.23 ns | 100 | 0 B | 0 B | 100 |
 | Extract Timestamp | — | 1 ns | 0 | — | 0 B | 0 |
-| Encode Numbers | — | 881.51 ns | 0 | — | 48 B | 0 |
+| Encode Numbers | — | 879.99 ns | 0 | — | 48 B | 0 |
 | Decode Numbers | — | 1.4 μs | 0 | — | 56 B | 0 |
-| Sortable Order | 200.33 ns | 200.33 ns | 100 | 0 B | 0 B | 100 |
+| Sortable Order | 201.28 ns | 201.28 ns | 100 | 0 B | 0 B | 100 |
 
-#### 3. Medo.Uuid7 — 664 of 1600
+#### 3. Medo.Uuid7 — 669 of 1600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Generate One | 27.14 ns | 13.01 ns | 70.6 | 40 B | 0 B | 61.2 |
-| Generate Batch | 25.75 μs | 13.12 μs | 71.4 | 40 KB | 0 B | 2.42 |
-| Format | 18.48 ns | 1.01 ns | 32.1 | 96 B | 0 B | 44.7 |
-| Parse | 97.9 ns | 1.22 ns | 15 | 80 B | 0 B | 48 |
-| Extract Timestamp | 3.22 ns | 1 ns | 68.9 | 0 B | 0 B | 100 |
-| Encode Numbers | — | 881.51 ns | 0 | — | 48 B | 0 |
+| Generate One | 26.41 ns | 13.83 ns | 73.6 | 40 B | 0 B | 61.2 |
+| Generate Batch | 25.33 μs | 13.96 μs | 74.2 | 40 KB | 0 B | 2.42 |
+| Format | 19.93 ns | 1 ns | 30.9 | 96 B | 0 B | 44.7 |
+| Parse | 97.15 ns | 1.23 ns | 15.1 | 80 B | 0 B | 48 |
+| Extract Timestamp | 3.27 ns | 1 ns | 68.5 | 0 B | 0 B | 100 |
+| Encode Numbers | — | 879.99 ns | 0 | — | 48 B | 0 |
 | Decode Numbers | — | 1.4 μs | 0 | — | 56 B | 0 |
-| Sortable Order | 808.66 ns | 200.33 ns | 49.9 | 0 B | 0 B | 100 |
+| Sortable Order | 815.17 ns | 201.28 ns | 49.8 | 0 B | 0 B | 100 |
 
-#### 4. IdGen — 624 of 1600
+#### 4. IdGen — 629 of 1600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Generate One | 273.31 ns | 13.01 ns | 22.6 | 0 B | 0 B | 100 |
-| Generate Batch | 281.84 μs | 13.12 μs | 21.6 | 12 B | 0 B | 81.6 |
-| Format | 199.02 ns | 1.01 ns | 10 | 824 B | 0 B | 16.8 |
-| Parse | 2.84 ns | 1.22 ns | 76 | 0 B | 0 B | 100 |
-| Extract Timestamp | 1.22 ns | 1 ns | 95 | 0 B | 0 B | 100 |
-| Encode Numbers | — | 881.51 ns | 0 | — | 48 B | 0 |
+| Generate One | 272.33 ns | 13.83 ns | 23.3 | 0 B | 0 B | 100 |
+| Generate Batch | 287.2 μs | 13.96 μs | 22 | 12 B | 0 B | 81.6 |
+| Format | 209.17 ns | 1 ns | 9.764 | 824 B | 0 B | 16.8 |
+| Parse | 2.87 ns | 1.23 ns | 75.9 | 0 B | 0 B | 100 |
+| Extract Timestamp | 1.01 ns | 1 ns | 99.9 | 0 B | 0 B | 100 |
+| Encode Numbers | — | 879.99 ns | 0 | — | 48 B | 0 |
 | Decode Numbers | — | 1.4 μs | 0 | — | 56 B | 0 |
-| Sortable Order | — | 200.33 ns | 0 | — | 0 B | 0 |
+| Sortable Order | — | 201.28 ns | 0 | — | 0 B | 0 |
 
 #### 5. NUlid — 561 of 1600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Generate One | 398.94 ns | 13.01 ns | 18.7 | 0 B | 0 B | 100 |
-| Generate Batch | 413.38 μs | 13.12 μs | 17.8 | 0 B | 0 B | 100 |
-| Format | 19.5 ns | 1.01 ns | 31.3 | 80 B | 0 B | 48 |
-| Parse | 41.79 ns | 1.22 ns | 22.8 | 72 B | 0 B | 50 |
-| Extract Timestamp | 9.9 ns | 1 ns | 42.9 | 0 B | 0 B | 100 |
-| Encode Numbers | — | 881.51 ns | 0 | — | 48 B | 0 |
+| Generate One | 397.86 ns | 13.83 ns | 19.3 | 0 B | 0 B | 100 |
+| Generate Batch | 414.14 μs | 13.96 μs | 18.4 | 0 B | 0 B | 100 |
+| Format | 20.11 ns | 1 ns | 30.8 | 80 B | 0 B | 48 |
+| Parse | 42.04 ns | 1.23 ns | 22.7 | 72 B | 0 B | 50 |
+| Extract Timestamp | 9.96 ns | 1 ns | 42.8 | 0 B | 0 B | 100 |
+| Encode Numbers | — | 879.99 ns | 0 | — | 48 B | 0 |
 | Decode Numbers | — | 1.4 μs | 0 | — | 56 B | 0 |
-| Sortable Order | 3.23 μs | 200.33 ns | 24.9 | 9.96 KB | 0 B | 4.845 |
+| Sortable Order | 3.45 μs | 201.28 ns | 24.2 | 9.96 KB | 0 B | 4.845 |
 
 #### 6. Hashids.net — 389 of 1600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Generate One | — | 13.01 ns | 0 | — | 0 B | 0 |
-| Generate Batch | — | 13.12 μs | 0 | — | 0 B | 0 |
-| Format | — | 1.01 ns | 0 | — | 0 B | 0 |
-| Parse | — | 1.22 ns | 0 | — | 0 B | 0 |
+| Generate One | — | 13.83 ns | 0 | — | 0 B | 0 |
+| Generate Batch | — | 13.96 μs | 0 | — | 0 B | 0 |
+| Format | — | 1 ns | 0 | — | 0 B | 0 |
+| Parse | — | 1.23 ns | 0 | — | 0 B | 0 |
 | Extract Timestamp | — | 1 ns | 0 | — | 0 B | 0 |
-| Encode Numbers | 881.51 ns | 881.51 ns | 100 | 48 B | 48 B | 100 |
+| Encode Numbers | 879.99 ns | 879.99 ns | 100 | 48 B | 48 B | 100 |
 | Decode Numbers | 1.77 μs | 1.4 μs | 89.1 | 56 B | 56 B | 100 |
-| Sortable Order | — | 200.33 ns | 0 | — | 0 B | 0 |
+| Sortable Order | — | 201.28 ns | 0 | — | 0 B | 0 |
 
-#### 7. KSUID — 368 of 1600
+#### 7. KSUID — 371 of 1600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Generate One | 55.11 ns | 13.01 ns | 50 | 72 B | 0 B | 50 |
-| Generate Batch | 58.3 μs | 13.12 μs | 47.4 | 72 KB | 0 B | 1.804 |
-| Format | 2.09 μs | 1.01 ns | 3.098 | 6.3 KB | 0 B | 6.09 |
-| Parse | 1.83 μs | 1.22 ns | 3.48 | 6.86 KB | 0 B | 5.835 |
+| Generate One | 55.15 ns | 13.83 ns | 51.4 | 72 B | 0 B | 50 |
+| Generate Batch | 57.88 μs | 13.96 μs | 49.1 | 72 KB | 0 B | 1.804 |
+| Format | 2.08 μs | 1 ns | 3.102 | 6.3 KB | 0 B | 6.09 |
+| Parse | 1.97 μs | 1.23 ns | 3.363 | 6.86 KB | 0 B | 5.835 |
 | Extract Timestamp | 1 ns | 1 ns | 100 | 0 B | 0 B | 100 |
-| Encode Numbers | — | 881.51 ns | 0 | — | 48 B | 0 |
+| Encode Numbers | — | 879.99 ns | 0 | — | 48 B | 0 |
 | Decode Numbers | — | 1.4 μs | 0 | — | 56 B | 0 |
-| Sortable Order | — | 200.33 ns | 0 | — | 0 B | 0 |
+| Sortable Order | — | 201.28 ns | 0 | — | 0 B | 0 |
 
-#### 8. UUIDNext — 340 of 1600
+#### 8. UUIDNext — 341 of 1600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Generate One | 155.65 ns | 13.01 ns | 29.9 | 112 B | 0 B | 42 |
-| Generate Batch | 132.67 μs | 13.12 μs | 31.4 | 112 KB | 0 B | 1.446 |
-| Format | — | 1.01 ns | 0 | — | 0 B | 0 |
-| Parse | — | 1.22 ns | 0 | — | 0 B | 0 |
-| Extract Timestamp | 37.6 ns | 1 ns | 22.8 | 112 B | 0 B | 42 |
-| Encode Numbers | — | 881.51 ns | 0 | — | 48 B | 0 |
+| Generate One | 157.17 ns | 13.83 ns | 30.6 | 112 B | 0 B | 42 |
+| Generate Batch | 132.45 μs | 13.96 μs | 32.5 | 112 KB | 0 B | 1.446 |
+| Format | — | 1 ns | 0 | — | 0 B | 0 |
+| Parse | — | 1.23 ns | 0 | — | 0 B | 0 |
+| Extract Timestamp | 39.12 ns | 1 ns | 22.4 | 112 B | 0 B | 42 |
+| Encode Numbers | — | 879.99 ns | 0 | — | 48 B | 0 |
 | Decode Numbers | — | 1.4 μs | 0 | — | 56 B | 0 |
-| Sortable Order | 408.01 ns | 200.33 ns | 70.2 | 0 B | 0 B | 100 |
+| Sortable Order | 410.66 ns | 201.28 ns | 70.1 | 0 B | 0 B | 100 |
 
 #### 9. Cuid.Net — 230 of 1600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Generate One | 21.9 μs | 13.01 ns | 2.53 | 400 B | 0 B | 23.8 |
-| Generate Batch | 22.32 ms | 13.12 μs | 2.425 | 400 KB | 0 B | 0.765 |
-| Format | 1.01 ns | 1.01 ns | 100 | 0 B | 0 B | 100 |
-| Parse | — | 1.22 ns | 0 | — | 0 B | 0 |
+| Generate One | 21.95 μs | 13.83 ns | 2.599 | 400 B | 0 B | 23.8 |
+| Generate Batch | 22.46 ms | 13.96 μs | 2.493 | 399.99 KB | 0 B | 0.765 |
+| Format | 1 ns | 1 ns | 100 | 0 B | 0 B | 100 |
+| Parse | — | 1.23 ns | 0 | — | 0 B | 0 |
 | Extract Timestamp | — | 1 ns | 0 | — | 0 B | 0 |
-| Encode Numbers | — | 881.51 ns | 0 | — | 48 B | 0 |
+| Encode Numbers | — | 879.99 ns | 0 | — | 48 B | 0 |
 | Decode Numbers | — | 1.4 μs | 0 | — | 56 B | 0 |
-| Sortable Order | — | 200.33 ns | 0 | — | 0 B | 0 |
+| Sortable Order | — | 201.28 ns | 0 | — | 0 B | 0 |
 
 #### 10. Sqids — 227 of 1600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Generate One | — | 13.01 ns | 0 | — | 0 B | 0 |
-| Generate Batch | — | 13.12 μs | 0 | — | 0 B | 0 |
-| Format | — | 1.01 ns | 0 | — | 0 B | 0 |
-| Parse | — | 1.22 ns | 0 | — | 0 B | 0 |
+| Generate One | — | 13.83 ns | 0 | — | 0 B | 0 |
+| Generate Batch | — | 13.96 μs | 0 | — | 0 B | 0 |
+| Format | — | 1 ns | 0 | — | 0 B | 0 |
+| Parse | — | 1.23 ns | 0 | — | 0 B | 0 |
 | Extract Timestamp | — | 1 ns | 0 | — | 0 B | 0 |
-| Encode Numbers | 12.58 μs | 881.51 ns | 26.5 | 680 B | 48 B | 32 |
+| Encode Numbers | 12.59 μs | 879.99 ns | 26.5 | 680 B | 48 B | 32 |
 | Decode Numbers | 1.4 μs | 1.4 μs | 100 | 144 B | 56 B | 69 |
-| Sortable Order | — | 200.33 ns | 0 | — | 0 B | 0 |
+| Sortable Order | — | 201.28 ns | 0 | — | 0 B | 0 |
 
 #### 11. Nanoid — 68 of 1600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Generate One | 463.97 ns | 13.01 ns | 17.4 | 200 B | 0 B | 32.7 |
-| Generate Batch | 481.34 μs | 13.12 μs | 16.5 | 200 KB | 0 B | 1.082 |
-| Format | — | 1.01 ns | 0 | — | 0 B | 0 |
-| Parse | — | 1.22 ns | 0 | — | 0 B | 0 |
+| Generate One | 464.44 ns | 13.83 ns | 17.9 | 200 B | 0 B | 32.7 |
+| Generate Batch | 516.01 μs | 13.96 μs | 16.4 | 200 KB | 0 B | 1.082 |
+| Format | — | 1 ns | 0 | — | 0 B | 0 |
+| Parse | — | 1.23 ns | 0 | — | 0 B | 0 |
 | Extract Timestamp | — | 1 ns | 0 | — | 0 B | 0 |
-| Encode Numbers | — | 881.51 ns | 0 | — | 48 B | 0 |
+| Encode Numbers | — | 879.99 ns | 0 | — | 48 B | 0 |
 | Decode Numbers | — | 1.4 μs | 0 | — | 56 B | 0 |
-| Sortable Order | — | 200.33 ns | 0 | — | 0 B | 0 |
+| Sortable Order | — | 201.28 ns | 0 | — | 0 B | 0 |
 
 </details>
 
