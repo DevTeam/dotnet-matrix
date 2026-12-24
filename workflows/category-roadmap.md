@@ -56,6 +56,8 @@ which is scored across every scenario; see [rating.md](rating.md).
 | Caching | `caching` | `src/Matrix.Caching` | 7 | 8 | Reads, Writes, Read Through, Lifetime |
 | CLI Parsing | `cli-parsing` | `src/Matrix.CliParsing` | 10 | 10 | Parse, Options, Help, Errors |
 | Message Dispatch | `message-dispatch` | `src/Matrix.MessageDispatch` | 7 | 8 | Dispatch, Notification, Pipeline, Generated, Setup |
+| Excel Spreadsheets | `excel-spreadsheets` | `src/Matrix.ExcelSpreadsheets` | 6 | 7 | Read, Write |
+| Expression Evaluation | `expression-evaluation` | `src/Matrix.ExpressionEvaluation` | 4 | 6 | Evaluate |
 The planned first expansion sequence — Object Mapping, Validation, JSON
 Serialization, CSV Processing, Logging — is complete. The category-neutral
 execution framework in `src/Matrix`, the package-less baseline model, and
@@ -97,99 +99,70 @@ follows [add-library.md](add-library.md), not this document.
   at nominal Deflate levels 1 and 6. `System.IO.Compression` exposes these as
   `Fastest` and `Optimal` rather than numeric ZIP levels. Filesystem extraction
   and asynchronous I/O remain out of scope.
+- **Excel Spreadsheets**: EPPlus is excluded because its licence is Polyform
+  Noncommercial 1.0.0. NPOI's binary package ships under the Open Source
+  Maintenance Fee Agreement, which the category accepts explicitly through
+  `AcceptNPOIOSMFLicense`; its source is Apache-2.0. ExcelDataReader reads
+  only, MiniExcel and Sylvan.Data.Excel have no document-object writer, and
+  ClosedXML and NPOI have no in-memory forward-only writer, so those
+  combinations are recorded as `Unsupported` per scenario. Freeze panes,
+  charts, pivot tables and number-format handling remain out of scope.
+- **Expression Evaluation**: NCalc 7.7.0 is the project's redirect package for
+  `NCalc.Core`; the official `NCalc.LambdaCompilation` 7.7.0 package is
+  referenced as an integration dependency for the delegate scenarios. Jace
+  returns `1`/`0` for boolean expressions and the adapter maps them to `bool`.
+  Flee's context sets the invariant culture because its default decimal
+  separator follows the current culture. String interpolation and LINQ
+  expression trees remain out of scope.
 
 ## Next categories
 
+The earlier candidates (Binary Serialization, Message Dispatch, CLI Parsing,
+Template Engines, Caching) are implemented. Current candidates, in priority
+order:
+
 | Priority | Category | Initial assessment |
 | ---: | --- | --- |
-| 1 | Binary Serialization | Useful, but payload formats and schema models differ |
-| 2 | Mediator / Message Dispatch | Good local hot path, but library scope varies |
-| 3 | CLI Parsing | Reproducible and infrastructure-free |
-| 4 | Template Engines | Clear separation between compilation and rendering |
-| 5 | Caching | Start in-memory; distributed scenarios need infrastructure |
+| 1 | Excel / XLSX | Strong library field; in-memory byte[] fixture like PDF Processing |
+| 2 | Expression Evaluation | Implemented in the same batch |
+| 3 | Markdown | Simple document → HTML/AST semantics; small, aging library pool |
+| 4 | Result / Error types | Allocation-focused; abstraction levels differ too much |
+| 5 | CRON expressions | Deterministic; few independent participants |
+| 6 | JWT tokens | Three libraries; cryptography dominates the measurement |
 
-### Binary Serialization
+### Excel / XLSX
 
-Candidate libraries include MessagePack for C#, MemoryPack, and protobuf-net.
-Potential features include simple and nested objects, collections, schema
-evolution, polymorphism, streaming, and preparation.
+Libraries considered: ClosedXML, MiniExcel, DocumentFormat.OpenXml, NPOI,
+Sylvan.Data.Excel, ExcelDataReader. EPPlus excluded (Polyform Noncommercial),
+SpreadsheetLight licence unverified. Implemented as Excel Spreadsheets.
 
-The report model already records `PayloadSizeBytes` per benchmark result, and
-JSON Serialization populates it. What is still missing is chart and rating
-participation for that metric; decide how payload size takes part in the
-comparison before implementing this category. Feature groups may need to
-distinguish self-describing, contract-based, and source-generated formats.
-Round-trip equivalence does not by itself make different wire formats directly
-interchangeable.
+### Expression Evaluation
 
-Note that `src/Matrix.DependencyInjection` already pins a `MessagePack`
-version to resolve an advisory in a transitive dependency of
-`Microsoft.VisualStudio.Composition`. That pin is not a compared library and
-must not be confused with a Binary Serialization participant.
+Libraries considered: NCalc, DynamicExpresso.Core, Jace, Flee. AngouriMath
+(symbolic) and Roslyn Scripting (C# compilation) are different abstraction
+levels. Implemented as Expression Evaluation.
 
-### Mediator / Message Dispatch
+### Markdown
 
-Potential features:
+Candidate libraries: Markdig 1.8.0 (BSD-2), CommonMark.NET 0.15.1,
+MarkdownSharp 2.0.5, MarkedNet 2.1.4, Markdown 2.2.1. Most are stale and GFM
+extensions are unevenly supported; scope is fixable document → HTML and → AST.
 
-- request with one handler;
-- result-returning request;
-- notification with multiple handlers;
-- pipeline behavior;
-- exception behavior;
-- async handler;
-- source-generated dispatch;
-- preparation or registration.
+### Result / Error types
 
-Avoid comparing a small mediator with a full application or messaging
-framework unless the contract isolates genuinely equivalent in-process work.
+Candidates: FluentResults, CSharpFunctionalExtensions, ErrorOr, Dunet,
+LanguageExt.Core, OneOf. Abstraction levels differ (union types vs generator vs
+full framework) and the operations are too cheap to separate from BDN noise.
 
-### CLI Parsing
+### CRON expressions
 
-Potential features:
+Candidates: Cronos, NCrontab, TimeCrontab, Quartz, CronExpressionDescriptor.
+Small number of comparable parsers; Quartz is a full scheduler.
 
-- option;
-- positional argument;
-- multiple option values;
-- subcommand;
-- validation;
-- generated help;
-- binding to a typed model;
-- parse failure.
+### JWT tokens
 
-This category is deterministic, but feature validation must cover error
-semantics as well as successful parsing.
-
-### Template Engines
-
-Potential features:
-
-- parse or compile;
-- render plain values;
-- property access;
-- conditions;
-- loops;
-- nested templates;
-- escaping;
-- cached render.
-
-Compilation and cached rendering must be separate rating groups.
-
-### Caching
-
-Begin with in-memory behavior:
-
-- hit;
-- miss;
-- get or create;
-- expiration;
-- concurrent get or create;
-- stampede protection;
-- fail-safe value;
-- invalidation.
-
-Distributed cache, serialization, backplane, and Redis scenarios should be
-separate because they introduce environmental noise and deployment
-requirements.
+Candidates: System.IdentityModel.Tokens.Jwt, jose-jwt, JWT. Three libraries;
+cryptography dominates the measured work.
 
 ## Later or higher-risk categories
 
@@ -234,8 +207,8 @@ Before starting any category, answer these questions explicitly:
 
 ## Next action
 
-Decide how payload size participates in charts and ratings, then implement
-Binary Serialization following [add-category.md](add-category.md). Adding
-libraries to the thinnest implemented categories — CSV Processing, JSON
-Serialization, and Validation, with three participants each — is a smaller
-independent improvement that can happen in parallel.
+The payload-size question for Binary Serialization is still open: decide how
+`PayloadSizeBytes` participates in charts and ratings. Adding libraries to the
+thinnest implemented categories — CSV Processing, JSON Serialization,
+Validation, Object Mapping and PDF Processing — is a smaller independent
+improvement that can happen in parallel.
