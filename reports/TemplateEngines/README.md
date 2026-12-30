@@ -165,7 +165,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/TemplateEngines/logos/fluid.svg" width="48" height="48" alt="Fluid.Core logo"></td>
-<td><strong><a href="https://github.com/sebastienros/fluid">Fluid.Core</a></strong> 3.0.1<br>An embeddable Liquid template engine that parses once and renders many times.</td>
+<td><strong><a href="https://github.com/sebastienros/fluid">Fluid.Core</a></strong> 3.0.2<br>An embeddable Liquid template engine that parses once and renders many times.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=template-engines&amp;library=Fluid.Core">Compare →</a></td>
 </tr>
 <tr>

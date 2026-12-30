@@ -165,7 +165,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 <table>
 <tr>
 <td width="64"><img src="../../metadata/Logging/logos/log4net.svg" width="48" height="48" alt="log4net logo"></td>
-<td><strong><a href="https://logging.apache.org/log4net/">log4net</a></strong> 3.6.0<br>A mature Apache logging framework with hierarchical repositories, contextual properties, layouts, and appenders.</td>
+<td><strong><a href="https://logging.apache.org/log4net/">log4net</a></strong> 3.7.0<br>A mature Apache logging framework with hierarchical repositories, contextual properties, layouts, and appenders.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=logging&amp;library=log4net">Compare →</a></td>
 </tr>
 <tr>

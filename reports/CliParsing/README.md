@@ -280,7 +280,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/CliParsing/logos/spectre-cli.svg" width="48" height="48" alt="Spectre.Console.Cli logo"></td>
-<td><strong><a href="https://spectreconsole.net/cli/">Spectre.Console.Cli</a></strong> 0.57.2<br>A command-line parser built on Spectre.Console that binds arguments to typed settings classes and renders rich help.</td>
+<td><strong><a href="https://spectreconsole.net/cli/">Spectre.Console.Cli</a></strong> 0.58.0<br>A command-line parser built on Spectre.Console that binds arguments to typed settings classes and renders rich help.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=cli-parsing&amp;library=Spectre.Console.Cli">Compare →</a></td>
 </tr>
 <tr>

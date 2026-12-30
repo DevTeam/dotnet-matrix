@@ -480,7 +480,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 <table>
 <tr>
 <td width="64"><img src="../../metadata/DependencyInjection/logos/autofac.png" width="48" height="48" alt="Autofac logo"></td>
-<td><strong><a href="https://autofac.readthedocs.io/en/latest/">Autofac</a></strong> 9.3.5<br>A flexible inversion of control container for building extensible .NET applications.</td>
+<td><strong><a href="https://autofac.readthedocs.io/en/latest/">Autofac</a></strong> 10.1.0<br>A flexible inversion of control container for building extensible .NET applications.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=dependency-injection&amp;library=Autofac">Compare →</a></td>
 </tr>
 <tr>
@@ -560,7 +560,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/DependencyInjection/logos/spring.png" width="48" height="48" alt="Spring.NET logo"></td>
-<td><strong><a href="https://www.springframework.net/">Spring.NET</a></strong> 3.1.0<br>The Spring.NET application framework and its XML or code configured object factory.</td>
+<td><strong><a href="https://www.springframework.net/">Spring.NET</a></strong> 3.1.1<br>The Spring.NET application framework and its XML or code configured object factory.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=dependency-injection&amp;library=Spring">Compare →</a></td>
 </tr>
 <tr>

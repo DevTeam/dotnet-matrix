@@ -171,7 +171,7 @@ rating above. The same breakdown appears as a hint on any points value in the
 </tr>
 <tr>
 <td width="64"><img src="../../metadata/MessageDispatch/logos/fast-mediator.svg" width="48" height="48" alt="FastMediator logo"></td>
-<td><strong><a href="https://github.com/SelcukGurca/FastMediator">FastMediator</a></strong> 2.0.1<br>A mediator focused on cached delegates and low allocation dispatch for requests and notifications.</td>
+<td><strong><a href="https://github.com/SelcukGurca/FastMediator">FastMediator</a></strong> 3.0.0<br>A mediator focused on cached delegates and low allocation dispatch for requests and notifications.</td>
 <td width="100" align="right"><a href="https://matrix.dev-team.org/?category=message-dispatch&amp;library=FastMediator">Compare →</a></td>
 </tr>
 <tr>
