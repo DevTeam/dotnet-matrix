@@ -22,11 +22,11 @@ See [workflows/rating.md](../../workflows/rating.md).
 | # | Library | Scenarios | Time | Memory | Points | Group wins |
 |---:|---|---:|---:|---:|---:|---|
 | 1 | [**Sylvan.Data.Excel**](https://matrix.dev-team.org/?category=excel-spreadsheets&library=Sylvan.Data.Excel) | 5/7 | 500 | 452 | 952 | gold in Read, silver in Write |
-| 2 | [**DocumentFormat.OpenXml**](https://matrix.dev-team.org/?category=excel-spreadsheets&library=DocumentFormat.OpenXml) | 7/7 | 435 | 485 | 920 | gold in Write, silver in Read |
-| 3 | [**NPOI**](https://matrix.dev-team.org/?category=excel-spreadsheets&library=NPOI) | 6/7 | 341 | 277 | 618 | bronze in Read |
-| 4 | [**ClosedXML**](https://matrix.dev-team.org/?category=excel-spreadsheets&library=ClosedXML) | 6/7 | 264 | 244 | 508 | bronze in Write |
-| 5 | [**MiniExcel**](https://matrix.dev-team.org/?category=excel-spreadsheets&library=MiniExcel) | 5/7 | 247 | 184 | 431 |  |
-| 6 | [**ExcelDataReader**](https://matrix.dev-team.org/?category=excel-spreadsheets&library=ExcelDataReader) | 4/7 | 187 | 174 | 361 |  |
+| 2 | [**DocumentFormat.OpenXml**](https://matrix.dev-team.org/?category=excel-spreadsheets&library=DocumentFormat.OpenXml) | 7/7 | 456 | 485 | 940 | gold in Write, silver in Read |
+| 3 | [**NPOI**](https://matrix.dev-team.org/?category=excel-spreadsheets&library=NPOI) | 6/7 | 352 | 277 | 628 | bronze in Read |
+| 4 | [**ClosedXML**](https://matrix.dev-team.org/?category=excel-spreadsheets&library=ClosedXML) | 6/7 | 261 | 244 | 505 | bronze in Write |
+| 5 | [**MiniExcel**](https://matrix.dev-team.org/?category=excel-spreadsheets&library=MiniExcel) | 5/7 | 258 | 184 | 442 |  |
+| 6 | [**ExcelDataReader**](https://matrix.dev-team.org/?category=excel-spreadsheets&library=ExcelDataReader) | 4/7 | 192 | 174 | 367 |  |
 
 
 <details>
@@ -44,73 +44,73 @@ rating above. The same breakdown appears as a hint on any points value in the
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Read Range | 4.23 ms | 4.23 ms | 100 | 696.28 KB | 696.28 KB | 100 |
-| Stream Rows | 2.99 ms | 2.99 ms | 100 | 298.2 KB | 298.2 KB | 100 |
-| Read Cell | — | 15.41 ms | 0 | — | 5.2 MB | 0 |
-| Sheet List | 239.61 μs | 239.61 μs | 100 | 297.2 KB | 207.81 KB | 83.6 |
-| Write Sheet | — | 20.16 ms | 0 | — | 8.91 MB | 0 |
-| Stream Write | 1.87 ms | 1.87 ms | 100 | 1.01 MB | 1.01 MB | 100 |
-| Formula Cached Value | 280.02 μs | 280.02 μs | 100 | 493.52 KB | 230.2 KB | 68.3 |
+| Read Range | 2.85 ms | 2.85 ms | 100 | 696.28 KB | 696.28 KB | 100 |
+| Stream Rows | 1.91 ms | 1.91 ms | 100 | 298.19 KB | 298.19 KB | 100 |
+| Read Cell | — | 8.17 ms | 0 | — | 5.2 MB | 0 |
+| Sheet List | 151.59 μs | 151.59 μs | 100 | 297.2 KB | 207.79 KB | 83.6 |
+| Write Sheet | — | 14.81 ms | 0 | — | 8.91 MB | 0 |
+| Stream Write | 1.29 ms | 1.29 ms | 100 | 1.01 MB | 1.01 MB | 100 |
+| Formula Cached Value | 187.17 μs | 187.17 μs | 100 | 493.51 KB | 230.17 KB | 68.3 |
 
-#### 2. DocumentFormat.OpenXml — 920 of 1400
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Read Range | 43.68 ms | 4.23 ms | 31.1 | 8.41 MB | 696.28 KB | 28.4 |
-| Stream Rows | 13.67 ms | 2.99 ms | 46.7 | 5.71 MB | 298.2 KB | 22.6 |
-| Read Cell | 16.33 ms | 15.41 ms | 97.1 | 5.2 MB | 5.2 MB | 100 |
-| Sheet List | 615.02 μs | 239.61 μs | 62.4 | 207.81 KB | 207.81 KB | 100 |
-| Write Sheet | 20.16 ms | 20.16 ms | 100 | 8.91 MB | 8.91 MB | 100 |
-| Stream Write | 16.41 ms | 1.87 ms | 33.8 | 8.79 MB | 1.01 MB | 33.8 |
-| Formula Cached Value | 677.8 μs | 280.02 μs | 64.3 | 230.2 KB | 230.2 KB | 100 |
-
-#### 3. NPOI — 618 of 1400
+#### 2. DocumentFormat.OpenXml — 940 of 1400
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Read Range | 20.28 ms | 4.23 ms | 45.7 | 12.03 MB | 696.28 KB | 23.8 |
-| Stream Rows | 15.36 ms | 2.99 ms | 44.1 | 10.94 MB | 298.2 KB | 16.3 |
-| Read Cell | 15.41 ms | 15.41 ms | 100 | 10.94 MB | 5.2 MB | 68.9 |
-| Sheet List | 2.03 ms | 239.61 μs | 34.4 | 1.16 MB | 207.81 KB | 41.9 |
-| Write Sheet | 31.54 ms | 20.16 ms | 80 | 13.29 MB | 8.91 MB | 81.9 |
-| Stream Write | — | 1.87 ms | 0 | — | 1.01 MB | 0 |
-| Formula Cached Value | 2.04 ms | 280.02 μs | 37 | 1.17 MB | 230.2 KB | 43.8 |
+| Read Range | 27.44 ms | 2.85 ms | 32.2 | 8.5 MB | 696.28 KB | 28.3 |
+| Stream Rows | 8.17 ms | 1.91 ms | 48.4 | 5.71 MB | 298.19 KB | 22.6 |
+| Read Cell | 10.31 ms | 8.17 ms | 89 | 5.2 MB | 5.2 MB | 100 |
+| Sheet List | 276.71 μs | 151.59 μs | 74 | 207.79 KB | 207.79 KB | 100 |
+| Write Sheet | 14.81 ms | 14.81 ms | 100 | 8.91 MB | 8.91 MB | 100 |
+| Stream Write | 11.71 ms | 1.29 ms | 33.2 | 8.79 MB | 1.01 MB | 33.8 |
+| Formula Cached Value | 300.34 μs | 187.17 μs | 78.9 | 230.17 KB | 230.17 KB | 100 |
 
-#### 4. ClosedXML — 508 of 1400
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Read Range | 26.74 ms | 4.23 ms | 39.8 | 9.52 MB | 696.28 KB | 26.7 |
-| Stream Rows | 26.72 ms | 2.99 ms | 33.4 | 9.17 MB | 298.2 KB | 17.8 |
-| Read Cell | 25.14 ms | 15.41 ms | 78.3 | 9.06 MB | 5.2 MB | 75.7 |
-| Sheet List | 25.58 ms | 239.61 μs | 9.678 | 9.06 MB | 207.81 KB | 15 |
-| Write Sheet | 23.48 ms | 20.16 ms | 92.7 | 10.35 MB | 8.91 MB | 92.8 |
-| Stream Write | — | 1.87 ms | 0 | — | 1.01 MB | 0 |
-| Formula Cached Value | 26.49 ms | 280.02 μs | 10.3 | 9.06 MB | 230.2 KB | 15.7 |
-
-#### 5. MiniExcel — 431 of 1400
+#### 3. NPOI — 628 of 1400
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Read Range | 17.41 ms | 4.23 ms | 49.3 | 4.01 MB | 696.28 KB | 41.2 |
-| Stream Rows | 10.44 ms | 2.99 ms | 53.5 | 3.4 MB | 298.2 KB | 29.3 |
-| Read Cell | — | 15.41 ms | 0 | — | 5.2 MB | 0 |
-| Sheet List | 931.26 μs | 239.61 μs | 50.7 | 1000.45 KB | 207.81 KB | 45.6 |
-| Write Sheet | — | 20.16 ms | 0 | — | 8.91 MB | 0 |
-| Stream Write | 11.8 ms | 1.87 ms | 39.8 | 16.8 MB | 1.01 MB | 24.5 |
-| Formula Cached Value | 983.89 μs | 280.02 μs | 53.3 | 1.17 MB | 230.2 KB | 43.9 |
+| Read Range | 9.66 ms | 2.85 ms | 54.3 | 12.03 MB | 696.28 KB | 23.8 |
+| Stream Rows | 8.71 ms | 1.91 ms | 46.9 | 10.94 MB | 298.19 KB | 16.3 |
+| Read Cell | 8.17 ms | 8.17 ms | 100 | 10.94 MB | 5.2 MB | 68.9 |
+| Sheet List | 1.33 ms | 151.59 μs | 33.8 | 1.16 MB | 207.79 KB | 41.9 |
+| Write Sheet | 23.33 ms | 14.81 ms | 79.7 | 13.28 MB | 8.91 MB | 81.9 |
+| Stream Write | — | 1.29 ms | 0 | — | 1.01 MB | 0 |
+| Formula Cached Value | 1.35 ms | 187.17 μs | 37.2 | 1.17 MB | 230.17 KB | 43.8 |
 
-#### 6. ExcelDataReader — 361 of 1400
+#### 4. ClosedXML — 505 of 1400
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Read Range | 8.22 ms | 4.23 ms | 71.7 | 2.59 MB | 696.28 KB | 51.2 |
-| Stream Rows | 8.34 ms | 2.99 ms | 59.9 | 2.51 MB | 298.2 KB | 34.1 |
-| Read Cell | — | 15.41 ms | 0 | — | 5.2 MB | 0 |
-| Sheet List | 3.51 ms | 239.61 μs | 26.1 | 1.08 MB | 207.81 KB | 43.3 |
-| Write Sheet | — | 20.16 ms | 0 | — | 8.91 MB | 0 |
-| Stream Write | — | 1.87 ms | 0 | — | 1.01 MB | 0 |
-| Formula Cached Value | 3.36 ms | 280.02 μs | 28.9 | 1.08 MB | 230.2 KB | 45.6 |
+| Read Range | 16.73 ms | 2.85 ms | 41.2 | 9.52 MB | 696.28 KB | 26.7 |
+| Stream Rows | 16.97 ms | 1.91 ms | 33.6 | 9.17 MB | 298.19 KB | 17.8 |
+| Read Cell | 16.41 ms | 8.17 ms | 70.5 | 9.06 MB | 5.2 MB | 75.7 |
+| Sheet List | 16.11 ms | 151.59 μs | 9.7 | 9.06 MB | 207.79 KB | 15 |
+| Write Sheet | 16.16 ms | 14.81 ms | 95.7 | 10.34 MB | 8.91 MB | 92.8 |
+| Stream Write | — | 1.29 ms | 0 | — | 1.01 MB | 0 |
+| Formula Cached Value | 16.55 ms | 187.17 μs | 10.6 | 9.06 MB | 230.17 KB | 15.7 |
+
+#### 5. MiniExcel — 442 of 1400
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Read Range | 9.79 ms | 2.85 ms | 53.9 | 4.01 MB | 696.28 KB | 41.2 |
+| Stream Rows | 6.51 ms | 1.91 ms | 54.2 | 3.4 MB | 298.19 KB | 29.3 |
+| Read Cell | — | 8.17 ms | 0 | — | 5.2 MB | 0 |
+| Sheet List | 600.43 μs | 151.59 μs | 50.2 | 1000.45 KB | 207.79 KB | 45.6 |
+| Write Sheet | — | 14.81 ms | 0 | — | 8.91 MB | 0 |
+| Stream Write | 6.52 ms | 1.29 ms | 44.5 | 16.8 MB | 1.01 MB | 24.5 |
+| Formula Cached Value | 624.69 μs | 187.17 μs | 54.7 | 1.17 MB | 230.17 KB | 43.9 |
+
+#### 6. ExcelDataReader — 367 of 1400
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Read Range | 5.11 ms | 2.85 ms | 74.6 | 2.59 MB | 696.28 KB | 51.2 |
+| Stream Rows | 5.04 ms | 1.91 ms | 61.6 | 2.51 MB | 298.19 KB | 34.1 |
+| Read Cell | — | 8.17 ms | 0 | — | 5.2 MB | 0 |
+| Sheet List | 2.15 ms | 151.59 μs | 26.6 | 1.08 MB | 207.79 KB | 43.3 |
+| Write Sheet | — | 14.81 ms | 0 | — | 8.91 MB | 0 |
+| Stream Write | — | 1.29 ms | 0 | — | 1.01 MB | 0 |
+| Formula Cached Value | 2.15 ms | 187.17 μs | 29.5 | 1.08 MB | 230.17 KB | 45.6 |
 
 </details>
 

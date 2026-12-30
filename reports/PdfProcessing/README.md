@@ -21,10 +21,10 @@ See [workflows/rating.md](../../workflows/rating.md).
 
 | # | Library | Scenarios | Time | Memory | Points | Group wins |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [**PdfPig**](https://matrix.dev-team.org/?category=pdf-processing&library=PdfPig) | 6/6 | 559 | 311 | 869 | gold in Read, silver in Write |
-| 2 | [**PDFsharp**](https://matrix.dev-team.org/?category=pdf-processing&library=PDFsharp) | 5/6 | 445 | 405 | 850 | gold in Write, bronze in Read |
-| 3 | [**Docnet.Core**](https://matrix.dev-team.org/?category=pdf-processing&library=Docnet.Core) | 2/6 | 163 | 200 | 363 | silver in Read, bronze in Write |
-| 4 | [**PdfSharpCore**](https://matrix.dev-team.org/?category=pdf-processing&library=PdfSharpCore) | 2/6 | 163 | 63 | 225 | bronze in Write |
+| 1 | [**PdfPig**](https://matrix.dev-team.org/?category=pdf-processing&library=PdfPig) | 6/6 | 554 | 311 | 865 | gold in Read, silver in Write |
+| 2 | [**PDFsharp**](https://matrix.dev-team.org/?category=pdf-processing&library=PDFsharp) | 5/6 | 448 | 405 | 853 | gold in Write, bronze in Read |
+| 3 | [**Docnet.Core**](https://matrix.dev-team.org/?category=pdf-processing&library=Docnet.Core) | 2/6 | 156 | 200 | 356 | silver in Read, bronze in Write |
+| 4 | [**PdfSharpCore**](https://matrix.dev-team.org/?category=pdf-processing&library=PdfSharpCore) | 2/6 | 161 | 63 | 224 | bronze in Write |
 
 
 <details>
@@ -38,49 +38,49 @@ nothing for it. Add the two Points columns over every scenario and you get the
 rating above. The same breakdown appears as a hint on any points value in the
 [application](https://matrix.dev-team.org/?category=pdf-processing).
 
-#### 1. PdfPig — 869 of 1200
+#### 1. PdfPig — 865 of 1200
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Read Page Count | 27.49 μs | 22.63 μs | 90.7 | 62.7 KB | 88 B | 4.176 |
-| Read Metadata | 26.65 μs | 22.91 μs | 92.7 | 62.07 KB | 42.58 KB | 82.8 |
-| Extract Page Text | 271.24 μs | 271.24 μs | 100 | 559.8 KB | 4.63 KB | 9.12 |
-| Write Text Document | 813.19 μs | 813.19 μs | 100 | 1.3 MB | 726.38 KB | 74 |
-| Write Table Document | 331.25 μs | 331.25 μs | 100 | 711.34 KB | 594.7 KB | 91.4 |
-| Write Multi Page Document | 2.2 ms | 1.24 ms | 75.2 | 3.58 MB | 888.1 KB | 49.2 |
+| Read Page Count | 20.72 μs | 17.25 μs | 91.2 | 61.98 KB | 88 B | 4.2 |
+| Read Metadata | 21.36 μs | 17.12 μs | 89.5 | 62.07 KB | 42.58 KB | 82.8 |
+| Extract Page Text | 196.65 μs | 196.65 μs | 100 | 559.8 KB | 4.63 KB | 9.12 |
+| Write Text Document | 659.33 μs | 659.33 μs | 100 | 1.3 MB | 726.45 KB | 74 |
+| Write Table Document | 255.19 μs | 255.19 μs | 100 | 711.34 KB | 594.7 KB | 91.4 |
+| Write Multi Page Document | 1.76 ms | 944.08 μs | 73.2 | 3.58 MB | 888.17 KB | 49.2 |
 
-#### 2. PDFsharp — 850 of 1200
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Read Page Count | 22.63 μs | 22.63 μs | 100 | 42.55 KB | 88 B | 5.069 |
-| Read Metadata | 22.91 μs | 22.91 μs | 100 | 42.58 KB | 42.58 KB | 100 |
-| Extract Page Text | — | 271.24 μs | 0 | — | 4.63 KB | 0 |
-| Write Text Document | 1.1 ms | 813.19 μs | 85.9 | 726.38 KB | 726.38 KB | 100 |
-| Write Table Document | 939.72 μs | 331.25 μs | 59.4 | 594.7 KB | 594.7 KB | 100 |
-| Write Multi Page Document | 1.24 ms | 1.24 ms | 100 | 888.1 KB | 888.1 KB | 100 |
-
-#### 3. Docnet.Core — 363 of 1200
+#### 2. PDFsharp — 853 of 1200
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Read Page Count | 27.11 μs | 22.63 μs | 91.4 | 88 B | 88 B | 100 |
-| Read Metadata | — | 22.91 μs | 0 | — | 42.58 KB | 0 |
-| Extract Page Text | 526.7 μs | 271.24 μs | 71.8 | 4.63 KB | 4.63 KB | 100 |
-| Write Text Document | — | 813.19 μs | 0 | — | 726.38 KB | 0 |
-| Write Table Document | — | 331.25 μs | 0 | — | 594.7 KB | 0 |
-| Write Multi Page Document | — | 1.24 ms | 0 | — | 888.1 KB | 0 |
+| Read Page Count | 17.25 μs | 17.25 μs | 100 | 42.55 KB | 88 B | 5.069 |
+| Read Metadata | 17.12 μs | 17.12 μs | 100 | 42.58 KB | 42.58 KB | 100 |
+| Extract Page Text | — | 196.65 μs | 0 | — | 4.63 KB | 0 |
+| Write Text Document | 854.1 μs | 659.33 μs | 87.9 | 726.45 KB | 726.45 KB | 100 |
+| Write Table Document | 696.68 μs | 255.19 μs | 60.5 | 594.7 KB | 594.7 KB | 100 |
+| Write Multi Page Document | 944.08 μs | 944.08 μs | 100 | 888.17 KB | 888.17 KB | 100 |
 
-#### 4. PdfSharpCore — 225 of 1200
+#### 3. Docnet.Core — 356 of 1200
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Read Page Count | 34.62 μs | 22.63 μs | 80.8 | 120.83 KB | 88 B | 3.008 |
-| Read Metadata | 34.01 μs | 22.91 μs | 82.1 | 120.22 KB | 42.58 KB | 59.5 |
-| Extract Page Text | — | 271.24 μs | 0 | — | 4.63 KB | 0 |
-| Write Text Document | — | 813.19 μs | 0 | — | 726.38 KB | 0 |
-| Write Table Document | — | 331.25 μs | 0 | — | 594.7 KB | 0 |
-| Write Multi Page Document | — | 1.24 ms | 0 | — | 888.1 KB | 0 |
+| Read Page Count | 23.06 μs | 17.25 μs | 86.5 | 88 B | 88 B | 100 |
+| Read Metadata | — | 17.12 μs | 0 | — | 42.58 KB | 0 |
+| Extract Page Text | 410.18 μs | 196.65 μs | 69.2 | 4.63 KB | 4.63 KB | 100 |
+| Write Text Document | — | 659.33 μs | 0 | — | 726.45 KB | 0 |
+| Write Table Document | — | 255.19 μs | 0 | — | 594.7 KB | 0 |
+| Write Multi Page Document | — | 944.08 μs | 0 | — | 888.17 KB | 0 |
+
+#### 4. PdfSharpCore — 224 of 1200
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Read Page Count | 26.79 μs | 17.25 μs | 80.2 | 120.83 KB | 88 B | 3.008 |
+| Read Metadata | 26.03 μs | 17.12 μs | 81.1 | 120.22 KB | 42.58 KB | 59.5 |
+| Extract Page Text | — | 196.65 μs | 0 | — | 4.63 KB | 0 |
+| Write Text Document | — | 659.33 μs | 0 | — | 726.45 KB | 0 |
+| Write Table Document | — | 255.19 μs | 0 | — | 594.7 KB | 0 |
+| Write Multi Page Document | — | 944.08 μs | 0 | — | 888.17 KB | 0 |
 
 </details>
 

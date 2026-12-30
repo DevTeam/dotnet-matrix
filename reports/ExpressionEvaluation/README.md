@@ -21,10 +21,10 @@ See [workflows/rating.md](../../workflows/rating.md).
 
 | # | Library | Scenarios | Time | Memory | Points | Group wins |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [**NCalc**](https://matrix.dev-team.org/?category=expression-evaluation&library=NCalc) | 6/6 | 497 | 531 | 1029 | gold in Evaluate |
-| 2 | [**Jace**](https://matrix.dev-team.org/?category=expression-evaluation&library=Jace) | 6/6 | 439 | 374 | 813 | silver in Evaluate |
-| 3 | [**DynamicExpresso**](https://matrix.dev-team.org/?category=expression-evaluation&library=DynamicExpresso.Core) | 6/6 | 212 | 243 | 455 | bronze in Evaluate |
-| 4 | [**Flee**](https://matrix.dev-team.org/?category=expression-evaluation&library=Flee) | 6/6 | 97 | 159 | 256 |  |
+| 1 | [**NCalc**](https://matrix.dev-team.org/?category=expression-evaluation&library=NCalc) | 6/6 | 493 | 531 | 1025 | gold in Evaluate |
+| 2 | [**Jace**](https://matrix.dev-team.org/?category=expression-evaluation&library=Jace) | 6/6 | 440 | 374 | 814 | silver in Evaluate |
+| 3 | [**DynamicExpresso**](https://matrix.dev-team.org/?category=expression-evaluation&library=DynamicExpresso.Core) | 6/6 | 211 | 244 | 454 | bronze in Evaluate |
+| 4 | [**Flee**](https://matrix.dev-team.org/?category=expression-evaluation&library=Flee) | 6/6 | 96 | 159 | 254 |  |
 
 
 <details>
@@ -38,49 +38,49 @@ nothing for it. Add the two Points columns over every scenario and you get the
 rating above. The same breakdown appears as a hint on any points value in the
 [application](https://matrix.dev-team.org/?category=expression-evaluation).
 
-#### 1. NCalc — 1029 of 1200
+#### 1. NCalc — 1025 of 1200
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Compile Expression | 22.4 μs | 31.86 ns | 3.83 | 1.41 KB | 120 B | 31.4 |
-| Evaluate With Parameters | 481.95 ns | 481.95 ns | 100 | 656 B | 656 B | 100 |
-| Re-evaluate Cached Delegate | 2.87 ns | 2.86 ns | 99.9 | 0 B | 0 B | 100 |
-| Boolean Condition | 296.43 ns | 296.43 ns | 100 | 536 B | 536 B | 100 |
-| Custom Function | 238.09 ns | 238.09 ns | 100 | 872 B | 872 B | 100 |
-| Syntax Error Handling | 6.37 μs | 5.57 μs | 93.5 | 1.41 KB | 1.41 KB | 100 |
+| Compile Expression | 23.63 μs | 31.7 ns | 3.72 | 1.41 KB | 120 B | 31.4 |
+| Evaluate With Parameters | 482.49 ns | 482.49 ns | 100 | 656 B | 656 B | 100 |
+| Re-evaluate Cached Delegate | 2.88 ns | 2.55 ns | 95.7 | 0 B | 0 B | 100 |
+| Boolean Condition | 303.86 ns | 303.86 ns | 100 | 536 B | 536 B | 100 |
+| Custom Function | 235.25 ns | 235.25 ns | 100 | 872 B | 872 B | 100 |
+| Syntax Error Handling | 6.5 μs | 5.73 μs | 93.9 | 1.41 KB | 1.41 KB | 100 |
 
-#### 2. Jace — 813 of 1200
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Compile Expression | 31.86 ns | 31.86 ns | 100 | 120 B | 120 B | 100 |
-| Evaluate With Parameters | 743.43 ns | 481.95 ns | 80.5 | 2.18 KB | 656 B | 54.9 |
-| Re-evaluate Cached Delegate | 160.63 ns | 2.86 ns | 15.5 | 520 B | 0 B | 21 |
-| Boolean Condition | 676.44 ns | 296.43 ns | 66.3 | 2.18 KB | 536 B | 49.8 |
-| Custom Function | 404.89 ns | 238.09 ns | 76.8 | 1.29 KB | 872 B | 81.6 |
-| Syntax Error Handling | 5.57 μs | 5.57 μs | 100 | 3.23 KB | 1.41 KB | 66.5 |
-
-#### 3. DynamicExpresso — 455 of 1200
+#### 2. Jace — 814 of 1200
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Compile Expression | 108.45 μs | 31.86 ns | 1.741 | 75.62 KB | 120 B | 4.312 |
-| Evaluate With Parameters | 121.82 μs | 481.95 ns | 6.296 | 83.21 KB | 656 B | 8.932 |
-| Re-evaluate Cached Delegate | 2.86 ns | 2.86 ns | 100 | 0 B | 0 B | 100 |
-| Boolean Condition | 115.68 μs | 296.43 ns | 5.071 | 33.61 KB | 536 B | 12.8 |
-| Custom Function | 148.66 μs | 238.09 ns | 4.01 | 7.62 KB | 872 B | 33.8 |
-| Syntax Error Handling | 6.24 μs | 5.57 μs | 94.4 | 2.03 KB | 1.41 KB | 83.6 |
+| Compile Expression | 31.7 ns | 31.7 ns | 100 | 120 B | 120 B | 100 |
+| Evaluate With Parameters | 696.78 ns | 482.49 ns | 83.2 | 2.18 KB | 656 B | 54.9 |
+| Re-evaluate Cached Delegate | 160.54 ns | 2.55 ns | 14.8 | 520 B | 0 B | 21 |
+| Boolean Condition | 672.19 ns | 303.86 ns | 67.3 | 2.18 KB | 536 B | 49.8 |
+| Custom Function | 422.74 ns | 235.25 ns | 74.7 | 1.29 KB | 872 B | 81.6 |
+| Syntax Error Handling | 5.73 μs | 5.73 μs | 100 | 3.23 KB | 1.41 KB | 66.5 |
 
-#### 4. Flee — 256 of 1200
+#### 3. DynamicExpresso — 454 of 1200
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Compile Expression | 85.15 μs | 31.86 ns | 1.964 | 57.11 KB | 120 B | 4.961 |
-| Evaluate With Parameters | 194.48 μs | 481.95 ns | 4.983 | 69.77 KB | 656 B | 9.754 |
-| Re-evaluate Cached Delegate | 42.37 ns | 2.86 ns | 29.8 | 0 B | 0 B | 100 |
-| Boolean Condition | 181.63 μs | 296.43 ns | 4.047 | 65.83 KB | 536 B | 9.113 |
-| Custom Function | 128.24 μs | 238.09 ns | 4.318 | 40.83 KB | 872 B | 14.6 |
-| Syntax Error Handling | 20.71 μs | 5.57 μs | 51.8 | 35.35 KB | 1.41 KB | 20.2 |
+| Compile Expression | 108.26 μs | 31.7 ns | 1.738 | 74.5 KB | 120 B | 4.344 |
+| Evaluate With Parameters | 122.13 μs | 482.49 ns | 6.292 | 83.21 KB | 656 B | 8.932 |
+| Re-evaluate Cached Delegate | 2.55 ns | 2.55 ns | 100 | 0 B | 0 B | 100 |
+| Boolean Condition | 117.67 μs | 303.86 ns | 5.09 | 33.61 KB | 536 B | 12.8 |
+| Custom Function | 147.61 μs | 235.25 ns | 4.001 | 7.62 KB | 872 B | 33.8 |
+| Syntax Error Handling | 6.55 μs | 5.73 μs | 93.6 | 2.03 KB | 1.41 KB | 83.6 |
+
+#### 4. Flee — 254 of 1200
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Compile Expression | 86.1 μs | 31.7 ns | 1.949 | 57.12 KB | 120 B | 4.961 |
+| Evaluate With Parameters | 194.96 μs | 482.49 ns | 4.98 | 69.76 KB | 656 B | 9.755 |
+| Re-evaluate Cached Delegate | 40.5 ns | 2.55 ns | 29.3 | 0 B | 0 B | 100 |
+| Boolean Condition | 182.1 μs | 303.86 ns | 4.092 | 65.82 KB | 536 B | 9.114 |
+| Custom Function | 131.26 μs | 235.25 ns | 4.242 | 40.83 KB | 872 B | 14.6 |
+| Syntax Error Handling | 21.77 μs | 5.73 μs | 51.3 | 35.35 KB | 1.41 KB | 20.2 |
 
 </details>
 

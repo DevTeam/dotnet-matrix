@@ -21,10 +21,10 @@ See [workflows/rating.md](../../workflows/rating.md).
 
 | # | Library | Scenarios | Time | Memory | Points | Group wins |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [**System.IO.Compression**](https://matrix.dev-team.org/?category=zip-archives&library=System.IO.Compression) | 12/13 | 1148 | 995 | 2144 | gold in Read, gold in Write, silver in Metadata, bronze in Advanced |
-| 2 | [**SharpZipLib**](https://matrix.dev-team.org/?category=zip-archives&library=SharpZipLib) | 13/13 | 1107 | 989 | 2096 | gold in Advanced, gold in Metadata, silver in Read, silver in Write |
-| 3 | [**SharpCompress**](https://matrix.dev-team.org/?category=zip-archives&library=SharpCompress) | 13/13 | 886 | 900 | 1785 | silver in Advanced, bronze in Read, bronze in Write |
-| 4 | [**DotNetZip**](https://matrix.dev-team.org/?category=zip-archives&library=DotNetZip) | 12/13 | 680 | 517 | 1197 | bronze in Metadata |
+| 1 | [**System.IO.Compression**](https://matrix.dev-team.org/?category=zip-archives&library=System.IO.Compression) | 12/13 | 1149 | 995 | 2144 | gold in Read, gold in Write, silver in Metadata, bronze in Advanced |
+| 2 | [**SharpZipLib**](https://matrix.dev-team.org/?category=zip-archives&library=SharpZipLib) | 13/13 | 1131 | 989 | 2120 | gold in Advanced, gold in Metadata, silver in Read, silver in Write |
+| 3 | [**SharpCompress**](https://matrix.dev-team.org/?category=zip-archives&library=SharpCompress) | 13/13 | 938 | 900 | 1838 | silver in Advanced, bronze in Read, bronze in Write |
+| 4 | [**DotNetZip**](https://matrix.dev-team.org/?category=zip-archives&library=DotNetZip) | 12/13 | 751 | 517 | 1268 | bronze in Metadata |
 
 
 <details>
@@ -42,73 +42,73 @@ rating above. The same breakdown appears as a hint on any points value in the
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| List Entries | 97.52 μs | 97.52 μs | 100 | 756.95 KB | 305.15 KB | 63.5 |
-| Find Entry By Name | 97.86 μs | 97.86 μs | 100 | 756.91 KB | 305.23 KB | 63.5 |
-| Read Stored Entry | 4.11 ms | 3.86 ms | 96.9 | 1.32 KB | 1.01 KB | 87.8 |
-| Decompress Entry | 4.13 ms | 4.13 ms | 100 | 1.47 KB | 1.47 KB | 100 |
-| Extract Many Small Entries | 4.89 ms | 4.89 ms | 100 | 1.07 MB | 1.07 MB | 100 |
-| Create Stored Archive | 159.61 μs | 159.61 μs | 100 | 646.93 KB | 646.31 KB | 100 |
-| Create Deflate Fast Archive | 350.18 μs | 350.18 μs | 100 | 330.52 KB | 330.52 KB | 100 |
-| Create Deflate Optimal Archive | 754.87 μs | 754.87 μs | 100 | 194.49 KB | 194.49 KB | 100 |
-| Create Many Small Entries | 5.53 ms | 5.53 ms | 100 | 12.86 MB | 12.69 MB | 99.3 |
-| Append Entry | 146.82 μs | 146.82 μs | 100 | 391.58 KB | 391.58 KB | 100 |
-| Sequential Non-Seekable Read | 7.84 ms | 5.25 ms | 81.8 | 16.94 MB | 443 KB | 16 |
-| Read Zip64 Archive | 45.55 ms | 22.02 ms | 69.5 | 45.89 MB | 19.5 MB | 65.2 |
-| Read AES Encrypted Entry | — | 616.26 μs | 0 | — | 9.84 KB | 0 |
+| List Entries | 126.8 μs | 126.8 μs | 100 | 756.95 KB | 305.15 KB | 63.5 |
+| Find Entry By Name | 126.23 μs | 126.23 μs | 100 | 756.91 KB | 305.23 KB | 63.5 |
+| Read Stored Entry | 4.56 ms | 4.51 ms | 99.4 | 1.32 KB | 1.01 KB | 87.8 |
+| Decompress Entry | 4.57 ms | 4.57 ms | 100 | 1.47 KB | 1.47 KB | 100 |
+| Extract Many Small Entries | 5.2 ms | 5.2 ms | 100 | 1.07 MB | 1.07 MB | 100 |
+| Create Stored Archive | 167.59 μs | 167.59 μs | 100 | 646.93 KB | 646.31 KB | 100 |
+| Create Deflate Fast Archive | 522.93 μs | 522.93 μs | 100 | 330.52 KB | 330.52 KB | 100 |
+| Create Deflate Optimal Archive | 1.01 ms | 1.01 ms | 100 | 194.49 KB | 194.49 KB | 100 |
+| Create Many Small Entries | 5.64 ms | 5.64 ms | 100 | 12.86 MB | 12.69 MB | 99.3 |
+| Append Entry | 136.3 μs | 136.3 μs | 100 | 391.58 KB | 391.58 KB | 100 |
+| Sequential Non-Seekable Read | 9.58 ms | 5.9 ms | 78.5 | 16.94 MB | 443 KB | 16 |
+| Read Zip64 Archive | 54.35 ms | 27.15 ms | 70.7 | 45.88 MB | 19.5 MB | 65.2 |
+| Read AES Encrypted Entry | — | 803.6 μs | 0 | — | 9.84 KB | 0 |
 
-#### 2. SharpZipLib — 2096 of 2600
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| List Entries | 133.03 μs | 97.52 μs | 85.6 | 305.15 KB | 305.15 KB | 100 |
-| Find Entry By Name | 143.23 μs | 97.86 μs | 82.7 | 305.23 KB | 305.23 KB | 100 |
-| Read Stored Entry | 3.94 ms | 3.86 ms | 98.9 | 1.01 KB | 1.01 KB | 100 |
-| Decompress Entry | 4.24 ms | 4.13 ms | 98.7 | 41.04 KB | 1.47 KB | 19.1 |
-| Extract Many Small Entries | 6.15 ms | 4.89 ms | 89.2 | 35.98 MB | 1.07 MB | 17.2 |
-| Create Stored Archive | 236.38 μs | 159.61 μs | 82.2 | 957.71 KB | 646.31 KB | 82.1 |
-| Create Deflate Fast Archive | 1.41 ms | 350.18 μs | 49.8 | 622.88 KB | 330.52 KB | 72.8 |
-| Create Deflate Optimal Archive | 1.64 ms | 754.87 μs | 67.9 | 621.24 KB | 194.49 KB | 56 |
-| Create Many Small Entries | 6.29 ms | 5.53 ms | 93.7 | 13.98 MB | 12.69 MB | 95.2 |
-| Append Entry | 159.36 μs | 146.82 μs | 96 | 398.19 KB | 391.58 KB | 99.2 |
-| Sequential Non-Seekable Read | 5.25 ms | 5.25 ms | 100 | 443 KB | 443 KB | 100 |
-| Read Zip64 Archive | 22.02 ms | 22.02 ms | 100 | 19.5 MB | 19.5 MB | 100 |
-| Read AES Encrypted Entry | 1.58 ms | 616.26 μs | 62.4 | 43.91 KB | 9.84 KB | 47.4 |
-
-#### 3. SharpCompress — 1785 of 2600
+#### 2. SharpZipLib — 2120 of 2600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| List Entries | 431.6 μs | 97.52 μs | 47.5 | 660.68 KB | 305.15 KB | 68 |
-| Find Entry By Name | 433.3 μs | 97.86 μs | 47.5 | 660.58 KB | 305.23 KB | 68 |
-| Read Stored Entry | 3.86 ms | 3.86 ms | 100 | 67.81 KB | 1.01 KB | 12.4 |
-| Decompress Entry | 4.17 ms | 4.13 ms | 99.6 | 33.55 KB | 1.47 KB | 21.1 |
-| Extract Many Small Entries | 5.72 ms | 4.89 ms | 92.5 | 2.27 MB | 1.07 MB | 68.6 |
-| Create Stored Archive | 819.75 μs | 159.61 μs | 44.1 | 646.31 KB | 646.31 KB | 100 |
-| Create Deflate Fast Archive | 2.01 ms | 350.18 μs | 41.7 | 345.02 KB | 330.52 KB | 97.9 |
-| Create Deflate Optimal Archive | 2.26 ms | 754.87 μs | 57.8 | 344.57 KB | 194.49 KB | 75.1 |
-| Create Many Small Entries | 19.09 ms | 5.53 ms | 53.8 | 12.69 MB | 12.69 MB | 100 |
-| Append Entry | 826.37 μs | 146.82 μs | 42.2 | 721.84 KB | 391.58 KB | 73.7 |
-| Sequential Non-Seekable Read | 5.67 ms | 5.25 ms | 96.2 | 2.28 MB | 443 KB | 43.6 |
-| Read Zip64 Archive | 55.83 ms | 22.02 ms | 62.8 | 38.07 MB | 19.5 MB | 71.6 |
-| Read AES Encrypted Entry | 616.26 μs | 616.26 μs | 100 | 9.84 KB | 9.84 KB | 100 |
+| List Entries | 142.22 μs | 126.8 μs | 94.4 | 305.15 KB | 305.15 KB | 100 |
+| Find Entry By Name | 150.62 μs | 126.23 μs | 91.5 | 305.23 KB | 305.23 KB | 100 |
+| Read Stored Entry | 4.51 ms | 4.51 ms | 100 | 1.01 KB | 1.01 KB | 100 |
+| Decompress Entry | 4.79 ms | 4.57 ms | 97.7 | 41.04 KB | 1.47 KB | 19.1 |
+| Extract Many Small Entries | 7.36 ms | 5.2 ms | 84 | 35.98 MB | 1.07 MB | 17.2 |
+| Create Stored Archive | 259.1 μs | 167.59 μs | 80.4 | 957.71 KB | 646.31 KB | 82.1 |
+| Create Deflate Fast Archive | 1.63 ms | 522.93 μs | 56.6 | 622.88 KB | 330.52 KB | 72.8 |
+| Create Deflate Optimal Archive | 1.95 ms | 1.01 ms | 71.9 | 621.24 KB | 194.49 KB | 56 |
+| Create Many Small Entries | 6.61 ms | 5.64 ms | 92.4 | 13.98 MB | 12.69 MB | 95.2 |
+| Append Entry | 156.26 μs | 136.3 μs | 93.4 | 398.19 KB | 391.58 KB | 99.2 |
+| Sequential Non-Seekable Read | 5.9 ms | 5.9 ms | 100 | 443 KB | 443 KB | 100 |
+| Read Zip64 Archive | 27.15 ms | 27.15 ms | 100 | 19.5 MB | 19.5 MB | 100 |
+| Read AES Encrypted Entry | 1.71 ms | 803.6 μs | 68.6 | 43.91 KB | 9.84 KB | 47.4 |
 
-#### 4. DotNetZip — 1197 of 2600
+#### 3. SharpCompress — 1838 of 2600
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| List Entries | 193.47 μs | 97.52 μs | 71 | 1.01 MB | 305.15 KB | 54.3 |
-| Find Entry By Name | 194.9 μs | 97.86 μs | 70.9 | 1.01 MB | 305.23 KB | 54.3 |
-| Read Stored Entry | 17.12 ms | 3.86 ms | 47.5 | 67.17 KB | 1.01 KB | 12.4 |
-| Decompress Entry | 18.06 ms | 4.13 ms | 47.8 | 135.77 KB | 1.47 KB | 10.5 |
-| Extract Many Small Entries | 23.22 ms | 4.89 ms | 45.9 | 66.27 MB | 1.07 MB | 12.7 |
-| Create Stored Archive | 858.77 μs | 159.61 μs | 43.1 | 895.66 KB | 646.31 KB | 84.9 |
-| Create Deflate Fast Archive | 2.27 ms | 350.18 μs | 39.3 | 1.7 MB | 330.52 KB | 43.5 |
-| Create Deflate Optimal Archive | 2.46 ms | 754.87 μs | 55.4 | 1.57 MB | 194.49 KB | 34.7 |
-| Create Many Small Entries | 23.17 ms | 5.53 ms | 48.9 | 54.39 MB | 12.69 MB | 48.3 |
-| Append Entry | 177.32 μs | 146.82 μs | 91 | 700.83 KB | 391.58 KB | 74.8 |
-| Sequential Non-Seekable Read | — | 5.25 ms | 0 | — | 443 KB | 0 |
-| Read Zip64 Archive | 60.98 ms | 22.02 ms | 60.1 | 54.72 MB | 19.5 MB | 59.7 |
-| Read AES Encrypted Entry | 1.77 ms | 616.26 μs | 59.1 | 138.14 KB | 9.84 KB | 26.7 |
+| List Entries | 507.22 μs | 126.8 μs | 50 | 660.68 KB | 305.15 KB | 68 |
+| Find Entry By Name | 504.41 μs | 126.23 μs | 50 | 660.58 KB | 305.23 KB | 68 |
+| Read Stored Entry | 4.53 ms | 4.51 ms | 99.7 | 67.84 KB | 1.01 KB | 12.4 |
+| Decompress Entry | 4.84 ms | 4.57 ms | 97.2 | 33.52 KB | 1.47 KB | 21.1 |
+| Extract Many Small Entries | 6.56 ms | 5.2 ms | 89 | 2.27 MB | 1.07 MB | 68.6 |
+| Create Stored Archive | 534.04 μs | 167.59 μs | 56 | 646.31 KB | 646.31 KB | 100 |
+| Create Deflate Fast Archive | 1.99 ms | 522.93 μs | 51.3 | 345.02 KB | 330.52 KB | 97.9 |
+| Create Deflate Optimal Archive | 2.27 ms | 1.01 ms | 66.7 | 344.57 KB | 194.49 KB | 75.1 |
+| Create Many Small Entries | 12.62 ms | 5.64 ms | 66.8 | 12.69 MB | 12.69 MB | 100 |
+| Append Entry | 563.69 μs | 136.3 μs | 49.2 | 721.92 KB | 391.58 KB | 73.7 |
+| Sequential Non-Seekable Read | 6.84 ms | 5.9 ms | 92.8 | 2.28 MB | 443 KB | 43.6 |
+| Read Zip64 Archive | 57.02 ms | 27.15 ms | 69 | 38.07 MB | 19.5 MB | 71.6 |
+| Read AES Encrypted Entry | 803.6 μs | 803.6 μs | 100 | 9.84 KB | 9.84 KB | 100 |
+
+#### 4. DotNetZip — 1268 of 2600
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| List Entries | 244.56 μs | 126.8 μs | 72 | 1.01 MB | 305.15 KB | 54.3 |
+| Find Entry By Name | 244.48 μs | 126.23 μs | 71.9 | 1.01 MB | 305.23 KB | 54.3 |
+| Read Stored Entry | 12.18 ms | 4.51 ms | 60.8 | 67.16 KB | 1.01 KB | 12.4 |
+| Decompress Entry | 12.41 ms | 4.57 ms | 60.7 | 135.75 KB | 1.47 KB | 10.5 |
+| Extract Many Small Entries | 18.84 ms | 5.2 ms | 52.5 | 66.27 MB | 1.07 MB | 12.7 |
+| Create Stored Archive | 569.78 μs | 167.59 μs | 54.2 | 895.66 KB | 646.31 KB | 84.9 |
+| Create Deflate Fast Archive | 2.31 ms | 522.93 μs | 47.6 | 1.7 MB | 330.52 KB | 43.5 |
+| Create Deflate Optimal Archive | 2.5 ms | 1.01 ms | 63.6 | 1.57 MB | 194.49 KB | 34.7 |
+| Create Many Small Entries | 22.42 ms | 5.64 ms | 50.1 | 54.38 MB | 12.69 MB | 48.3 |
+| Append Entry | 185.63 μs | 136.3 μs | 85.7 | 700.83 KB | 391.58 KB | 74.8 |
+| Sequential Non-Seekable Read | — | 5.9 ms | 0 | — | 443 KB | 0 |
+| Read Zip64 Archive | 62.82 ms | 27.15 ms | 65.7 | 54.71 MB | 19.5 MB | 59.7 |
+| Read AES Encrypted Entry | 1.83 ms | 803.6 μs | 66.2 | 138.14 KB | 9.84 KB | 26.7 |
 
 </details>
 

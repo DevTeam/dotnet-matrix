@@ -21,11 +21,11 @@ See [workflows/rating.md](../../workflows/rating.md).
 
 | # | Library | Scenarios | Time | Memory | Points | Group wins |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [**System.IO.Hashing**](https://matrix.dev-team.org/?category=hashing&library=System.IO.Hashing) | 6/6 | 567 | 600 | 1167 | gold in Streaming, gold in Wide Hash, silver in Checksum, bronze in Hash, bronze in Large Input |
-| 2 | [**K4os Hash xxHash**](https://matrix.dev-team.org/?category=hashing&library=K4os.Hash.xxHash) | 4/6 | 383 | 400 | 783 | silver in Hash, silver in Large Input, silver in Streaming, bronze in Checksum, bronze in Wide Hash |
-| 3 | [**Standart.Hash.xxHash**](https://matrix.dev-team.org/?category=hashing&library=Standart.Hash.xxHash) | 4/6 | 363 | 400 | 763 | gold in Hash, gold in Large Input, silver in Wide Hash, bronze in Checksum, bronze in Streaming |
+| 1 | [**System.IO.Hashing**](https://matrix.dev-team.org/?category=hashing&library=System.IO.Hashing) | 6/6 | 566 | 600 | 1166 | gold in Checksum, gold in Streaming, gold in Wide Hash, bronze in Hash, bronze in Large Input |
+| 2 | [**K4os Hash xxHash**](https://matrix.dev-team.org/?category=hashing&library=K4os.Hash.xxHash) | 4/6 | 382 | 400 | 782 | silver in Hash, silver in Large Input, silver in Streaming, bronze in Checksum, bronze in Wide Hash |
+| 3 | [**Standart.Hash.xxHash**](https://matrix.dev-team.org/?category=hashing&library=Standart.Hash.xxHash) | 4/6 | 360 | 400 | 760 | gold in Hash, gold in Large Input, silver in Wide Hash, bronze in Checksum, bronze in Streaming |
 | 4 | [**HashDepot**](https://matrix.dev-team.org/?category=hashing&library=HashDepot) | 3/6 | 200 | 300 | 500 | bronze in Checksum, bronze in Streaming, bronze in Wide Hash |
-| 5 | [**Crc32.NET**](https://matrix.dev-team.org/?category=hashing&library=Crc32.NET) | 1/6 | 100 | 100 | 200 | gold in Checksum, bronze in Streaming, bronze in Wide Hash |
+| 5 | [**Crc32.NET**](https://matrix.dev-team.org/?category=hashing&library=Crc32.NET) | 1/6 | 100 | 100 | 200 | silver in Checksum, bronze in Streaming, bronze in Wide Hash |
 
 
 <details>
@@ -39,60 +39,60 @@ nothing for it. Add the two Points columns over every scenario and you get the
 rating above. The same breakdown appears as a hint on any points value in the
 [application](https://matrix.dev-team.org/?category=hashing).
 
-#### 1. System.IO.Hashing — 1167 of 1200
+#### 1. System.IO.Hashing — 1166 of 1200
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| XxHash64 | 268.48 ns | 192.26 ns | 84.7 | 0 B | 0 B | 100 |
-| XxHash32 | 376.47 ns | 366.8 ns | 98.7 | 0 B | 0 B | 100 |
-| XxHash3 | 93.31 ns | 93.31 ns | 100 | 0 B | 0 B | 100 |
-| XxHash64 Streaming | 343.78 ns | 343.78 ns | 100 | 96 B | 96 B | 100 |
-| XxHash64 Large | 67.97 μs | 48.03 μs | 84.1 | 0 B | 0 B | 100 |
-| Crc32 | 264.76 ns | 263.53 ns | 99.8 | 0 B | 0 B | 100 |
+| XxHash64 | 253.43 ns | 181.65 ns | 84.7 | 0 B | 0 B | 100 |
+| XxHash32 | 360.59 ns | 340.37 ns | 97.2 | 0 B | 0 B | 100 |
+| XxHash3 | 86.95 ns | 86.95 ns | 100 | 0 B | 0 B | 100 |
+| XxHash64 Streaming | 326.17 ns | 326.17 ns | 100 | 96 B | 96 B | 100 |
+| XxHash64 Large | 63.87 μs | 45.23 μs | 84.2 | 0 B | 0 B | 100 |
+| Crc32 | 239.32 ns | 239.32 ns | 100 | 0 B | 0 B | 100 |
 
-#### 2. K4os Hash xxHash — 783 of 1200
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| XxHash64 | 216.6 ns | 192.26 ns | 94.2 | 0 B | 0 B | 100 |
-| XxHash32 | 368.86 ns | 366.8 ns | 99.7 | 0 B | 0 B | 100 |
-| XxHash3 | — | 93.31 ns | 0 | — | 0 B | 0 |
-| XxHash64 Streaming | 382.52 ns | 343.78 ns | 94.8 | 96 B | 96 B | 100 |
-| XxHash64 Large | 54.28 μs | 48.03 μs | 94.1 | 0 B | 0 B | 100 |
-| Crc32 | — | 263.53 ns | 0 | — | 0 B | 0 |
-
-#### 3. Standart.Hash.xxHash — 763 of 1200
+#### 2. K4os Hash xxHash — 782 of 1200
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| XxHash64 | 192.26 ns | 192.26 ns | 100 | 0 B | 0 B | 100 |
-| XxHash32 | 366.8 ns | 366.8 ns | 100 | 0 B | 0 B | 100 |
-| XxHash3 | 236.18 ns | 93.31 ns | 63.1 | 0 B | 0 B | 100 |
-| XxHash64 Streaming | — | 343.78 ns | 0 | — | 96 B | 0 |
-| XxHash64 Large | 48.03 μs | 48.03 μs | 100 | 0 B | 0 B | 100 |
-| Crc32 | — | 263.53 ns | 0 | — | 0 B | 0 |
+| XxHash64 | 205.62 ns | 181.65 ns | 94 | 0 B | 0 B | 100 |
+| XxHash32 | 340.37 ns | 340.37 ns | 100 | 0 B | 0 B | 100 |
+| XxHash3 | — | 86.95 ns | 0 | — | 0 B | 0 |
+| XxHash64 Streaming | 360.52 ns | 326.17 ns | 95.1 | 96 B | 96 B | 100 |
+| XxHash64 Large | 52.15 μs | 45.23 μs | 93.1 | 0 B | 0 B | 100 |
+| Crc32 | — | 239.32 ns | 0 | — | 0 B | 0 |
+
+#### 3. Standart.Hash.xxHash — 760 of 1200
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| XxHash64 | 181.65 ns | 181.65 ns | 100 | 0 B | 0 B | 100 |
+| XxHash32 | 345.71 ns | 340.37 ns | 99.2 | 0 B | 0 B | 100 |
+| XxHash3 | 233.58 ns | 86.95 ns | 61.2 | 0 B | 0 B | 100 |
+| XxHash64 Streaming | — | 326.17 ns | 0 | — | 96 B | 0 |
+| XxHash64 Large | 45.23 μs | 45.23 μs | 100 | 0 B | 0 B | 100 |
+| Crc32 | — | 239.32 ns | 0 | — | 0 B | 0 |
 
 #### 4. HashDepot — 500 of 1200
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| XxHash64 | 577.36 ns | 192.26 ns | 57.8 | 0 B | 0 B | 100 |
-| XxHash32 | 512.04 ns | 366.8 ns | 84.7 | 0 B | 0 B | 100 |
-| XxHash3 | — | 93.31 ns | 0 | — | 0 B | 0 |
-| XxHash64 Streaming | — | 343.78 ns | 0 | — | 96 B | 0 |
-| XxHash64 Large | 145.26 μs | 48.03 μs | 57.5 | 0 B | 0 B | 100 |
-| Crc32 | — | 263.53 ns | 0 | — | 0 B | 0 |
+| XxHash64 | 539.92 ns | 181.65 ns | 58.1 | 0 B | 0 B | 100 |
+| XxHash32 | 472.34 ns | 340.37 ns | 84.9 | 0 B | 0 B | 100 |
+| XxHash3 | — | 86.95 ns | 0 | — | 0 B | 0 |
+| XxHash64 Streaming | — | 326.17 ns | 0 | — | 96 B | 0 |
+| XxHash64 Large | 139.65 μs | 45.23 μs | 56.9 | 0 B | 0 B | 100 |
+| Crc32 | — | 239.32 ns | 0 | — | 0 B | 0 |
 
 #### 5. Crc32.NET — 200 of 1200
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| XxHash64 | — | 192.26 ns | 0 | — | 0 B | 0 |
-| XxHash32 | — | 366.8 ns | 0 | — | 0 B | 0 |
-| XxHash3 | — | 93.31 ns | 0 | — | 0 B | 0 |
-| XxHash64 Streaming | — | 343.78 ns | 0 | — | 96 B | 0 |
-| XxHash64 Large | — | 48.03 μs | 0 | — | 0 B | 0 |
-| Crc32 | 263.53 ns | 263.53 ns | 100 | 0 B | 0 B | 100 |
+| XxHash64 | — | 181.65 ns | 0 | — | 0 B | 0 |
+| XxHash32 | — | 340.37 ns | 0 | — | 0 B | 0 |
+| XxHash3 | — | 86.95 ns | 0 | — | 0 B | 0 |
+| XxHash64 Streaming | — | 326.17 ns | 0 | — | 96 B | 0 |
+| XxHash64 Large | — | 45.23 μs | 0 | — | 0 B | 0 |
+| Crc32 | 241.2 ns | 239.32 ns | 99.6 | 0 B | 0 B | 100 |
 
 </details>
 

@@ -21,12 +21,12 @@ See [workflows/rating.md](../../workflows/rating.md).
 
 | # | Library | Scenarios | Time | Memory | Points | Group wins |
 |---:|---|---:|---:|---:|---:|---|
-| 1 | [**Sep**](https://matrix.dev-team.org/?category=csv-processing&library=Sep) | 10/10 | 855 | 947 | 1802 | gold in Correctness, gold in Read, silver in Throughput, bronze in Write |
-| 2 | [**CsvHelper**](https://matrix.dev-team.org/?category=csv-processing&library=CsvHelper) | 10/10 | 834 | 823 | 1657 | gold in Throughput, silver in Correctness, silver in Read, silver in Write |
-| 3 | [**TinyCsvParser**](https://matrix.dev-team.org/?category=csv-processing&library=TinyCsvParser) | 9/10 | 470 | 313 | 784 | bronze in Correctness, bronze in Read |
-| 4 | [**Sylvan.Data.Csv**](https://matrix.dev-team.org/?category=csv-processing&library=Sylvan.Data.Csv) | 9/10 | 492 | 221 | 713 | bronze in Throughput |
-| 5 | [**NReco.Csv**](https://matrix.dev-team.org/?category=csv-processing&library=NReco.Csv) | 6/10 | 314 | 146 | 460 | gold in Write |
-| 6 | [**FlatFiles**](https://matrix.dev-team.org/?category=csv-processing&library=FlatFiles) | 10/10 | 69 | 165 | 234 |  |
+| 1 | [**Sep**](https://matrix.dev-team.org/?category=csv-processing&library=Sep) | 10/10 | 850 | 947 | 1797 | gold in Correctness, gold in Read, silver in Throughput, bronze in Write |
+| 2 | [**CsvHelper**](https://matrix.dev-team.org/?category=csv-processing&library=CsvHelper) | 10/10 | 840 | 823 | 1662 | gold in Throughput, silver in Correctness, silver in Read, silver in Write |
+| 3 | [**TinyCsvParser**](https://matrix.dev-team.org/?category=csv-processing&library=TinyCsvParser) | 9/10 | 454 | 313 | 768 | bronze in Correctness, bronze in Read |
+| 4 | [**Sylvan.Data.Csv**](https://matrix.dev-team.org/?category=csv-processing&library=Sylvan.Data.Csv) | 9/10 | 428 | 221 | 649 | bronze in Throughput |
+| 5 | [**NReco.Csv**](https://matrix.dev-team.org/?category=csv-processing&library=NReco.Csv) | 6/10 | 264 | 146 | 410 | gold in Write |
+| 6 | [**FlatFiles**](https://matrix.dev-team.org/?category=csv-processing&library=FlatFiles) | 10/10 | 73 | 164 | 237 |  |
 
 
 <details>
@@ -40,95 +40,95 @@ nothing for it. Add the two Points columns over every scenario and you get the
 rating above. The same breakdown appears as a hint on any points value in the
 [application](https://matrix.dev-team.org/?category=csv-processing).
 
-#### 1. Sep — 1802 of 2000
+#### 1. Sep — 1797 of 2000
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Read Simple Rows | 338.2 ns | 338.2 ns | 100 | 1.2 KB | 1.2 KB | 100 |
-| Read Typed Records | 368.56 ns | 368.56 ns | 100 | 1 KB | 1 KB | 100 |
-| Read Large Dataset | 549.38 μs | 274.24 μs | 70.7 | 1016.27 KB | 1016.27 KB | 100 |
-| Quoted Fields | 286.74 ns | 286.74 ns | 100 | 792 B | 792 B | 100 |
-| Escaped Delimiters | 245.35 ns | 245.35 ns | 100 | 800 B | 800 B | 100 |
-| Header Mapping | 429.93 ns | 429.93 ns | 100 | 1 KB | 1 KB | 100 |
-| Custom Conversion | 181.78 ns | 181.78 ns | 100 | 560 B | 560 B | 100 |
-| Streaming Read | 418.41 μs | 161.72 μs | 62.2 | 656 B | 656 B | 100 |
-| Write Rows | 271.92 ns | 87.74 ns | 57 | 1.78 KB | 384 B | 47 |
-| Async Read | 438.22 μs | 188 μs | 65.5 | 760 B | 760 B | 100 |
+| Read Simple Rows | 581.37 ns | 581.37 ns | 100 | 1.2 KB | 1.2 KB | 100 |
+| Read Typed Records | 627.03 ns | 627.03 ns | 100 | 1 KB | 1 KB | 100 |
+| Read Large Dataset | 908.23 μs | 432.52 μs | 69 | 1016.27 KB | 1016.27 KB | 100 |
+| Quoted Fields | 434.05 ns | 434.05 ns | 100 | 792 B | 792 B | 100 |
+| Escaped Delimiters | 422.34 ns | 422.34 ns | 100 | 800 B | 800 B | 100 |
+| Header Mapping | 684.91 ns | 684.91 ns | 100 | 1 KB | 1 KB | 100 |
+| Custom Conversion | 298.03 ns | 298.03 ns | 100 | 560 B | 560 B | 100 |
+| Streaming Read | 696.06 μs | 260.47 μs | 61.2 | 656 B | 656 B | 100 |
+| Write Rows | 501.98 ns | 158.31 ns | 56.3 | 1.78 KB | 384 B | 47 |
+| Async Read | 714.46 μs | 286.54 μs | 63.3 | 760 B | 760 B | 100 |
 
-#### 2. CsvHelper — 1657 of 2000
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Read Simple Rows | 610.55 ns | 338.2 ns | 74.5 | 1.59 KB | 1.2 KB | 86.8 |
-| Read Typed Records | 572.24 ns | 368.56 ns | 80.3 | 1.4 KB | 1 KB | 84.8 |
-| Read Large Dataset | 274.24 μs | 274.24 μs | 100 | 1016.67 KB | 1016.27 KB | 100 |
-| Quoted Fields | 476.73 ns | 286.74 ns | 77.6 | 1.38 KB | 792 B | 75.5 |
-| Escaped Delimiters | 464.27 ns | 245.35 ns | 72.8 | 1.11 KB | 800 B | 84.3 |
-| Header Mapping | 686.21 ns | 429.93 ns | 79.2 | 1.4 KB | 1 KB | 84.8 |
-| Custom Conversion | 329.38 ns | 181.78 ns | 74.4 | 1.04 KB | 560 B | 73.3 |
-| Streaming Read | 161.72 μs | 161.72 μs | 100 | 1.04 KB | 656 B | 79.1 |
-| Write Rows | 155.18 ns | 87.74 ns | 75.4 | 744 B | 384 B | 72.9 |
-| Async Read | 188 μs | 188 μs | 100 | 1.14 KB | 760 B | 81.1 |
-
-#### 3. TinyCsvParser — 784 of 2000
+#### 2. CsvHelper — 1662 of 2000
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Read Simple Rows | 883.54 ns | 338.2 ns | 61.9 | 5.56 KB | 1.2 KB | 46.7 |
-| Read Typed Records | 976.53 ns | 368.56 ns | 61.5 | 5.3 KB | 1 KB | 43.9 |
-| Read Large Dataset | 1.71 ms | 274.24 μs | 40.1 | 2.91 MB | 1016.27 KB | 58.4 |
-| Quoted Fields | 707.24 ns | 286.74 ns | 63.7 | 4.86 KB | 792 B | 40.4 |
-| Escaped Delimiters | 748.29 ns | 245.35 ns | 57.3 | 4.98 KB | 800 B | 40.1 |
-| Header Mapping | 1.01 μs | 429.93 ns | 65.3 | 5.3 KB | 1 KB | 43.9 |
-| Custom Conversion | 466.19 ns | 181.78 ns | 62.5 | 4.32 KB | 560 B | 36.2 |
-| Streaming Read | 1.63 ms | 161.72 μs | 31.5 | 2.75 MB | 656 B | 1.535 |
-| Write Rows | — | 87.74 ns | 0 | — | 384 B | 0 |
-| Async Read | 2.69 ms | 188 μs | 26.4 | 1.39 MB | 760 B | 2.323 |
+| Read Simple Rows | 982.42 ns | 581.37 ns | 77 | 1.59 KB | 1.2 KB | 86.8 |
+| Read Typed Records | 948.5 ns | 627.03 ns | 81.3 | 1.4 KB | 1 KB | 84.8 |
+| Read Large Dataset | 432.52 μs | 432.52 μs | 100 | 1016.67 KB | 1016.27 KB | 100 |
+| Quoted Fields | 797.62 ns | 434.05 ns | 73.8 | 1.38 KB | 792 B | 75.5 |
+| Escaped Delimiters | 717.61 ns | 422.34 ns | 76.8 | 1.11 KB | 800 B | 84.3 |
+| Header Mapping | 993.94 ns | 684.91 ns | 83 | 1.4 KB | 1 KB | 84.8 |
+| Custom Conversion | 578.47 ns | 298.03 ns | 71.8 | 1.04 KB | 560 B | 73.3 |
+| Streaming Read | 260.47 μs | 260.47 μs | 100 | 1.04 KB | 656 B | 79.1 |
+| Write Rows | 276.29 ns | 158.31 ns | 75.8 | 744 B | 384 B | 72.9 |
+| Async Read | 286.54 μs | 286.54 μs | 100 | 1.14 KB | 760 B | 81.1 |
 
-#### 4. Sylvan.Data.Csv — 713 of 2000
-
-| Scenario | Time | Best | Points | Memory | Best | Points |
-|---|---:|---:|---:|---:|---:|---:|
-| Read Simple Rows | 1.24 μs | 338.2 ns | 52.3 | 35.38 KB | 1.2 KB | 18.6 |
-| Read Typed Records | 1.13 μs | 368.56 ns | 57.2 | 35.11 KB | 1 KB | 17.1 |
-| Read Large Dataset | 570.53 μs | 274.24 μs | 69.3 | 1.03 MB | 1016.27 KB | 98.4 |
-| Quoted Fields | 1 μs | 286.74 ns | 53.6 | 34.34 KB | 792 B | 15.2 |
-| Escaped Delimiters | 984.26 ns | 245.35 ns | 50 | 34.3 KB | 800 B | 15.3 |
-| Header Mapping | 1.45 μs | 429.93 ns | 54.4 | 35.11 KB | 1 KB | 17.1 |
-| Custom Conversion | — | 181.78 ns | 0 | — | 560 B | 0 |
-| Streaming Read | 426.15 μs | 161.72 μs | 61.6 | 34.75 KB | 656 B | 13.8 |
-| Write Rows | 720.15 ns | 87.74 ns | 35.1 | 32.78 KB | 384 B | 11 |
-| Async Read | 555.6 μs | 188 μs | 58.2 | 36.05 KB | 760 B | 14.6 |
-
-#### 5. NReco.Csv — 460 of 2000
+#### 3. TinyCsvParser — 768 of 2000
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Read Simple Rows | 1.65 μs | 338.2 ns | 45.4 | 81.01 KB | 1.2 KB | 12.3 |
-| Read Typed Records | — | 368.56 ns | 0 | — | 1 KB | 0 |
-| Read Large Dataset | — | 274.24 μs | 0 | — | 1016.27 KB | 0 |
-| Quoted Fields | 1.7 μs | 286.74 ns | 41.1 | 80.72 KB | 792 B | 9.934 |
-| Escaped Delimiters | 1.56 μs | 245.35 ns | 39.7 | 80.63 KB | 800 B | 9.989 |
-| Header Mapping | 1.93 μs | 429.93 ns | 47.2 | 81.15 KB | 1 KB | 11.2 |
-| Custom Conversion | — | 181.78 ns | 0 | — | 560 B | 0 |
-| Streaming Read | 986.62 μs | 161.72 μs | 40.5 | 1017.93 KB | 656 B | 2.554 |
-| Write Rows | 87.74 ns | 87.74 ns | 100 | 384 B | 384 B | 100 |
-| Async Read | — | 188 μs | 0 | — | 760 B | 0 |
+| Read Simple Rows | 1.57 μs | 581.37 ns | 61 | 5.56 KB | 1.2 KB | 46.7 |
+| Read Typed Records | 1.69 μs | 627.03 ns | 60.9 | 5.3 KB | 1 KB | 43.9 |
+| Read Large Dataset | 2.9 ms | 432.52 μs | 38.6 | 2.91 MB | 1016.27 KB | 58.4 |
+| Quoted Fields | 1.27 μs | 434.05 ns | 58.6 | 4.86 KB | 792 B | 40.4 |
+| Escaped Delimiters | 1.29 μs | 422.34 ns | 57.2 | 4.98 KB | 800 B | 40.1 |
+| Header Mapping | 1.7 μs | 684.91 ns | 63.6 | 5.3 KB | 1 KB | 43.9 |
+| Custom Conversion | 935.86 ns | 298.03 ns | 56.5 | 4.32 KB | 560 B | 36.2 |
+| Streaming Read | 2.81 ms | 260.47 μs | 30.5 | 2.75 MB | 656 B | 1.535 |
+| Write Rows | — | 158.31 ns | 0 | — | 384 B | 0 |
+| Async Read | 3.78 ms | 286.54 μs | 27.5 | 1.39 MB | 760 B | 2.323 |
 
-#### 6. FlatFiles — 234 of 2000
+#### 4. Sylvan.Data.Csv — 649 of 2000
 
 | Scenario | Time | Best | Points | Memory | Best | Points |
 |---|---:|---:|---:|---:|---:|---:|
-| Read Simple Rows | 479.51 μs | 338.2 ns | 2.66 | 22.17 KB | 1.2 KB | 23.4 |
-| Read Typed Records | 507.03 μs | 368.56 ns | 2.7 | 22.43 KB | 1 KB | 21.3 |
-| Read Large Dataset | 6.52 ms | 274.24 μs | 20.5 | 8.6 MB | 1016.27 KB | 34 |
-| Quoted Fields | 455.55 μs | 286.74 ns | 2.513 | 20.92 KB | 792 B | 19.5 |
-| Escaped Delimiters | 454.17 μs | 245.35 ns | 2.329 | 20.9 KB | 800 B | 19.6 |
-| Header Mapping | 1.1 ms | 429.93 ns | 1.975 | 68.45 KB | 1 KB | 12.2 |
-| Custom Conversion | 493.93 μs | 181.78 ns | 1.924 | 24.33 KB | 560 B | 15.3 |
-| Streaming Read | 5.54 ms | 161.72 μs | 17.1 | 8.45 MB | 656 B | 0.876 |
-| Write Rows | 355.67 μs | 87.74 ns | 1.58 | 12.35 KB | 384 B | 17.9 |
-| Async Read | 7.53 ms | 188 μs | 15.8 | 11.35 MB | 760 B | 0.812 |
+| Read Simple Rows | 3.4 μs | 581.37 ns | 41.4 | 35.38 KB | 1.2 KB | 18.6 |
+| Read Typed Records | 3.42 μs | 627.03 ns | 42.8 | 35.11 KB | 1 KB | 17.1 |
+| Read Large Dataset | 849.89 μs | 432.52 μs | 71.3 | 1.03 MB | 1016.27 KB | 98.4 |
+| Quoted Fields | 2.88 μs | 434.05 ns | 38.8 | 34.34 KB | 792 B | 15.2 |
+| Escaped Delimiters | 2.82 μs | 422.34 ns | 38.7 | 34.3 KB | 800 B | 15.3 |
+| Header Mapping | 3.48 μs | 684.91 ns | 44.4 | 35.11 KB | 1 KB | 17.1 |
+| Custom Conversion | — | 298.03 ns | 0 | — | 560 B | 0 |
+| Streaming Read | 650.42 μs | 260.47 μs | 63.3 | 34.75 KB | 656 B | 13.8 |
+| Write Rows | 2.48 μs | 158.31 ns | 25.3 | 32.78 KB | 384 B | 11 |
+| Async Read | 756.08 μs | 286.54 μs | 61.6 | 36.05 KB | 760 B | 14.6 |
+
+#### 5. NReco.Csv — 410 of 2000
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Read Simple Rows | 5.88 μs | 581.37 ns | 31.5 | 81.01 KB | 1.2 KB | 12.3 |
+| Read Typed Records | — | 627.03 ns | 0 | — | 1 KB | 0 |
+| Read Large Dataset | — | 432.52 μs | 0 | — | 1016.27 KB | 0 |
+| Quoted Fields | 5.34 μs | 434.05 ns | 28.5 | 80.72 KB | 792 B | 9.934 |
+| Escaped Delimiters | 5.05 μs | 422.34 ns | 28.9 | 80.63 KB | 800 B | 9.989 |
+| Header Mapping | 5.62 μs | 684.91 ns | 34.9 | 81.15 KB | 1 KB | 11.2 |
+| Custom Conversion | — | 298.03 ns | 0 | — | 560 B | 0 |
+| Streaming Read | 1.61 ms | 260.47 μs | 40.3 | 1017.93 KB | 656 B | 2.554 |
+| Write Rows | 158.31 ns | 158.31 ns | 100 | 384 B | 384 B | 100 |
+| Async Read | — | 286.54 μs | 0 | — | 760 B | 0 |
+
+#### 6. FlatFiles — 237 of 2000
+
+| Scenario | Time | Best | Points | Memory | Best | Points |
+|---|---:|---:|---:|---:|---:|---:|
+| Read Simple Rows | 696.88 μs | 581.37 ns | 2.891 | 22.61 KB | 1.2 KB | 23.2 |
+| Read Typed Records | 780.15 μs | 627.03 ns | 2.837 | 22.87 KB | 1 KB | 21.1 |
+| Read Large Dataset | 8.45 ms | 432.52 μs | 22.6 | 8.59 MB | 1016.27 KB | 34 |
+| Quoted Fields | 625.96 μs | 434.05 ns | 2.636 | 21 KB | 792 B | 19.5 |
+| Escaped Delimiters | 632.67 μs | 422.34 ns | 2.587 | 21.38 KB | 800 B | 19.4 |
+| Header Mapping | 1.78 ms | 684.91 ns | 1.965 | 69.62 KB | 1 KB | 12.1 |
+| Custom Conversion | 708.72 μs | 298.03 ns | 2.054 | 23.95 KB | 560 B | 15.4 |
+| Streaming Read | 8.29 ms | 260.47 μs | 17.7 | 8.44 MB | 656 B | 0.876 |
+| Write Rows | 500.89 μs | 158.31 ns | 1.783 | 12.84 KB | 384 B | 17.6 |
+| Async Read | 11 ms | 286.54 μs | 16.1 | 11.35 MB | 760 B | 0.812 |
 
 </details>
 
